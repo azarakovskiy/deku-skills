@@ -1,0 +1,376 @@
+# Independent skill use cases
+
+These synthetic cases show the expected interaction with the [independent Deku skill](../skills/deku/SKILL.md). The linked skill instructions govern the workflow. The skill supplies guidance; it does not prove consent, dispatch, successful checks or merges.
+
+The walkthroughs are examples, not test results. Earlier observations came from controlled exercises on working copies whose guidance later changed. Those observations do not verify the current skill or establish live use.
+
+## Flag friction without changing the decision
+
+**Intent and start:** The user chooses two PRs for dispatch times and stock units, adds a private note about unclear review order and asks to pause before implementation.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Introduce the workflow | Show how to add a `[retro note: …]` to an ordinary reply. | An example of a decision and feedback together. |
+| Receive the reply | Record the chosen split and limits. Save the exact note privately with the decision at stake, receiving agent, exchange and delivered guidance. | Separate records for the choice and the note. |
+| Saving the note fails | Disclose the failure. Keep the two PRs and pause as requested. | No dependency on feedback storage for following the decision. |
+| The user asks for an immediate adjustment | Apply it in the current session. A note alone can inform later interactions. | Neither request changes the permanent method. |
+
+**Result and limits:** The approved plan does not authorize implementation. A pause keeps the workspace available without cleanup. Notes stay out of public reports.
+
+- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md) introduces [private feedback](../skills/deku/shared/feedback.md). The [entry point](../skills/deku/SKILL.md) also reaches it on a later reply. [Workspace](../skills/deku/shared/workspace.md) covers provenance and Retrospective candidates for each agent.
+
+## Decide whether a Retrospective would help
+
+**Intent and start:** The user returns after human review of a dispatch label. The Git host confirms the only planned merge. An earlier display probe needed two retries.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Notice friction during work | Record the missing-locale errors and link the probe results. Address any immediate blocker. | A private Retrospective candidate, not a diagnosis. |
+| Consider closure | Check every note, including resolved ones, plus candidates and recorded problems. Keep the assessment brief. Recommend one Retrospective if useful, or say why you would skip it. | An assessment, not an investigation of whole sessions. |
+| Settle the choice | Use an earlier explicit answer that still applies. Otherwise ask and wait. | No preservation while the choice is open. |
+| The user chooses a Retrospective | Finish the discussion before preservation. | One Retrospective for the whole pipeline. |
+| The user declines | Continue to preservation. Keep the unresolved observation with its evidence in the agreed archive. | A refusal settles the choice. It does not show that the problem is fixed. |
+
+**Result and limits:** The repeated errors may warrant looking at the development environment. A later pass under another locale does not establish a cause.
+
+- **Current implementation:** [Workspace](../skills/deku/shared/workspace.md) covers candidates. [Closure](../skills/deku/workflows/feature/close/step.md#would-a-retrospective-help) puts the choice and any discussion before preservation.
+
+## Look back across independent sessions
+
+**Intent and start:** The user wants one Retrospective for the dispatch change. A confusing time-zone question prompted a note and a request to lead with the recommendation. That adjustment helped. The original conversation later became unavailable.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Choose a session | Recommend a fresh perspective. Save the handoff for the user to start a new conversation or stay if preferred. | One discussion across the pipeline, not one per agent. |
+| Reconstruct the exchange | Bring back both the initial and positive notes. Compare the delivered instructions and surrounding guidance with today's wording. Name missing evidence. | Links to the original question, reply and aftermath where recoverable. |
+| Investigate the work | Look for unmarked misses and useful interventions across assignments. Separate observations, supported causes and hypotheses. | Focused investigations when useful, including project and environment issues outside Deku. |
+| Decide together | Discuss quality, maintainability, rework, interruptions and recorded time and cost. Ask what to change. | The user decides which improvements to discuss, dismiss, file or authorize. |
+
+**Result and limits:** The discussion can inform future changes. It does not authorize filing issues, changing the method or ending a paused pipeline.
+
+- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#closure-and-retrospective) uses the [shared handoff](../skills/deku/shared/handoff.md) and [Retrospective](../skills/deku/workflows/feature/retrospective/step.md).
+
+## Close an independent pipeline and protect work
+
+**Intent and start:** The user wants to close after merge, or stop early because another team will take over an open draft.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Establish the outcome | Confirm all planned merges for normal closure. For an explicit early end, report the outcome, unfinished work and consequences. Skip steps that no longer apply without marking them done. | An informed stop without requiring merge or Retrospective. |
+| Assignments are still active | Suspend dispatch, stop the work and reconcile late results. Report any unconfirmed stop and what may still change. | Archiving and cleanup wait until all assignments are accounted for. |
+| Select material | Settle the Retrospective first. Highlight evidence useful for open PRs. Reuse archive agreement that still applies. Ask only for missing details about what to archive and where, then wait. | No archive without agreement. |
+| The user declines the archive | Respect the stop and leave the original workspace in place. | No archive or cleanup; closure stays open. |
+| Preserve the agreed material | Save what the user agreed to keep and where in the original workspace before creating the archive directory or copying into it. Use the archive already made as agreed, or make it if needed. Record its path in `progress.md`. | A compact private record by closure date, plus any selected material. |
+| After preservation, cleanup is unanswered | A request to keep the original workspace does not settle whether to remove a named file from it. Ask about cleanup on its own and wait. | The pipeline stays open, including in the retained overview. Nothing is removed. |
+| Clean up by agreement | Use an earlier cleanup answer if it still applies and save the answer if it isn't recorded. A refusal settles cleanup without removal. Before authorized removal, confirm independent access to preserved material. Remove only agreed obsolete resources. Protect open PR branches, unrelated work, uncommitted changes and resources still in use. | No removal while an access gap remains. |
+| Finish closure | Keep the pipeline open while work or choices remain. Mark the retained workspace's `overview.md` closed if it stays, and link the archive there. Report the outcome, what was saved, removed or left in place, and that Deku has nothing more to offer for this pipeline. | The archive and retained workspace count as one closed pipeline. |
+
+**Result and limits:** Ending the pipeline does not publish, close or merge a PR. Closing a conversation alone does not end the pipeline.
+
+- **Current implementation:** The [feature workflow](../skills/deku/workflows/feature/workflow.md#closure-and-retrospective) selects [closure](../skills/deku/workflows/feature/close/step.md) for early stops and after confirmed merges.
+
+## End product work when no change is needed
+
+**Intent and start:** The evidence does not justify changing a receipt label. The user agrees to stop product work. The workspace holds a saved feedback note, but there is no Specification, assignment, PR or preservation choice.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| The user agrees to stop | Record the no-change outcome and reason. Skip inapplicable stages without marking them successful. Check the saved note, candidates and recorded problems. Recommend or advise against the one optional Retrospective and explain why. | A closure process, not a requirement to propose a fix or invent delivery. |
+| The Retrospective choice is open | Wait for the user's answer. If they choose it, finish the discussion before preservation. | An open pipeline with no archive. |
+| The user settles the Retrospective but leaves preservation unanswered | Ask only what to keep and where, then wait. | An open pipeline. The stop alone permits neither archiving nor removal. |
+| The user agrees what to keep and where | Save the answer in the original workspace before creating the archive directory or copying into it. Use an earlier explicit preservation answer if it still applies. | A private archive of the agreed material. |
+| Preservation is complete but cleanup is unanswered | Ask on its own whether the user wants cleanup and, if so, what may be removed. Wait for the answer. | The pipeline stays open. Nothing is removed. |
+| The user returns to finish | Use saved choices and the archive recorded in `progress.md` if it was already made as agreed. Ask only for answers still needed, in the same order. | No duplicate archive or renewed request for a settled decision. |
+| The user declines cleanup | Save the answer, keep the originals and close when no work or choices remain. State the actual outcome and that Deku has nothing more to offer for this pipeline. | A closed pipeline without a Specification, implementation or PR. |
+| The user pauses instead of stopping product work | Save the next action and leave the pipeline open. | No closure work, archive or cleanup. |
+
+**Result and limits:** A no-change outcome ends product work. The pipeline stays open until applicable closure work and choices are complete.
+
+- **Current implementation:** [Design](../skills/deku/workflows/feature/design/step.md#interview-the-user) makes the stop a user choice. The [workflow](../skills/deku/workflows/feature/workflow.md) distinguishes an explicit stop from a pause. [Closure](../skills/deku/workflows/feature/close/step.md) gates archiving and cleanup. [Workspace](../skills/deku/shared/workspace.md) and [Recovery](../skills/deku/shared/recovery.md) cover saved progress and choices on return.
+
+## Find earlier work by keyword
+
+**Intent and start:** The user remembers warehouse dispatch labels, but not a date or pipeline name.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Search by topic | Search active and archived overviews by keyword across dates. Read plausible matches. | Small per-pipeline overviews as the index. |
+| Compare results | Separate active work from earlier outcomes. Count a closed workspace and its archive once. Ask which to use if selection is needed. | Historical lookup without reopening the work. |
+
+**Result and limits:** The user can distinguish an active design from a merged change and an abandoned attempt without reading every record.
+
+- **Current implementation:** [Discovery](../skills/deku/SKILL.md#find-or-start-a-pipeline) searches the [workspace overviews](../skills/deku/shared/workspace.md).
+
+## Ask where independent work stopped
+
+**Intent and start:** A receipt notice changed from “2 hrs” to “2 hours”. Verification stopped partway through the correction. In a new session the user asks, “Where did we get to?”
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Recover progress | Compare the saved assignments with Git. Have an observer check each planned PR against the Git host. | Read-only reconciliation, including missing or conflicting records. |
+| Account for the results | Separate the superseded notice check and reviews from the current identifier check, renewed package job and missing verification. | Coverage by exact revision, with links to the original answers and evidence. |
+| Answer and stop | Explain what remains, the stopping point, any known cause, possible loss of unsaved work, continuing permission and the next action. | A status answer without resuming execution. |
+
+**Result and limits:** The user can leave again. A new observation can update the private evidence without changing the branch, draft or outstanding work.
+
+- **Current implementation:** The [entry point](../skills/deku/SKILL.md) routes status to [Recovery](../skills/deku/shared/recovery.md), which calls for [Git host observation](../skills/deku/workflows/feature/observe-pr/step.md).
+
+## Continue an interrupted verification
+
+**Intent and start:** The user now asks to continue. The saved agreement permits local verification and wording corrections that keep the two-hour interval. The user manages the Git host.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Resume | Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
+| Finish verification | Run the missing byte comparison and renew affected independent reviews alongside host observation. Check the original findings against the corrected text. | Separate records for renewed results and superseded findings. |
+| The head or target moved instead | Reassess coverage, including related PRs. Resolve routine conflicts in scope. Bring incompatible behavior back to the user. | Renewed verification on the affected revisions and a decision when the agreement no longer holds. |
+
+**Result and limits:** An explicit continuation can resume authorized work. It does not turn the earlier check or a closed bot comment into an independent review of the correction.
+
+- **Current implementation:** [Recovery](../skills/deku/shared/recovery.md#continue-on-request) uses [permission](../skills/deku/workflows/feature/plan/permission.md) and [correction](../skills/deku/workflows/feature/correct/step.md) in the [feature workflow](../skills/deku/workflows/feature/workflow.md).
+
+## Open a draft before verification
+
+**Intent and start:** One planned change is complete. The user authorizes draft creation but holds verification until the team is available.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Open the draft | Match the diff and base to the plan, look for an existing PR and create or update only the authorized draft. | Opening independent of verification and the rest of the stack. |
+| Explain the change | Show the review scope, where to start, before and after, risks, reversibility and applicable deployment steps. | A concise description with shareable evidence and outstanding gaps. |
+| Correct the wording | Refresh the existing draft and description within permission. | Evidence for the correction, distinct from earlier results. |
+
+**Result and limits:** The user can inspect the draft immediately. Opening it does not establish a passing check, a review or a merge.
+
+- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#verify-each-complete-pr) selects [draft opening and description](../skills/deku/workflows/feature/open-pr/step.md).
+
+## Return only verified drafts
+
+**Intent and start:** Several receipt release lines have independent drafts. The user wants the verified ones now and a reason for each hold.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Check each draft | After checks and reviews, match the host's open draft, head, target branch and current target revision to the evidence. Check mergeability separately from CI. | A fresh delegated snapshot at handoff, including the actual inputs of any hosted test merge. |
+| Account for gaps | Name each conflict, unknown result, missing or failed check, missing review or unresolved finding. | A hold until the specific gap is resolved on the current Candidate. |
+| Hand back a verified draft | Explain responsibilities, decisions, corrections and uncertainty. Link the draft and evidence, including final wording and exchanges for instructions. Explain how to try it. | A handoff for human review, not publication or merge. |
+
+**Result and limits:** One verified draft cannot establish readiness for the other release lines.
+
+- **Current implementation:** The [orchestrator](../skills/deku/workflows/feature/observe-pr/step.md) delegates [observation](../skills/deku/methods/observe-pr.md) for [draft return](../skills/deku/workflows/feature/deliver/step.md).
+
+## Return after human review
+
+**Intent and start:** The user closed the conversation with drafts awaiting review. Some PRs have since changed state.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Reconcile the plan | Observe every planned PR. Distinguish an open draft, publication, closure without merge and a confirmed merge. | Host evidence for each decision, not a continuous monitor. |
+| The user requests changes | Correct within permission and renew affected checks and reviews. Keep a published PR published. | Current evidence and gaps without requiring another draft or taking over publication or merge. |
+| Decide whether closure can start | Confirm the complete set of merges for normal closure. An explicit early stop can start closure with unmerged PRs. | A pause starts no closure work. Either way into closure, the Retrospective, preservation and cleanup choices still apply. |
+
+**Result and limits:** Pending and closed unmerged PRs prevent normal closure. A merge alone does not establish verification or settle the [remaining closure choices](#close-an-independent-pipeline-and-protect-work).
+
+- **Current implementation:** [Human review](../skills/deku/workflows/feature/workflow.md#human-review) uses [Recovery](../skills/deku/shared/recovery.md) and [correction](../skills/deku/workflows/feature/correct/step.md). The [closure step](../skills/deku/workflows/feature/close/step.md) follows confirmed merges or an explicit early end.
+
+## Check and review linked PRs with the independent skill
+
+**Intent and start:** One PR changes a receipt notice. A second repository's CLI displays it. The user authorizes local verification of both integrated changes.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Identify the changes | Check each clean head against its target branch and exact target revision. Identify the pair that must work together. | A Candidate revision for each complete PR, distinct from a hosted test merge. |
+| Check and review | Run CLI checks alongside a fresh Specification reviewer and a fresh standards reviewer per PR. Give each the full change, relevant originals and related revisions. | Separate methods and evidence records. Reviewers report consequential risks beyond their primary question too. |
+| Assess coverage | Compare the independent reports with observed output and exit statuses. Match any hosted result to what it actually tested. | Evidence tied to the exact changes, including interactions, gaps and links to hosted results. |
+
+**Result and limits:** A passing check on another head does not establish current coverage. Local verification does not establish [live PR state](#return-only-verified-drafts).
+
+- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#verify-each-complete-pr) combines [checks](../skills/deku/workflows/feature/check/step.md) and [independent review](../skills/deku/workflows/feature/review/step.md). Each [reviewer](../skills/deku/methods/review.md) uses the [Specification](../skills/deku/methods/review-specification.md) or [standards](../skills/deku/methods/review-standards.md) method. [Workspace](../skills/deku/shared/workspace.md) covers provenance.
+
+## Choose evidence for an independent change
+
+**Intent and start:** The user wants proof that receipts display correctly. Screenshots are unavailable, the customer display is disconnected and a training video would take hours to produce.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Choose checks | Focus a small correction on the original failure. For a substantial feature, cover important scenarios, failures and interactions. | Evidence proportional to risk and how easily mistakes could escape notice. |
+| Show the result | Keep the CLI output and compare bytes. Explain what only the physical display can establish. | A different presentation format where useful, an explicit gap where required behavior is still unverified. |
+| Consider a video | Explain its additional value and ask before spending the extra effort. | Optional demonstrations separate from required verification. |
+
+**Result and limits:** A correct output stream alone does not establish that the screen shows the entire receipt.
+
+- **Current implementation:** The [orchestrator](../skills/deku/workflows/feature/check/step.md) assigns checks. The [checker](../skills/deku/methods/check.md) selects evidence.
+
+## Distinguish skipped, missing and completed independent reviews
+
+**Intent and start:** The user asks whether a small CLI change is verified. In one run they skip the standards review for this PR. In another, neither reviewer has responded.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Skip one review | Explain the consequence, record the user's decision and scope, and continue the other authorized work. | A run-specific exception, not a change to repository requirements. |
+| Receive no report | Identify missing independent evidence and the practical blocker. Preserve partial work. | No inferred waiver or successful review. |
+| Receive a request for changes | Keep the completed report and assess its findings. | A correction decision rather than another missing response. |
+
+**Result and limits:** Neither a waiver nor silence supplies an independent result. An unresolved finding also prevents verification.
+
+- **Current implementation:** The [entry point](../skills/deku/SKILL.md#working-together) covers exceptions. [Review](../skills/deku/workflows/feature/review/step.md) distinguishes results and gaps.
+
+## Correct independent findings and renew affected evidence
+
+**Intent and start:** Reviewers flag an abbreviated time unit and a filename the CLI reads as standard input. A bot also suggests removing quotes from the path. The user has authorized local, in-scope corrections.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Decide | Assess each finding against the change and evidence. Keep the response and rationale, including rejected advice. | The orchestrator owns the decision even when it delegates investigation. |
+| Correct and recheck | Delegate routine corrections, confirm integration and check each original failure. Close on conclusive evidence, return narrow questions to the reviewer or get fresh independent judgment for broad changes. | A fix report alone cannot close a finding. |
+| A shared input changes | Trace effects on both PRs, even when only the Specification changed. Keep superseded results, renew only affected checks and reviews and explain each reuse. | Coverage tied to what changed, not just which files moved. |
+
+**Result and limits:** Routine corrections need no new approval within scope. The user learns what changed and why.
+
+- **Current implementation:** [Correction](../skills/deku/workflows/feature/correct/step.md) uses [implementation and integration](../skills/deku/workflows/feature/implement/step.md) and returns to the affected verification work.
+
+## Stop a stalled independent correction for a decision
+
+**Intent and start:** The agreed CLI must fail with no standard output for a missing file. An importer expects a successful fallback. Earlier attempts to satisfy one broke the other.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Investigate the conflict | Check the current CLI and compare the reported importer requirement with the Specification. | Continue corrections while progress is demonstrable, not for a fixed number of attempts. |
+| Bring back the decision | Explain the incompatible outcomes, recommend which behavior to preserve and ask the user to decide. | A pause for affected work, not permission to change the agreement. |
+
+**Result and limits:** The finding stays open. The user decides whether the CLI contract should change.
+
+- **Current implementation:** [Correction](../skills/deku/workflows/feature/correct/step.md) separates routine work from changes to agreed behavior.
+
+## Start an independent design from an incident
+
+**Intent and start:** A user invokes the [independent skill](../skills/deku/SKILL.md) with a rough request and a support exchange. A receipt preview exposed a member identifier. Private reconciliation still needs that column. No Build server participates.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Find the work | Search overviews by repository and request. Let the user choose among plausible matches or create a private workspace for new work. | The user-invoked entry point and the feature workflow, independent of the MCP routes. |
+| Investigate the incident | Identify which workflow generated the preview. Read the exchange and delivered instructions where available, note what is missing and compare with the current workflow, instructions and observed previews. | One brief workflow and model introduction, then design guidance and a method for asking questions. |
+| An older workflow exposed the identifier | The original instructions are unavailable. The current rule and observed public previews omit the identifier. Note the missing original and skip looking for another preview from the retired workflow: it would not change the recommendation. Recommend stopping product work. Ask whether to stop as the next choice, even if it is the first. | A decision for the user, without a proposed fix, wording, plan or request for permission. |
+| The current workflow may still expose it | The current rule requires four columns but the available previews do not show what happens for a public audience. Generate a public preview with a synthetic receipt. If it exposes the identifier, explain why the current output differs from the intended public preview. Ask the next design question without an extra approval round. | A focused check when its result could change the recommendation, then design for the confirmed gap. |
+| Decide together when work is needed | Compare omitting the column with leaving it blank. Explain which difference to inspect and why. Ask separately what to do when the audience is unknown. Wait for those answers before proposing the exact wording. For a new request to show the receipt date, discuss the intended display without asking for an incident report. | Rounds of independent choices, small illustrations and a working Specification, including observable checks. |
+| Change the method for this run | Explain the consequences of an explicit exception. Record its scope and what remains unchecked. | Advice for this pipeline, not new defaults, permission or evidence of skipped work. |
+
+**Result and limits:** A recommendation to stop product work does not close the pipeline. If the user agrees to stop, [start early closure](#end-product-work-when-no-change-is-needed). Evidence that does not justify a change does not prove the old problem cannot recur. The private records distinguish decisions, open questions and evidence. To investigate a confusing question later, follow the exchange to the actual guidance and its revision or preserved wording. A reference alone does not establish that the agent read it.
+
+- **Current implementation:** The [entry point](../skills/deku/SKILL.md) selects the [workflow](../skills/deku/workflows/feature/workflow.md). [Design](../skills/deku/workflows/feature/design/step.md) selects [questions](../skills/deku/methods/ask-questions.md); [Workspace](../skills/deku/shared/workspace.md) covers records and provenance. The agent performs the work, without server enforcement.
+
+## Agree on an independent design and stop
+
+**Intent and start:** The user has settled the export behavior and proposed checks and wants to close the conversation without starting implementation.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Check the written design | Give a fresh reader the Specification and repository access without briefing it on the answers. Resolve gaps and take consequential choices back to the user. | An independent reader's method, distinct from a recommendation to change sessions. |
+| Seek agreement | Link the Specification and explain the design as a whole, including assumptions, delegation and checks. Only if one PR looks likely, explain why and ask separately about execution. | One agreement on the presented version. Otherwise the execution question waits for a proposed PR split. |
+| Record the answer | Preserve the actual answer, its conditions and the version it covers. Link a submitted form to its call; an interrupted form settles nothing. | Separate records of agreement and any explicit execution permission. |
+| Leave or stay | Save the next action. Recommend a fresh session for planning and give a request to copy. Let the user continue here instead. | A voluntary handoff. No fresh planning conversation is required. |
+
+**Result and limits:** The user can leave with nothing running. Neither agreement nor a change of session grants execution permission.
+
+- **Current implementation:** [Design agreement](../skills/deku/workflows/feature/design/step.md#agree-on-the-design), [fresh reader](../skills/deku/methods/read-specification.md), [workspace evidence](../skills/deku/shared/workspace.md) and [session handoff](../skills/deku/shared/handoff.md) guide the agent.
+
+## Plan an independent change here or in a new session
+
+**Intent and start:** The design for renaming a packing label is agreed. The user wants a plan for `parcels` without retelling the discussion.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Find the agreement | Search active overviews by repository and request. If both a wording change and a printer change fit, show names and progress and wait for a choice. | A searchable index and a route to the selected workflow. |
+| Continue here instead | Use the same saved Specification, decisions and permissions. | A voluntary session change, not a second design interview. |
+| Show the review scope | Propose one PR against `main` for the one output change. Explain dependencies and distinguish human review order from implementation, merge and deployment. | Guidance for the fewest reviewable PRs, including nested groups across repositories. |
+| Explain the handoff | After release, the supervisor must recycle the printer and print a test label. Explain who restores the last good release if that fails. | Instructions for manual and irreversible steps, including limits on recovery and unattended work. |
+
+**Result and limits:** The user can consider the whole plan before deciding whether to start. Including the printer operation in the plan does not authorize it.
+
+- **Current implementation:** The [entry point](../skills/deku/SKILL.md) selects the [workflow](../skills/deku/workflows/feature/workflow.md). [Planning](../skills/deku/workflows/feature/plan/step.md) uses the agreed records.
+
+## Authorize independent work within limits
+
+**Intent and start:** The user wants to approve the packing label plan, delegate the split conditionally or start work. The Specification and its agreed checks are unchanged.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Approve just the plan | Save the actual reply against the proposed plan. Leave execution undecided. | Separate decisions, even for one expected PR. |
+| Approve and start together | Record both decisions and their limits from one reply. | A check against the design revision, assumptions, PR plan and original answers before dispatch. |
+| Delegate the split | Check that the plan fits the delegated scope and that execution is authorized separately. Reuse both decisions on return. | No repeat approval for a change of session. |
+| An answer is missing, interrupted or out of scope | Recover evidence or ask only for the missing decision. Hold affected work. | Neither a submitted proposal nor an interrupted form is permission. |
+
+**Result and limits:** Only work covered by both decisions can start. Authorization does not supply a missing worker or waive a check.
+
+- **Current implementation:** [Plan agreement and execution permission](../skills/deku/workflows/feature/plan/permission.md) applies during planning and again before [assignment](../skills/deku/workflows/feature/implement/step.md).
+
+## Hand off one independent Internal ticket
+
+**Intent and start:** The user delegated a single PR against `main` touching only `pack.sh` and authorized local implementation and verification under that condition. A new session can use native agents.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Resume | Check the original answers, current base and prerequisites. Give a worker the ticket, applicable originals, limits, method and check ownership. | Assignment preparation and the worker's own instructions. |
+| Inspect the result | Check the source change, artifact and evidence. Recover missing work or return the ticket. | A worker result separate from integration. |
+| Integrate locally | Have a fresh agent integrate into a private working branch and verify the result. Check the actual target and evidence before marking the ticket integrated. | A separate integration method and instructions for tracing dispatches and returns. |
+
+**Result and limits:** The orchestrator owns the handoff. Confirmed local integration is not PR verification, publication or merge into the protected base.
+
+- **Current implementation:** [Coordination](../skills/deku/workflows/feature/implement/step.md) selects [assignment preparation](../skills/deku/workflows/feature/implement/assignments.md), [implementation](../skills/deku/methods/implement.md) and [integration confirmation](../skills/deku/workflows/feature/implement/integration.md). [Workspace](../skills/deku/shared/workspace.md) covers the evidence chain.
+
+## Coordinate independent work and release dependencies
+
+**Intent and start:** A user wants two team labels reviewed together, then a scoreboard layout that depends on both. The labels have different maintainers. The user authorizes local work and leaves assignment decisions to the orchestrator.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Plan the change | Map both independent label tickets to the first PR and the dependent layout ticket to the second. | An Internal-ticket graph separate from human review order. |
+| Dispatch | Refine the tickets against the integrated base. Run both workers in parallel with separate checkouts and checks. | Agent-owned sizing within each PR, with room for investigation, review and correction. |
+| Integrate | Inspect each source and its evidence. Assign a fresh integrator for each change, one at a time into the labels branch. Check what actually landed. | Separate assignment and integration status, exact source and target revisions and a method for resolving or escalating conflicts. |
+| Release layout work | Verify both labels together and supply the confirmed revision. If PR branches still need construction, delegate each to a fresh agent and check the planned diffs and bases. | Review boundaries that survive integration on a shared working branch. |
+| Labels come from different repositories instead | Integrate independent targets concurrently. Track each repository's PR, branches and revision pair. Verify the exact combination before releasing the dependent work. | A missing or incompatible change keeps the dependency open even when both workers report success. |
+
+**Result and limits:** The orchestrator can release the layout ticket on verified prerequisites. This is not a verified PR or a user merge.
+
+- **Current implementation:** [Planning](../skills/deku/workflows/feature/plan/step.md#map-internal-tickets-for-execution), [dispatch](../skills/deku/workflows/feature/implement/step.md), [confirmation](../skills/deku/workflows/feature/implement/integration.md) and the [integrator's method](../skills/deku/methods/integrate.md) guide the agents.
+
+## Hand off with a disputed integration
+
+**Intent and start:** The home label worker reports integration, but its source change exists only on the worker branch. The current conversation has little room for the next assignment.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Reconcile the report | Check the source, artifact, evidence and target. Record that the label passed its own check but is absent from the target. | A dependency gate based on actual integration. |
+| Recommend a fresh session | Save the graph, evidence and pending work. Explain why a fresh context would help and give the user a request to copy. | A voluntary handoff without a fixed threshold. |
+| The user stays | Delegate just the home integration as requested. Confirm the result and retain the other pauses. | Continuing authority and coordination in the same session. |
+
+**Result and limits:** The home label can be confirmed without releasing layout work. The other label and combined check are still missing.
+
+- **Current implementation:** [Coordination](../skills/deku/workflows/feature/implement/step.md) uses [Session handoff](../skills/deku/shared/handoff.md) and [integration confirmation](../skills/deku/workflows/feature/implement/integration.md).
+
+## Adjust the PR split within delegation
+
+**Intent and start:** The launch desk asks to move a format comment into the layout PR. In another variant, maintainers request separate label PRs. The user delegated the larger split and authorized work under it only for different maintainers.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Move the comment | Confirm the reviewer, behavior boundaries, order, delivery strategy and permission are unchanged. Record and explain the move. | A decision based on review and delivery impact, not line count. |
+| Different maintainers | Verify ownership, update the plan and prepare independent label assignments under the existing grant. | Separate checks of delegation and execution permission. |
+| Same maintainer | Hold affected work. Present the revised review boundaries and ask for plan agreement and renewed permission. | The original grant stops at its condition. |
+| User agrees only to the revised plan | Keep the assignments paused. Ask for the missing execution decision. | No repeat approval of the unchanged Specification. |
+
+**Result and limits:** The agent can resize tickets without changing the user's review agreement. Renewed permission still respects timing limits.
+
+- **Current implementation:** [PR split adjustments](../skills/deku/workflows/feature/implement/changes.md#the-design-still-holds) use the [permission check](../skills/deku/workflows/feature/plan/permission.md).
+
+## Revisit a failed design assumption
+
+**Intent and start:** An itinerary interviewer resumes with “Should we keep both?” The approved design assumes saved comparisons contain the destinations. A check of the opening question is independent.
+
+| Moment | User agent | Deku supplies |
+| --- | --- | --- |
+| Reproduce the report | Run the opening check while investigating saved comparisons and the resumed exchange. | Independent checks continue while affected work waits. |
+| The alternatives are missing | Explain why old choices cannot be recovered. Compare retaining more context for future saves with narrowing the promise. Recommend one without asking the user to reconstruct the incident. | A decision based on evidence, consequences and trade-offs. |
+| The user chooses unchanged storage | Revise the affected behavior and checks. Bring the revised design and any changed plan back for agreement and ask for execution permission. | One reply can settle all three decisions. |
+
+**Result and limits:** The original permission does not cover changed behavior. Keep the independent result and identify exactly what may resume.
+
+- **Current implementation:** [Design changes](../skills/deku/workflows/feature/implement/changes.md#the-design-changes) call for [question guidance](../skills/deku/methods/ask-questions.md) and [Specification agreement](../skills/deku/workflows/feature/design/step.md#agree-on-the-design).
