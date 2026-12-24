@@ -15,3 +15,5 @@ In OMP, run `/skill:deku` followed by your request. To load the installed copy e
 ## Maintain
 
 Keep the entry point and its references together in [`skills/deku/`](skills/deku/). Update affected [interaction cases](docs/use-cases.md) when behavior changes. Before publishing, install the candidate in an unrelated project and use OMP with only that copy to start a design and resume a synthetic pipeline. Check that the references resolve and prior decisions survive without an MCP server.
+
+Let editors wrap Markdown prose. Do not hard-wrap it at 80 characters.
