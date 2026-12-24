@@ -22,6 +22,6 @@ Discuss quality, missed requirements, rework and whether the user understands an
 
 Recommend improvements wherever the evidence points.
 
-Recommend useful local changes even for one-off problems. Respect project requirements, explain each trade-off and say how to check the change. Keep local evidence private.
+Recommend useful local changes even for one-off problems. Respect project requirements. For each change, tell the user what improves, what could get worse, and how to check it. Keep local evidence private.
 
 Let the user decide what to discuss, dismiss, file or authorize for each one. Take no automatic action. Save the conclusions, decisions and open observations privately in `retrospective.md` with evidence links.
