@@ -14,6 +14,6 @@ Pick the smallest illustration that makes the point clear:
 - Changes to an existing design: a diff.
 - Competing approaches: a comparison table.
 - User-facing behavior: a concrete example.
-- Agent instructions: the proposed wording itself.
+- Agent instructions: the proposed wording itself. If the change affects a reply, follow [Comparing replies](../references/agent-instructions.md).
 
 Number questions in a round and give each a short, descriptive title. Label alternatives so the user can answer by reference. Ask each question once, in its own place rather than again in a closing summary. Where possible, phrase it so that “yes” accepts your recommendation. Make it easy to choose another option or suggest something different.

@@ -253,7 +253,16 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | An older workflow exposed the identifier | The original instructions are unavailable. The current rule and observed public previews omit the identifier. Note the missing original and skip looking for another preview from the retired workflow: it would not change the recommendation. Recommend stopping product work. Ask whether to stop as the next choice, even if it is the first. | A decision for the user, without a proposed fix, wording, plan or request for permission. |
 | The current workflow may still expose it | The current rule requires four columns but the available previews do not show what happens for a public audience. Generate a public preview with a synthetic receipt. If it exposes the identifier, explain why the current output differs from the intended public preview. Ask the next design question without an extra approval round. | A focused check when its result could change the recommendation, then design for the confirmed gap. |
 | Decide together when work is needed | Compare omitting the column with leaving it blank. Explain which difference to inspect and why. Ask separately what to do when the audience is unknown. Wait for those answers before proposing the exact wording. For a new request to show the receipt date, discuss the intended display without asking for an incident report. | Rounds of independent choices, small illustrations and a working Specification, including observable checks. |
+| Review wording for the public preview | Show the proposed wording and compare the replies below for the same input. Ask whether the wording matches the agreed behavior. | A concrete difference to review without authorizing an edit. |
 | Change the method for this run | Explain the consequences of an explicit exception. Record its scope and what remains unchecked. | Advice for this pipeline, not new defaults, permission or evidence of skipped work. |
+
+Check the previews below because the public reply must omit the member identifier column, not leave it blank.
+
+**Input:** “Show a public preview for a May 7 receipt for a mug ($12), member ID DEMO-17.”
+
+| Current reply (observed in this scenario) | Intended reply (illustrative) |
+| --- | --- |
+| Date: May 7; Item: mug; Total: $12; Member ID: DEMO-17 | Date: May 7; Item: mug; Total: $12 |
 
 **Result and limits:** A recommendation to stop product work does not close the pipeline. If the user agrees to stop, [start early closure](#end-product-work-when-no-change-is-needed). Evidence that does not justify a change does not prove the old problem cannot recur. The private records distinguish decisions, open questions and evidence. To investigate a confusing question later, follow the exchange to the actual guidance and its revision or preserved wording. A reference alone does not establish that the agent read it.
 
