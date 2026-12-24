@@ -43,10 +43,12 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | --- | --- | --- |
 | Choose a session | Recommend a fresh perspective. Save the handoff for the user to start a new conversation or stay if preferred. | One discussion across the pipeline, not one per agent. |
 | Reconstruct the exchange | Bring back both the initial and positive notes. Compare the delivered instructions and surrounding guidance with today's wording. Name missing evidence. | Links to the original question, reply and aftermath where recoverable. |
-| Investigate the work | Look for unmarked misses and useful interventions across assignments. Separate observations, supported causes and hypotheses. | Focused investigations when useful, including project and environment issues outside Deku. |
+| Investigate the work | Look for unmarked misses and useful interventions across assignments. A delegate loaded an irrelevant diff-review skill during a Specification read. The record shows one extra read, not a changed review. Another skill was installed but unused. | Focused investigations when useful, including project and environment issues outside Deku. Installation alone is not interference. |
+| Trace causes | Two sources supplied the same writing guidance. A retry in an isolated workspace resolved a path error. The cause of a separate missed question is unknown. | Separate observations, supported causes and hypotheses. |
+| Recommend local changes | Lead with what mattered most. Suggest narrowing the local skill trigger to diff reviews; less explicit requests may need to name the skill. Check that a Specification read skips it and a diff review still loads it. Keep the required project guide and replace the optional copy with a link. The link needs an accessible target; check that a fresh delegate can open the guide and receives the rule only once. | Concrete local advice with trade-offs and checks, without changing settings. |
 | Decide together | Discuss quality, maintainability, rework, interruptions and recorded time and cost. Ask what to change. | The user decides which improvements to discuss, dismiss, file or authorize. |
 
-**Result and limits:** The discussion can inform future changes. It does not authorize filing issues, changing the method or ending a paused pipeline.
+**Result and limits:** Keep local evidence private. The discussion can inform future changes. It does not authorize filing issues, changing the environment or method, or ending a paused pipeline.
 
 - **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#closure-and-retrospective) uses the [shared handoff](../skills/deku/shared/handoff.md) and [Retrospective](../skills/deku/workflows/feature/retrospective/step.md).
 

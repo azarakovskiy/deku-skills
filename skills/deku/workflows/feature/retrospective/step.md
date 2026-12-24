@@ -12,10 +12,16 @@ Use the [original exchanges and instruction evidence](../../../shared/workspace.
 
 Compare the guidance and surrounding instructions actually delivered then with today's wording. Cite the original evidence separately from the rule the user can edit today.
 
+Use only pipeline evidence to assess conflicting instructions, irrelevant skill triggers, duplicate reads and setup problems. Distinguish available guidance from what each agent received and used. Separate extra work from changed outcomes.
+
 ## Discuss what to change
 
-Lead with what mattered most. Trace problems to earlier decisions where the evidence supports the connection. Separate observations, supported causes and hypotheses. Consider the method, repository conventions, tools, development environment, available information, responsibilities and circumstances specific to the change. Distinguish problems in Deku from project or environment problems.
+Lead with what mattered most. Trace problems to earlier decisions where the evidence supports the connection. Separate observations, supported causes and hypotheses. Consider the method, repository conventions, tools, development environment, available information, responsibilities and circumstances specific to the change. Say whether Deku, project rules or local setup contributed, alone or together. State what’s uncertain.
 
 Discuss quality, missed requirements, rework and whether the user understands and can maintain the result. Distinguish useful interruptions from avoidable ones. Use recorded time and cost where available, including retries, reviews and corrections. Ask what the user would change.
 
-Recommend improvements wherever the evidence points. Let the user decide what to discuss, dismiss, file or authorize for each one. Take no automatic action. Save the conclusions, decisions and open observations privately in `retrospective.md` with evidence links.
+Recommend improvements wherever the evidence points.
+
+Recommend useful local changes even for one-off problems. Respect project requirements. For each change, tell the user what improves, what could get worse, and how to check it. Keep local evidence private.
+
+Let the user decide what to discuss, dismiss, file or authorize for each one. Take no automatic action. Save the conclusions, decisions and open observations privately in `retrospective.md` with evidence links.
