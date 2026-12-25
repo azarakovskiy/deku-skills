@@ -2,7 +2,7 @@
 
 ## Reconcile the plan
 
-Start with the saved progress. If work could have reached the Git host, [request a read-only observation](../workflows/feature/observe-pr/step.md) of every planned PR, including any missing from the records. Compare assignments and integration records with the actual Git branches, revisions and working changes. Investigate discrepancies without changing the work.
+Start with the saved progress. If work could have reached the Git host, [reconcile host state](../workflows/feature/observe-pr/step.md) for every planned PR, including any missing from the records. Compare assignments and integration records with the actual Git branches, revisions and working changes. Investigate discrepancies without changing the work.
 
 Match checks, reviews and findings to the revisions and shared inputs they cover. Distinguish current, superseded, renewed and missing results. Check the user's actual answers and conditions against the current work. Keep exact identifiers and evidence in the [workspace](workspace.md), even when the answer is brief.
 

@@ -16,7 +16,9 @@ When the user continues here or returns after design, [plan the whole change](pl
 
 ## Implement
 
-[Coordinate authorized assignments](implement/step.md) through confirmed integration. As each PR's change becomes complete, check its full diff and base against the plan. Report what integrated and which checks ran. Integration alone does not verify a PR.
+[Coordinate authorized assignments](implement/step.md) through confirmed integration. While the work is underway, run the checks you need to decide what to do next, confirm integration or let dependent work start. Run any checks the project requires along the way.
+
+As each PR's change becomes complete, check its full diff and base against the plan. Report what integrated and which checks ran. Integration alone does not verify a PR.
 
 ## Verify each complete PR
 
@@ -24,7 +26,9 @@ Check [permission](plan/permission.md) for the work. Pin this PR's clean Candida
 
 ### Check and review
 
-Run [checks](check/step.md) and [independent reviews](review/step.md) in parallel. Give each agent the complete change, exact revisions, relevant original PR plan, evidence and [workspace guidance](../../shared/workspace.md). If work could have reached the Git host, [delegate observation](observe-pr/step.md) alongside them.
+Once the PR is complete, see which results still hold for the integrated change. Run the remaining checks and reviews in parallel where you can.
+
+Use the [verification plan](plan/step.md#plan-verification) to assign [checks](check/step.md) and [independent reviews](review/step.md). Give each agent the complete change, exact revisions, relevant original PR plan, evidence and [workspace guidance](../../shared/workspace.md).
 
 Where behavior spans PRs or repositories, also check and review their interactions on the exact combination of integrated revisions. Keep that coverage pending until the combination is available.
 

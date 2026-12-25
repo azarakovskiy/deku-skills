@@ -109,7 +109,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Recover progress | Compare the saved assignments with Git. Have an observer check each planned PR against the Git host. | Read-only reconciliation, including missing or conflicting records. |
+| Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps for each planned PR. Delegate investigation if the records disagree. | Read-only reconciliation, including PRs missing from the records. |
 | Account for the results | Separate the superseded notice check and reviews from the current identifier check, renewed package job and missing verification. | Coverage by exact revision, with links to the original answers and evidence. |
 | Answer and stop | Explain what remains, the stopping point, any known cause, possible loss of unsaved work, continuing permission and the next action. | A status answer without resuming execution. |
 
@@ -124,7 +124,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Resume | Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
-| Finish verification | Run the missing byte comparison and renew affected independent reviews alongside host observation. Check the original findings against the corrected text. | Separate records for renewed results and superseded findings. |
+| Finish verification | Run the missing byte comparison and renew affected independent review conclusions. Check the original findings against the corrected text. Check the host early only if the answer could change the next step. | One verification record linking current and superseded results and showing what remains open. |
 | The head or target moved instead | Reassess coverage, including related PRs. Resolve routine conflicts in scope. Bring incompatible behavior back to the user. | Renewed verification on the affected revisions and a decision when the agreement no longer holds. |
 
 **Result and limits:** An explicit continuation can resume authorized work. It does not turn the earlier check or a closed bot comment into an independent review of the correction.
@@ -137,7 +137,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Open the draft | Match the diff and base to the plan, look for an existing PR and create or update only the authorized draft. | Opening independent of verification and the rest of the stack. |
+| Open the draft | Match the diff and base to the plan. Use current host evidence, or check for an existing PR before creating one. Create or update only the authorized draft. | Opening independent of verification and the rest of the stack. |
 | Explain the change | Show the review scope, where to start, before and after, risks, reversibility and applicable deployment steps. | A concise description with shareable evidence and outstanding gaps. |
 | Correct the wording | Refresh the existing draft and description within permission. | Evidence for the correction, distinct from earlier results. |
 
@@ -151,13 +151,13 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Check each draft | After checks and reviews, match the host's open draft, head, target branch and current target revision to the evidence. Check mergeability separately from CI. | A fresh delegated snapshot at handoff, including the actual inputs of any hosted test merge. |
+| Check each draft | Take a fresh host snapshot of this draft and every interacting PR immediately before handoff. Match their state and revisions to the plan and evidence. Check mergeability separately from CI. | Orchestrator-owned observation, including the actual inputs of any hosted test merge. |
 | Account for gaps | Name each conflict, unknown result, missing or failed check, missing review or unresolved finding. | A hold until the specific gap is resolved on the current Candidate. |
 | Hand back a verified draft | Explain responsibilities, decisions, corrections and uncertainty. Link the draft and evidence, including final wording and exchanges for instructions. Explain how to try it. | A handoff for human review, not publication or merge. |
 
 **Result and limits:** One verified draft cannot establish readiness for the other release lines.
 
-- **Current implementation:** The [orchestrator](../skills/deku/workflows/feature/observe-pr/step.md) delegates [observation](../skills/deku/methods/observe-pr.md) for [draft return](../skills/deku/workflows/feature/deliver/step.md).
+- **Current implementation:** [Draft return](../skills/deku/workflows/feature/deliver/step.md) uses [Git host observation](../skills/deku/workflows/feature/observe-pr/step.md) and the [verification record](../skills/deku/shared/workspace.md#verification).
 
 ## Return after human review
 
@@ -165,7 +165,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Reconcile the plan | Observe every planned PR. Distinguish an open draft, publication, closure without merge and a confirmed merge. | Host evidence for each decision, not a continuous monitor. |
+| Reconcile the plan | Account for every planned PR. Reuse current host evidence and check what is missing or stale. Distinguish an open draft, publication, closure without merge and a confirmed merge. | Host evidence for each decision, not a continuous monitor. |
 | The user requests changes | Correct within permission and renew affected checks and reviews. Keep a published PR published. | Current evidence and gaps without requiring another draft or taking over publication or merge. |
 | Decide whether closure can start | Confirm the complete set of merges for normal closure. An explicit early stop can start closure with unmerged PRs. | A pause starts no closure work. Either way into closure, the Retrospective, preservation and cleanup choices still apply. |
 
@@ -180,12 +180,12 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Identify the changes | Check each clean head against its target branch and exact target revision. Identify the pair that must work together. | A Candidate revision for each complete PR, distinct from a hosted test merge. |
-| Check and review | Run CLI checks alongside a fresh Specification reviewer and a fresh standards reviewer per PR. Give each the full change, relevant originals and related revisions. | Separate methods and evidence records. Reviewers report consequential risks beyond their primary question too. |
-| Assess coverage | Compare the independent reports with observed output and exit statuses. Match any hosted result to what it actually tested. | Evidence tied to the exact changes, including interactions, gaps and links to hosted results. |
+| Check and review | Run CLI checks alongside two fresh independent reviewers. Ask one whether the combined behavior meets the Specification and the other whether the change meets both repositories' standards. Give each the complete changes, relevant originals and exact revisions. | Distinct questions for a cross-PR risk. Reviewers report consequential risks beyond their primary question too. |
+| Assess coverage | Compare the independent reports with observed output and exit statuses. Match any hosted result to what it actually tested. | One verification record linking original evidence for each PR and their interaction, with any gaps. |
 
 **Result and limits:** A passing check on another head does not establish current coverage. Local verification does not establish [live PR state](#return-only-verified-drafts).
 
-- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#verify-each-complete-pr) combines [checks](../skills/deku/workflows/feature/check/step.md) and [independent review](../skills/deku/workflows/feature/review/step.md). Each [reviewer](../skills/deku/methods/review.md) uses the [Specification](../skills/deku/methods/review-specification.md) or [standards](../skills/deku/methods/review-standards.md) method. [Workspace](../skills/deku/shared/workspace.md) covers provenance.
+- **Current implementation:** [Plan verification](../skills/deku/workflows/feature/plan/step.md#plan-verification) scopes [checks](../skills/deku/workflows/feature/check/step.md) and [independent review](../skills/deku/workflows/feature/review/step.md). Each [reviewer](../skills/deku/methods/review.md) uses the [Specification](../skills/deku/methods/review-specification.md), [standards](../skills/deku/methods/review-standards.md) or both methods, as assigned. [Workspace](../skills/deku/shared/workspace.md) covers evidence and provenance.
 
 ## Choose evidence for an independent change
 
@@ -193,17 +193,17 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Choose checks | Focus a small correction on the original failure. For a substantial feature, cover important scenarios, failures and interactions. | Evidence proportional to risk and how easily mistakes could escape notice. |
+| Plan a small change | Confirm that a correction affects only the receipt notice. When the PR is complete, give one independent reviewer both review methods and a direct check of the wording the CLI sends to the display. | A focused check and one review when the effects are isolated and project requirements allow it. |
 | Show the result | Keep the CLI output and compare bytes. Explain what only the physical display can establish. | A different presentation format where useful, an explicit gap where required behavior is still unverified. |
 | Consider a video | Explain its additional value and ask before spending the extra effort. | Optional demonstrations separate from required verification. |
 
 **Result and limits:** A correct output stream alone does not establish that the screen shows the entire receipt.
 
-- **Current implementation:** The [orchestrator](../skills/deku/workflows/feature/check/step.md) assigns checks. The [checker](../skills/deku/methods/check.md) selects evidence.
+- **Current implementation:** The [plan](../skills/deku/workflows/feature/plan/step.md#plan-verification) sets the scope. The [orchestrator](../skills/deku/workflows/feature/check/step.md) assigns checks. The [checker](../skills/deku/methods/check.md) selects evidence.
 
 ## Distinguish skipped, missing and completed independent reviews
 
-**Intent and start:** The user asks whether a small CLI change is verified. In one run they skip the standards review for this PR. In another, neither reviewer has responded.
+**Intent and start:** The user asks whether a small CLI change is verified. One independent review would normally cover the Specification and standards. In one run the user skips standards coverage for this PR. In another, the reviewer has not responded.
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
@@ -222,8 +222,8 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Decide | Assess each finding against the change and evidence. Keep the response and rationale, including rejected advice. | The orchestrator owns the decision even when it delegates investigation. |
-| Correct and recheck | Delegate routine corrections, confirm integration and check each original failure. Close on conclusive evidence, return narrow questions to the reviewer or get fresh independent judgment for broad changes. | A fix report alone cannot close a finding. |
-| A shared input changes | Trace effects on both PRs, even when only the Specification changed. Keep superseded results, renew only affected checks and reviews and explain each reuse. | Coverage tied to what changed, not just which files moved. |
+| Correct and recheck | Delegate the related corrections and wait for both to integrate before rechecking each original failure. Close on conclusive evidence, return narrow questions to the reviewer or get fresh independent judgment for broad changes. | A focused recheck of the batch. A fix report alone cannot close a finding. |
+| A shared input changes | Trace effects on both PRs, even when only the Specification changed. Keep superseded results, renew only affected checks and review conclusions and explain each reuse in the verification record. | Coverage tied to what changed, not just which files moved. |
 
 **Result and limits:** Routine corrections need no new approval within scope. The user learns what changed and why.
 
@@ -235,8 +235,8 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Investigate the conflict | Check the current CLI and compare the reported importer requirement with the Specification. | Continue corrections while progress is demonstrable, not for a fixed number of attempts. |
-| Bring back the decision | Explain the incompatible outcomes, recommend which behavior to preserve and ask the user to decide. | A pause for affected work, not permission to change the agreement. |
+| Recheck the fixes | Check the current CLI after the related fixes land. Compare the still-failing importer case with the Specification. | Evidence that the original finding persists. |
+| Bring back the decision | Stop automatic correction. Say what you tried, what still fails and which behavior you recommend keeping. Ask the user to decide. | An unverified handoff for affected work, not permission to change the agreement. |
 
 **Result and limits:** The finding stays open. The user decides whether the CLI contract should change.
 

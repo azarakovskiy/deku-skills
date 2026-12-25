@@ -10,6 +10,14 @@ Show the human review order separately from implementation, merge and deployment
 
 For each manual or irreversible operation, include instructions in the plan for the relevant PR: who does what, when it's safe to proceed and how to recover or what cannot be undone. Planning an operation doesn't authorize it.
 
+## Plan verification
+
+What could go wrong with each PR? How would you catch it? Include the checks and reviews you'll need in the plan, starting with what the project requires. Revisit them if you find new risks as you work.
+
+If you know the change is isolated, one independent reviewer can usually cover both the Specification and the project's standards. If the behavior changes, try it out. One focused check may be enough, and the reviewer can run it.
+
+Look further when a change affects routing, permissions, a shared rule or how PRs work together. Do the same if you're unsure what else could break. Where you need separate reviewers, give each a different question.
+
 ## Map Internal tickets for execution
 
 While planning, start the Internal-ticket graph in `progress.md`. Map the major assignments and their dependencies across repositories. Link each ticket to one planned PR. Several tickets can contribute to one PR.
