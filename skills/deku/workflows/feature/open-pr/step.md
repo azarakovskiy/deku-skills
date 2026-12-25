@@ -1,6 +1,6 @@
 # Open the draft
 
-Check that permission covers the branch and draft operations. Match the repository, complete diff and intended base to the agreed review scope. [Check for an existing PR](../observe-pr/step.md) before creating one. If its state or revisions differ unexpectedly, reconcile them before writing. Protect other people's changes.
+Check that permission covers the branch and draft operations. Match the repository, complete diff and intended base to the agreed review scope. Before creating a PR, [check for an existing one](../observe-pr/step.md) using current evidence or permitted reads. If its state or revisions differ unexpectedly, reconcile them before writing. Protect other people's changes.
 
 Create or update the authorized draft for this Candidate. Save the link and revisions. Opening a draft does not verify it. If you can't open or update it, explain what prevents that operation and continue other authorized work.
 

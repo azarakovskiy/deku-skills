@@ -109,7 +109,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps for each planned PR. Delegate investigation if the records disagree. | Read-only reconciliation, including PRs missing from the records. |
+| Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps for each planned PR only with permitted host access. Delegate investigation if the records disagree and permission allows it. | Read-only reconciliation, including PRs missing from the records. |
 | Account for the results | Separate the superseded notice check and reviews from the current identifier check, renewed package job and missing verification. | Coverage by exact revision, with links to the original answers and evidence. |
 | Answer and stop | Explain what remains, the stopping point, any known cause, possible loss of unsaved work, continuing permission and the next action. | A status answer without resuming execution. |
 
@@ -207,7 +207,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Skip one review | Explain the consequence, record the user's decision and scope, and continue the other authorized work. | A run-specific exception, not a change to repository requirements. |
+| Skip standards coverage | Explain the consequence, record the user's decision and scope, and continue the other authorized work. | A run-specific exception, not a change to repository requirements. |
 | Receive no report | Identify missing independent evidence and the practical blocker. Preserve partial work. | No inferred waiver or successful review. |
 | Receive a request for changes | Keep the completed report and assess its findings. | A correction decision rather than another missing response. |
 

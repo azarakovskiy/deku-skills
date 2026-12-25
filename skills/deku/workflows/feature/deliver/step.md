@@ -2,7 +2,9 @@
 
 After checks and reviews finish, take a fresh look at the draft and every PR it interacts with, immediately before you hand it back. Compare what you find with the plan and the evidence.
 
-Use [Git host observation](../observe-pr/step.md) for this snapshot, including when a gap requires an unverified handoff. Confirm all of the following before calling the draft verified:
+Use [Git host observation](../observe-pr/step.md) to take this snapshot with permitted access, even if another gap already prevents verification. If you cannot take it, report the gap and leave the draft unverified.
+
+Confirm all of the following before calling the draft verified:
 
 - The planned PR is open and still a draft. It can merge cleanly. Passing CI alone doesn't establish this.
 - Each observed head, target branch and current target revision matches the corresponding Candidate. The interaction checks and reviews cover that exact combination of revisions.

@@ -2,7 +2,7 @@
 
 Give each review to a fresh native subagent independent of the authors and other reviewers. Give it the review instructions, methods and original sources for the questions you want it to answer.
 
-Use [Review the integrated change](../../../methods/review.md) and the methods and originals for each assigned question:
+For every review: [Review the integrated change](../../../methods/review.md).
 
 - [Specification review](../../../methods/review-specification.md): the agreed Specification and relevant decisions.
 - [Standards review](../../../methods/review-standards.md): the applicable repository standards and guidance.
