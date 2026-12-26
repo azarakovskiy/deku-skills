@@ -10,8 +10,12 @@ For a significant change, check [delegation and execution permission](../plan/pe
 
 ## The design changes
 
-If a discovery changes intended behavior, architecture, scope or a material assumption, pause only the work that depends on it. Investigate the original evidence. Explain which assumption failed, what you found, what remains unknown and the consequences.
-
-Ask the user for a decision, not to reconstruct the incident. Use [Asking questions](../../../methods/ask-questions.md) to compare viable responses and recommend one.
+If a discovery changes intended behavior, architecture, scope or a material assumption, pause only the work that depends on it. Investigate the original evidence. [Explain the finding and ask for a decision](#explain-the-finding).
 
 [Revise the Specification and obtain agreement](../design/step.md#maintain-the-specification). Show any affected [PR plan](../plan/step.md) alongside it. Resume dependent work only after the user agrees to the revised design and any changed plan and [explicitly authorizes execution](../plan/permission.md) for that work. One reply can cover all three decisions.
+
+## Explain the finding
+
+Explain which assumption failed, what you found, what remains unknown and the consequences. Say what remains approved. For a failed check, show the concrete case and compare expected and actual behavior. Distinguish a synthetic test from the original problem.
+
+Ask the user for a decision, not to reconstruct the incident. Follow [Asking questions](../../../methods/ask-questions.md).

@@ -22,7 +22,7 @@ Before proposing a fix, explain what still differs and why it matters. If the ev
 
 Continue design for a current gap or an unmet new requirement without an extra approval round. A new requirement needs no incident report.
 
-Settle consequential engineering choices, responsibilities and trade-offs. When instructions are the product, agree on the behavior first, then refine the actual wording with the user.
+Settle consequential engineering choices and responsibilities. When instructions are the product, agree on the behavior first, then refine the actual wording with the user.
 
 Design verification alongside the solution. Agree on observable behavior, where to observe it and what evidence would establish success. Prefer existing public interfaces and the highest practical level of testing. Explain what the proposed checks cover and what they miss. Leave individual test design and implementation to the implementing agents.
 
@@ -45,7 +45,7 @@ A small change should have a small Specification.
 
 When every consequential decision is settled or explicitly delegated, have a fresh subagent [read the Specification as an implementer](../../../methods/read-specification.md). Give it the Specification and access to the repository without explaining what you intended. Wait for its findings. Resolve them against the agreed decisions and bring genuinely unresolved choices back to the user. Update the Specification before presenting it.
 
-Present the whole design in brief and link the Specification. Include scope, acceptance conditions, engineering choices, assumptions, delegated decisions and proposed checks. Ask for explicit agreement to this design.
+Present the whole design in brief and link the Specification. Include scope, acceptance conditions, engineering choices, assumptions, delegated decisions and proposed checks. Lead with how the change will work. Highlight material changes since the last discussion and explain their effects. Where wording itself matters, show the changed passages. Ask for explicit agreement to this design.
 
 Only if one PR looks likely, explain why it should suffice and ask separately whether the user authorizes implementation of this design once the PR plan is approved or delegated. Otherwise leave execution permission until the user can see the proposed split. One reply can cover both decisions. Design agreement alone does not authorize implementation.
 

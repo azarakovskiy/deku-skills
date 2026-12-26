@@ -26,6 +26,6 @@ Agents own the division of work. A fresh subagent can help assess assignment siz
 
 ## Before the user leaves
 
-Show the plan. Explain how far work can proceed unattended, where the user will need to intervene or open another session, and which actions remain theirs.
+Show the plan. After a handoff, distinguish what Design established from what remains to implement and verify. Name the cases that matter to the decision and what should happen in each. Explain how far work can proceed unattended, where the user will need to intervene or open another session, and which actions remain theirs.
 
 Establish [plan agreement and execution permission](permission.md). Use [Asking questions](../../../methods/ask-questions.md) for missing decisions.
