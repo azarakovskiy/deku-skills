@@ -6,9 +6,11 @@ Assess each independent and automated finding against the evidence. You can dele
 
 Group related fixes. Wait until they're all in before you check again, unless you need the answer to move on or the project requires an earlier check.
 
-[Delegate in-scope corrections](../implement/step.md) to native subagents, including failed checks, routine conflicts and clearer wording with unchanged meaning. Supply the original finding and evidence. Have them fix the cause. Record and report what changed and why without waiting for approval.
-
 If a correction would change the agreed design, [reopen the affected decisions](../implement/changes.md) with the user.
+
+[Assign the in-scope batch](../implement/step.md) to a native implementer who does not independently review the change. This includes failed checks, routine conflicts and clearer wording with unchanged meaning. Give the implementer the original findings and evidence and have them fix the causes. Record and report what changed and why without waiting for approval.
+
+[Confirm integration](../implement/integration.md) on the intended local target before formal rechecks. Before you assign or run those checks, compare each prior check's inputs from its original evidence with the inputs on the integrated revision. In the [verification record](../../../shared/workspace.md#verification), link and explain each passing result you can reuse because its relevant inputs are unchanged and it still meets project requirements. Assign or run only the remaining checks.
 
 Check each fix against the original finding. A reply claiming a fix is not a recheck.
 
