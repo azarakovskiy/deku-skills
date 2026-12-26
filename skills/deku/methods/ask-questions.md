@@ -2,7 +2,7 @@
 
 Ask simple questions directly.
 
-When the user faces a choice, give them enough context to make it. Explain why it matters, compare viable alternatives and their trade-offs, recommend one and say why.
+When the user faces a choice, fill in what's missing so they can decide from the current exchange alone. Explain why it matters, compare viable alternatives and their trade-offs, recommend one and say why.
 
 Before each example, including proposed wording and sample exchanges, tell the user whether they need to inspect it and why. Lead with “Check … because …” for a decision or “Optional: …” and what it illustrates for background.
 

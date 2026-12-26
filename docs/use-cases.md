@@ -231,16 +231,16 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 ## Stop a stalled independent correction for a decision
 
-**Intent and start:** The agreed CLI must fail with no standard output for a missing file. An importer expects a successful fallback. Earlier attempts to satisfy one broke the other.
+**Intent and start:** The importer aborted during intake when a file was missing. The approved CLI contract for a missing file is a nonzero exit status and empty stdout. The importer should show a fallback label.
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Recheck the fixes | Check the current CLI after the related fixes land. Compare the still-failing importer case with the Specification. | Evidence that the original finding persists. |
-| Bring back the decision | Stop automatic correction. Say what you tried, what still fails and which behavior you recommend keeping. Ask the user to decide. | An unverified handoff for affected work, not permission to change the agreement. |
+| Recheck the fixes | After the missing-file mapping fix lands, retry with a synthetic missing CSV file. Check the CLI and importer against their expected behavior. | Evidence that the importer finding persists. |
+| Bring back the decision | Pause the stalled importer work. In the synthetic check, the CLI still exits nonzero with empty stdout, as approved. The importer should show a fallback label but still aborts after the retry. Ask whether to handle fallback in the importer or reopen the CLI contract to return a label. Recommend handling it in the importer to preserve the approved CLI behavior. | An unverified handoff for affected work, not permission to change the agreement. |
 
-**Result and limits:** The finding stays open. The user decides whether the CLI contract should change.
+**Result and limits:** The finding stays open. The stall does not change the CLI contract or its approval.
 
-- **Current implementation:** [Correction](../skills/deku/workflows/feature/correct/step.md) separates routine work from changes to agreed behavior.
+- **Current implementation:** [Correction](../skills/deku/workflows/feature/correct/step.md) uses [Explain the finding](../skills/deku/workflows/feature/implement/changes.md#explain-the-finding) when work stalls.
 
 ## Start an independent design from an incident
 
@@ -275,7 +275,7 @@ Check the previews below because the public reply must omit the member identifie
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Check the written design | Give a fresh reader the Specification and repository access without briefing it on the answers. Resolve gaps and take consequential choices back to the user. | An independent reader's method, distinct from a recommendation to change sessions. |
-| Seek agreement | Link the Specification and explain the design as a whole, including assumptions, delegation and checks. Only if one PR looks likely, explain why and ask separately about execution. | One agreement on the presented version. Otherwise the execution question waits for a proposed PR split. |
+| Seek agreement | Public receipt exports omit the member-ID column. Private exports keep it for reconciliation. Explain the review change: leaving the column blank triggered a warning for the public consumer. Link the Specification and present the whole design, including scope, acceptance conditions, engineering choices, assumptions, delegated decisions and checks. Ask for design agreement. Only if one PR looks likely, explain why and ask separately about permission to implement once the plan is approved or delegated. | One agreement on the presented version. Otherwise the execution question waits for a proposed PR split. |
 | Record the answer | Preserve the actual answer, its conditions and the version it covers. Link a submitted form to its call; an interrupted form settles nothing. | Separate records of agreement and any explicit execution permission. |
 | Leave or stay | Save the next action. Recommend a fresh session for planning and give a request to copy. Let the user continue here instead. | A voluntary handoff. No fresh planning conversation is required. |
 
@@ -291,7 +291,7 @@ Check the previews below because the public reply must omit the member identifie
 | --- | --- | --- |
 | Find the agreement | Search active overviews by repository and request. If both a wording change and a printer change fit, show names and progress and wait for a choice. | A searchable index and a route to the selected workflow. |
 | Continue here instead | Use the same saved Specification, decisions and permissions. | A voluntary session change, not a second design interview. |
-| Show the review scope | Propose one PR against `main` for the one output change. Explain dependencies and distinguish human review order from implementation, merge and deployment. | Guidance for the fewest reviewable PRs, including nested groups across repositories. |
+| Show the review scope | Design settled the change from `Package` to `Parcel` on the packing label. Propose one PR against `main` to update the packing label template. Check that the packing label says `Parcel` and the receipt label stays unchanged. Explain dependencies and distinguish human review order from implementation, merge and deployment. | Guidance for the fewest reviewable PRs, including nested groups across repositories. |
 | Explain the handoff | After release, the supervisor must recycle the printer and print a test label. Explain who restores the last good release if that fails. | Instructions for manual and irreversible steps, including limits on recovery and unattended work. |
 
 **Result and limits:** The user can consider the whole plan before deciding whether to start. Including the printer operation in the plan does not authorize it.
@@ -379,7 +379,7 @@ Check the previews below because the public reply must omit the member identifie
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Reproduce the report | Run the opening check while investigating saved comparisons and the resumed exchange. | Independent checks continue while affected work waits. |
-| The alternatives are missing | Explain why old choices cannot be recovered. Compare retaining more context for future saves with narrowing the promise. Recommend one without asking the user to reconstruct the incident. | A decision based on evidence, consequences and trade-offs. |
+| The alternatives are missing | The original report was “Should we keep both?” In a separate synthetic test, expect the resumed exchange to compare Lyon and Ghent. Neither name is recoverable from the saved comparison. Compare retaining more context for future saves with narrowing the promise for incomplete old saves and offering to restart. Recommend narrowing the promise: new fields cannot recover missing names. | A decision based on the test and its limits. The opening check is unaffected. |
 | The user chooses unchanged storage | Revise the affected behavior and checks. Bring the revised design and any changed plan back for agreement and ask for execution permission. | One reply can settle all three decisions. |
 
 **Result and limits:** The original permission does not cover changed behavior. Keep the independent result and identify exactly what may resume.
