@@ -6,13 +6,9 @@ Check that permission covers the branch and draft operations. Match the reposito
 
 ## Describe the PR
 
-When drafting on the user's behalf:
-
-Match the user's voice when you have examples. Make requests specific. Preserve the facts, the user's intent and any uncertainty. Use private observations as context. Keep text the user supplies for publication unchanged unless they ask for edits.
+When drafting for the user, follow [Write on the user's behalf](../../../methods/write-on-behalf.md).
 
 Include only details and evidence safe to share with this PR's audience. Keep private records private. If you're unsure, ask the user privately before posting.
-
-If you delegate the draft, give the writer these instructions, the voice guidance itself (the five opening sentences of `SKILL.md`), relevant sources and any examples of the user's voice. Give them the wording, not the router. Drafting does not authorize a host write.
 
 Help the reviewer understand the change before reading the diff. Keep the description brief and use the repository's terms. Use these headings where they apply. Refresh the description as evidence arrives.
 

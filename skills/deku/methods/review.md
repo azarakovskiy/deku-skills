@@ -2,7 +2,7 @@
 
 Read your assigned methods and originals. Leave the change under review unchanged.
 
-On the first pass, inspect the complete integrated change against the assigned target, including interactions with related revisions.
+On the first pass, inspect the complete integrated change within your assigned scope against the assigned target revisions. Trace the full affected behavior, including interactions with related revisions and effects outside the changed files.
 
 What’s changed since the last review? Start there. Follow the change through any rules, inputs or other PRs it affects. Revisit only the conclusions that could change. If you can’t tell whether the earlier review still holds, widen the review.
 

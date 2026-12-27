@@ -146,7 +146,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 **Result and limits:** The user can inspect the draft immediately. Opening it does not establish a passing check, a review or a merge.
 
-- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#verify-each-complete-pr) selects [draft opening and description](../skills/deku/workflows/feature/open-pr/step.md).
+- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#verify-each-complete-pr) selects [draft opening and description](../skills/deku/workflows/feature/open-pr/step.md), which uses [Write on the user's behalf](../skills/deku/methods/write-on-behalf.md).
 
 ## Return only verified drafts
 
