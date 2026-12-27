@@ -2,7 +2,7 @@
 
 ## Start from the checkpoint
 
-Start with saved progress and verification. Check the original answers and conditions that govern the next action. Reopen relevant sources for conflicts or unclear coverage. Rebuild only missing or stale state from originals and current evidence. If permission is unclear, stop before execution.
+Use saved progress and verification to select only the other records or sections you need for reconciliation. Check the original answers and conditions that govern the next action. Reopen relevant sources for conflicts or unclear coverage. Rebuild only missing or stale state from originals and current evidence. If permission is unclear, stop before execution.
 
 ## Account for evidence
 
@@ -14,6 +14,10 @@ Return the affected work and evidence gaps to the workflow. Identify the next pe
 
 ## Status only
 
-Report what's complete, what remains, gaps in the evidence and which permissions and conditions still apply. Say where work stopped, why if known and what to do next. After an interruption, say if the cause is unknown and warn that unsaved work may have been lost.
+In your reply to the user:
+
+- Report what's complete, what remains and gaps in the evidence. Say where work stopped, why if known and what to do next.
+- State what permission still covers, what remains off limits and any conditions for resuming, not just what you didn't do.
+- After an interruption, warn that unsaved work may have been lost. Say if the cause is unknown.
 
 Stop after answering. Leave assignments, outstanding checks, corrections and remote work untouched.

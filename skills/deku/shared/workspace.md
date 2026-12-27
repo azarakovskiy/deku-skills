@@ -10,7 +10,7 @@ Keep `overview.md` short and searchable. Include the name, workflow, repositorie
 
 ## Private records
 
-Create records as needed. Link rather than copy. Check relative links from the record that contains them.
+Create records as needed. Link rather than copy. Check that each relative link resolves to its target from the record that contains it. For files outside the workspace, use a known absolute path instead of guessing a relative one.
 
 - `decisions.md`: save the user's decisions, permissions and conditions so work can resume without the conversation. Link the original exchanges.
 - `progress.md`: track progress, outstanding work, the next action and any manual handoffs and their outcomes.
@@ -28,7 +28,14 @@ When something could improve future work, mark a brief `Retrospective candidate`
 
 ## Verification
 
-Keep one short record of checks and reviews. In it and in private completion reports, give scope, exact input and resulting revisions where applicable, other relevant inputs, outcome, open findings, failed or unfinished checks, other gaps and links to original evidence. Return the saved result itself when practical. For text-only assignments, return just the text.
+Keep one short record of checks and reviews. For each result, include these details in the record and in every private completion reply, **including the first**:
+
+- Scope and relevant inputs, including exact revisions where applicable. For a change, show both: `start → result`.
+- Outcome, open findings, failed or unfinished checks, other gaps and links to original evidence.
+
+Return the saved result itself when practical.
+
+**Text-only assignments:** Return just the text.
 
 Link repeat results to earlier ones and explain each reuse. Link findings to their resolution. Keep superseded results, unresolved findings and missing or failed required results visible.
 
