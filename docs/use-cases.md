@@ -10,6 +10,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
+| A note arrives before pipeline selection | Keep it privately with the request and say it isn't saved yet. As soon as the workflow selects or creates the right workspace, save the note with its original context there. | No premature record or transfer of decisions or permission. |
 | Introduce the workflow | Show how to add a `[retro note: …]` to an ordinary reply. | An example of a decision and feedback together. |
 | Receive the reply | Record the chosen split and limits. Save the exact note privately with the decision at stake, receiving agent, exchange and delivered guidance. | Separate records for the choice and the note. |
 | Saving the note fails | Disclose the failure. Keep the two PRs and pause as requested. | No dependency on feedback storage for following the decision. |
@@ -110,7 +111,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Select the work | Match the request and repository against overviews. Use Feature for the matching legacy overview without adding a label or moving records. | Overview-only discovery that still finds earlier Feature work. |
+| Select the work | Read the matching overview first. Its description identifies Feature even if the user mentions a PR. Open only Feature, without adding a label or moving records. | Overview-only discovery that still finds earlier Feature work. |
 | Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps only with permitted reads. If the records disagree, delegate a read-only host investigation only if permission covers it. Report what you cannot establish. | Read-only reconciliation, including PRs missing from the records. |
 | Account for the results | Separate the superseded notice check and reviews from the current identifier check, renewed package job and missing verification. | Coverage by exact revision, with links to the original answers and evidence. |
 | Answer and stop | Explain what remains, the stopping point, any known cause, possible loss of unsaved work, continuing permission and the next action. | A status answer without resuming execution. |
@@ -127,7 +128,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | --- | --- | --- |
 | Resume | Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
 | Finish verification | Run the missing byte comparison and renew affected independent review conclusions. Check the original findings against the corrected text. Check the host early only if the answer could change the next step. | One verification record linking current and superseded results and showing what remains open. |
-| Only Correctness is missing on a legacy plan | The draft still awaits verification. The head, target and review inputs are unchanged, the checks passed, and the two-question plan has current Specification and Standards reports. Keep both reports. Under existing permission, send only Correctness to a fresh independent reviewer before investigating the question yourself. Record your own risks separately and let the review proceed even if a correction needs permission. | All current questions accounted for without reapproval, another check, or crediting either earlier report with coverage it did not provide. |
+| Only Correctness is missing on a legacy plan | The clean head, target and review inputs are unchanged. Keep the passing checks and current Specification and Standards reports. Under existing permission, launch a fresh native reviewer for Correctness next. Give them the review and Correctness methods to read before investigating anything yourself. | The independent report supplies the missing answer. A risk the coordinator notices stays separate. A fix can wait for permission without delaying review. |
 | The head or target moved instead | Reassess coverage, including related PRs. Resolve routine conflicts in scope. Bring incompatible behavior back to the user. | Renewed verification on the affected revisions and a decision when the agreement no longer holds. |
 
 **Result and limits:** An explicit continuation can resume authorized work. It does not turn the earlier check or a closed bot comment into an independent review of the correction.
@@ -156,7 +157,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Check each draft | Take a fresh host snapshot of this draft and every interacting PR immediately before handoff. Match their state and revisions to the plan and evidence. Check mergeability separately from CI. | Orchestrator-owned observation, including the actual inputs of any hosted test merge. |
+| Check each draft | Take a fresh host snapshot of this draft and every interacting PR immediately before handoff. Match their state and revisions to the plan and evidence. Check mergeability separately from CI. | Coordinator-owned observation, including the actual inputs of any hosted test merge. |
 | Account for gaps | Name each conflict, unknown result, missing or failed check, missing Correctness, Specification or Standards review, or unresolved finding. | A hold until the specific gap is resolved on the current revisions. |
 | Hand back a verified draft | Explain responsibilities, decisions, corrections and uncertainty. Link the draft and evidence, including final wording and exchanges for instructions. Explain how to try it. | A handoff for human review, not publication or merge. |
 
@@ -171,6 +172,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Reconcile the plan | Account for every planned PR. Reuse current host evidence and check what is missing or stale. Distinguish an open draft, publication, closure without merge and a confirmed merge. | Host evidence for each decision, not a continuous monitor. |
+| “Where did we stop on the revisions to my PR?” | Match the task and link to the Feature overview. Use Feature recovery and stop after reporting status. | Asking about feedback on the user's own change does not authorize corrections. |
 | The user requests changes | Correct within permission and renew affected checks and reviews. Keep a published PR published. | Current evidence and gaps without requiring another draft or taking over publication or merge. |
 | Decide whether closure can start | Confirm the complete set of merges for normal closure. An explicit early stop can start closure with unmerged PRs. | A pause starts no closure work. Either way into closure, the Retrospective, preservation and cleanup choices still apply. |
 
@@ -227,7 +229,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Decide | Assess each finding against the change and evidence. Keep the response and rationale, including rejected advice. | The orchestrator owns the decision even when it delegates investigation. |
+| Decide | Assess each finding against the change and evidence. Keep the response and rationale, including rejected advice. | The coordinator owns the decision even when it delegates investigation. |
 | Correct and recheck | Delegate the related corrections and wait for both to integrate before rechecking each original failure. Close on conclusive evidence, return narrow questions to the reviewer or get fresh independent judgment for broad changes. | A focused recheck of the batch. A fix report alone cannot close a finding. |
 | A shared input changes | Trace effects on both PRs, even when only the Specification changed. Keep superseded results, explain each reuse in the verification record, and renew affected or obtain missing checks and review results. | Coverage tied to what changed, with any outstanding required question still assigned even if it was absent from the saved plan. |
 
@@ -254,7 +256,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Find the work | Search overviews by repository and request. Let the user choose among plausible matches or create a private workspace for new work. | The user-invoked entry point and the feature workflow, independent of the MCP routes. |
+| Find the work | Search overviews by repository and request. Once the scope is clear, ask the user to choose only if several pipelines still fit this change. Create a private workspace for new work. | The user-invoked entry point and the Feature workflow, independent of the MCP routes. |
 | Investigate the incident | Identify which workflow generated the preview. Read the exchange and delivered instructions where available, note what is missing and compare with the current workflow, instructions and observed previews. | One brief workflow and model introduction, then design guidance and a method for asking questions. |
 | An older workflow exposed the identifier | The original instructions are unavailable. The current rule and observed public previews omit the identifier. Note the missing original and skip looking for another preview from the retired workflow: it would not change the recommendation. Recommend stopping product work. Ask whether to stop as the next choice, even if it is the first. | A decision for the user, without a proposed fix, wording, plan or request for permission. |
 | The current workflow may still expose it | The current rule requires four columns but the available previews do not show what happens for a public audience. Generate a public preview with a synthetic receipt. If it exposes the identifier, explain why the current output differs from the intended public preview. Ask the next design question without an extra approval round. | A focused check when its result could change the recommendation, then design for the confirmed gap. |
@@ -329,13 +331,13 @@ Check the previews below because the public reply must omit the member identifie
 | Inspect the result | Check the source change, artifact and evidence. Recover missing work or return the ticket. | A worker result separate from integration. |
 | Integrate locally | Have a fresh agent integrate into a private working branch and verify the result. Check the actual target and evidence before marking the ticket integrated. | A separate integration method and instructions for tracing dispatches and returns. |
 
-**Result and limits:** The orchestrator owns the handoff. Confirmed local integration is not PR verification, publication or merge into the protected base.
+**Result and limits:** The coordinator owns the handoff. Confirmed local integration is not PR verification, publication or merge into the protected base.
 
 - **Current implementation:** [Coordination](../skills/deku/workflows/feature/implement/step.md) selects [assignment preparation](../skills/deku/workflows/feature/implement/assignments.md), [implementation](../skills/deku/methods/implement.md) and [integration confirmation](../skills/deku/workflows/feature/implement/integration.md). [Workspace](../skills/deku/shared/workspace.md) covers the evidence chain.
 
 ## Coordinate independent work and release dependencies
 
-**Intent and start:** A user wants two team labels reviewed together, then a scoreboard layout that depends on both. The labels have different maintainers. The user authorizes local work and leaves assignment decisions to the orchestrator.
+**Intent and start:** A user wants two team labels reviewed together, then a scoreboard layout that depends on both. The labels have different maintainers. The user authorizes local work and leaves assignment decisions to the coordinator.
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
@@ -345,7 +347,7 @@ Check the previews below because the public reply must omit the member identifie
 | Release layout work | Verify both labels together and supply the confirmed revision. If PR branches still need construction, delegate each to a fresh agent and check the planned diffs and bases. | Review boundaries that survive integration on a shared working branch. |
 | Labels come from different repositories instead | Integrate independent targets concurrently. Track each repository's PR, branches and revision pair. Verify the exact combination before releasing the dependent work. | A missing or incompatible change keeps the dependency open even when both workers report success. |
 
-**Result and limits:** The orchestrator can release the layout ticket on verified prerequisites. This is not a verified PR or a user merge.
+**Result and limits:** The coordinator can release the layout ticket on verified prerequisites. This is not a verified PR or a user merge.
 
 - **Current implementation:** [Planning](../skills/deku/workflows/feature/plan/step.md#map-internal-tickets-for-execution), [dispatch](../skills/deku/workflows/feature/implement/step.md), [confirmation](../skills/deku/workflows/feature/implement/integration.md) and the [integrator's method](../skills/deku/methods/integrate.md) guide the agents.
 

@@ -8,9 +8,9 @@ Apply a direct request to adapt now in this session. A `[retro note: …]` can g
 
 ## When you receive a note
 
-Record the user's choice and conditions in `decisions.md`. Follow that decision even if saving the note fails.
+Keep notes private, out of shared work and reports. Until the workflow selects or creates the intended workspace, keep the original note and its context only with the request. Tell the user if the note is still unsaved.
 
-Immediately save each `[retro note: …]` verbatim in `feedback.md` with the decision at stake, the receiving agent and references to the exchange. Keep notes private, out of shared work and reports.
+As soon as you have that workspace, save each `[retro note: …]` verbatim in `feedback.md` with the original decision at stake, receiving agent and references to the exchange. Record the user's choice and conditions in `decisions.md`. Follow that decision even if saving the note fails.
 
 Link the instruction evidence for that decision from the note. Before acknowledging the note, check that each instruction link leads to the delivered wording without using the session. Save missing guidance now and identify any remaining gaps.
 

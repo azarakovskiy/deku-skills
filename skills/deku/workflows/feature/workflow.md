@@ -47,4 +47,4 @@ For behavior spanning PRs or repositories, check and review their interactions o
 
 [Close the pipeline](close/step.md) once the host confirms every planned merge or the user explicitly ends work early.
 
-For a Retrospective during closure, [resume closure](../../shared/closure.md#would-a-retrospective-help). Otherwise [run the Retrospective](../../shared/retrospective.md) without changing the pipeline's status.
+For a Retrospective during closure, [resume closure](../../shared/closure.md#would-a-retrospective-help). Otherwise [run the Retrospective](../../shared/retrospective.md).
