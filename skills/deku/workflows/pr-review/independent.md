@@ -1,8 +1,10 @@
 # Independent review
 
-After the smoke conclusions, start the selected reviews alongside the user's exploration. Use Briefing's selected axes and agreed scope and exclusions. Assign one fresh reviewer per selected axis for the whole stack, independent of the authors and the other reviewers. On renewal, assign only affected work in those axes and keep unaffected results.
+After the smoke conclusions, start the selected reviews alongside the user's exploration. Use Briefing's selected axes and agreed scope and exclusions. On renewal, assign only affected work in those axes and keep unaffected results.
 
-Give each reviewer the confirmed scope and limits, each exact head and target branch and revision, the stack combination under review, readable originals for the relevant evidence and the [workspace rules](../../shared/workspace.md). Send [Review the integrated change](../../methods/review.md) and only the applicable axis method and its inputs:
+Before dispatch, check each assignment's required exact revisions and original sources, including inputs from other PRs. Name each unavailable pin or original and mark the affected coverage as missing within scope, not excluded. Assign one fresh stack reviewer per selected axis with work ready, independent of the authors and the other reviewers. Send only work with its exact required inputs; hold the axis if none is ready. Do not infer a pin or count partial work as complete stack coverage.
+
+Give each reviewer the confirmed scope and limits, assigned coverage and gaps, each required exact head and target branch and revision, the stack combination under review, readable originals for the relevant evidence and the [workspace rules](../../shared/workspace.md). Send [Review the integrated change](../../methods/review.md) and only the applicable axis method and its inputs:
 
 - [Correctness](../../methods/review-correctness.md): the pinned change, related changes and evidence about affected behavior across the stack.
 - [Specification](../../methods/review-specification.md): available authoritative requirements, such as a specification, ticket, design document or PR description. Identify missing or uncertain authority instead of inventing requirements.

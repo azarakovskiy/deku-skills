@@ -1,6 +1,6 @@
 # Confirm the stack
 
-A single PR is a stack of one. Group PRs for the same feature, including across repositories. Keep unrelated work in separate stacks. Use the user's grouping if given; otherwise propose groups from linked issues, PR descriptions, branch dependencies and the relevant changes. Until confirmation, inspect only what you need to establish scope, read-only.
+A single PR is a stack of one. Group PRs for the same feature, including across repositories. Keep unrelated work in separate stacks. Use the user's grouping if given. Otherwise start with the supplied links, relevant issues, PR descriptions and branch dependencies. Before confirmation, inspect a diff or source only to resolve an open membership question. Do not read originals for unrelated changes. Keep grouping checks read-only.
 
 For each stack, show its PRs, proposed review scope and why they belong together. Explain any related PR that might belong and offer to include it. Treat it as context unless the user agrees to add it. Confirm the grouping and scope with the user before reviewing, even when both seem clear. Apply the same gate to a later scope expansion.
 

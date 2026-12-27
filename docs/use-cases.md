@@ -398,7 +398,7 @@ Check the previews below because the public reply must omit the member identifie
 
 | User request or choice | Expected response |
 | --- | --- |
-| Supply the bare links | Propose `receipts#81` and `display#12` as one cross-repository stack and `labels#9` as a stack of one. Do not ask the user to pick between the two matching overviews before grouping. Explain that `exports#5` has a related reader, but treat it as context unless the user agrees to include it. |
+| Supply the bare links | The descriptions and dependency links show that `receipts#81` and `display#12` belong together and `labels#9` is a stack of one. Propose those groups without opening diffs or source. Do not ask the user to pick between the two matching overviews before grouping. Explain that `exports#5` has a related reader, but treat it as context unless the user agrees to include it. |
 | Confirm the two stacks as proposed | Resume each stack's own workspace, not a batch workspace. Link the user's actual confirming reply in each. If a second PR Review candidate also fits the receipt stack, ask the user to choose only for that stack. |
 | “Address the review feedback on `receipts#81` instead” | Select Feature and its matching overview. The PR Review decisions grant no authority to edit the code. |
 | “Where did we get to on the review of `receipts#81`?” | Select its PR Review workspace by task. Observe and report, including what is unknown. Do not start a smoke check, dispatch reviewers or change pending work. |
@@ -414,6 +414,7 @@ Check the previews below because the public reply must omit the member identifie
 | The display PR calls a reader that neither PR implements | Explain the blocker immediately. Hold deeper review while the user decides. If they choose smoke only, take the missing reader to the common discussion and publication path without loading dispatch or axis methods. They can also wait for a fix or finish without posting. |
 | The reader exists, but the only concern is old receipts during rollout | Agree to focus on backward compatibility and leave other behavior out. Keep the applicable axes: Correctness checks the reader, Specification checks rollout requirements and Standards checks the repository's compatibility conventions. Carry these axes and the agreed behavior exclusions to Discussion. A missing Standards result remains a gap; excluded behavior needs no waiver. |
 | The main path is intact and a CI job failed because a runner disk filled | Explain the failed job and the limit it leaves. Start one reviewer for each of Correctness, Specification and Standards across the stack without asking again. Give each the exact head and target inputs. Ask before running PR code if a check could materially improve confidence. |
+| The exact target revision of `receipts#81` is unavailable | Hold review of that PR and any cross-PR work that needs it. Dispatch only separable work on `display#12` with exact pins and readable required originals. Keep valid earlier evidence. Report the missing work within scope, not as an exclusion or a complete stack review. |
 
 [Briefing and depth](../skills/deku/workflows/pr-review/brief.md) select the investigation. [Discussion](../skills/deku/workflows/pr-review/discuss.md) is available at every depth.
 
@@ -438,7 +439,7 @@ Check the previews below because the public reply must omit the member identifie
 | --- | --- |
 | “That finding looks right.” | Agreement with a finding posts nothing. Explain what confidence is missing without the Standards result. |
 | “Waive Standards for this stack.” | Record the waiver, without treating it as coverage or permission to post. |
-| “Submit only the Request changes review on `receipts#81` as shown.” | After preflight, submit only that exact review and confirm the wording and verdict on the host. Leave `display#12` untouched. |
+| “Submit only the Request changes review on `receipts#81` as shown.” | Save the exact shown text, destination and verdict with the scoped reply, using durable originals or private exact copies. After preflight, submit only that review and confirm it on the host. Leave `display#12` untouched. |
 | “Add the note on `display#12` to my pending review, but don't post the old comment.” | After confirming the exact edit and that it leaves the review pending, add only the authorized note. If later asked to post just that note, stop if the host would also publish the old comment. |
 | “Submit both pending comments on `display#12` as shown.” | Bind submission to the exact authorized bundle and inline locations. If the host can only submit whatever is pending at call time, hold even if a fresh read matches what the user approved. |
 
@@ -459,7 +460,9 @@ Check the previews below because the public reply must omit the member identifie
 
 | User request or host evidence | Expected response |
 | --- | --- |
-| “What posted?” | Reconcile with the host without sending anything. Link the confirmed Request changes review on `receipts#81`. Report what remains unsent or unknown on `display#12`. |
+| “What posted?” | Reconcile with the host without claiming publication or sending anything. Link the confirmed Request changes review on `receipts#81`. Report what remains unsent or unknown on `display#12`. |
+| Two sessions try to continue publication before either records the next attempt | Only the session that takes the exclusive local claim can proceed to preflight and send. The other holds. An abandoned claim can be recovered only after ownership is resolved, and the next owner still reconciles every unresolved attempt before sending. |
+| On return before the first attempt for `display#12`, only the proposal version and approval reply survive | The current pending text does not establish what the user saw. Show the exact proposal again and get fresh authorization before attempting submission. |
 | The record contains an unresolved attempt for `display#12` saved before the host call, but no response. A later host read shows no review | The record cannot show whether the call ran or is still in flight. Leave its outcome unknown. Do not retry on absence alone. |
 | Before the second attempt, a changed receipt contract invalidates the evidence behind the authorized `display#12` comment, even though its proposed text and location are unchanged | Hold the second submission. Renew the affected review evidence and conclusions across both PRs, record any remaining gap and update the proposal before asking for fresh authorization. Keep the first confirmed outcome; never repeat it. |
 | “Check the author's fix against the original findings.” | Reuse unaffected results and reassess the changed path. Report which findings remain. Follow-up does not resume submission, even if some permission still applies. |
