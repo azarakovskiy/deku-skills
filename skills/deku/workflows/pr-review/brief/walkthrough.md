@@ -1,5 +1,5 @@
 # Walk through the change
 
-Start with the user's question or the briefing's reading order. Trace an affected path through the pinned change. Show what happens before and after, using exact PR, file or discussion links. Cross PR boundaries where behavior depends on another change. Separate observed behavior from assumptions and missing evidence.
+Start with the user's question or the suggested reading order. At their pace and level of detail, trace one path before and after the pinned change, across PRs as needed. Link exact PRs, files or discussions. Distinguish observations, assumptions and gaps.
 
-Let the user set the pace and detail. Answer from source material without revealing [withheld findings](../review/step.md#manual-review-and-disclosure). If the user raises a possible finding, distinguish a private question from feedback they want considered. Return to their exploration or review when they have enough context.
+Answer from the sources. Respect [disclosure choices](../review/step.md#manual-review-and-disclosure) and separate private questions from possible comments. When the user has enough context, return to their questions or review.

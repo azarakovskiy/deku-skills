@@ -454,7 +454,7 @@ Check the previews below because the public reply must omit the member identifie
 - Draft the public finding from the public diff without naming the store or linking internal material. Give any fresh writer the exact PR and comment location, the public audience, the shareability decision and the applicable guidance and sources. Check the private PR's audience separately.
 - Show the pending comment to the user privately without changing it. Hold the public submission until the audience issue is resolved and the exact text to post is authorized. An independent authorized submission on the private PR can proceed if it passes its own checks.
 
-[Drafting for each audience](../skills/deku/workflows/pr-review/discuss/step.md#draft-the-proposal) and [pending review](../skills/deku/workflows/pr-review/publish/pending.md) apply even when both PRs share a finding.
+[Drafting for each audience](../skills/deku/workflows/pr-review/discuss/proposal.md#write-for-each-pr) and [pending review](../skills/deku/workflows/pr-review/publish/pending.md) apply even when both PRs share a finding.
 
 ## Recover a partial submission and follow up later
 

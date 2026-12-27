@@ -1,21 +1,23 @@
-# PR Review workflow
+# PR Review
 
-To resume an authorized submission on request, start with [Publication](publish/step.md). For status and other returns, [reconcile the stack](recovery.md#reconcile-the-stack) first, then [continue the review](recovery.md#continue-on-request) only on request.
+For bare PR links or other unconfirmed scope, [confirm each stack](scope/step.md) before choosing pipelines.
 
-An explicit request to end the pipeline goes to [Closure](close/step.md). A pause leaves it open. For a chosen Retrospective, follow [Retrospective](../../shared/retrospective.md).
+To resume an authorized submission on request, start with [Publication](publish/step.md). For status and other returns, [reconcile the stack](recovery.md#reconcile-the-stack). [Continue](recovery.md#continue-on-request) only on request.
 
 ## Execution permission
 
-Review from source and existing evidence. At any depth, if a check would materially improve confidence, explain it and obtain the user's permission before anyone executes PR code.
-
-## Scope and brief
-
-[Confirm grouping and scope](scope/step.md) for new or changed work. When introducing the review, explain [private feedback](../../shared/feedback.md). Once scope is confirmed, [brief the user and assess review depth](brief/step.md).
+At every depth, review source and existing evidence. Explain any check that would materially improve confidence. Get the user's permission before anyone runs PR code.
 
 ## Review and discuss
 
-After briefing, start [Independent review](review/independent.md) for focused or full review. At every depth, use [Review](review/step.md) for manual input and the private handoff.
+Introduce [private feedback](../../shared/feedback.md) with the review. For each new confirmed stack, [brief the user and assess depth](brief/step.md).
 
-Use that handoff to [discuss the review](discuss/step.md) when there is a blocker the user wants to report or a disclosable finding, or the user is ready to decide what to do next. If the user asks to manage a pending review, use [Pending review](publish/pending.md).
+After briefing, start [independent reviews](review/independent.md) for focused or full review alongside the user's exploration. At every depth, [invite manual feedback and prepare the handoff](review/step.md).
 
-After posting or a decision to finish without posting, [offer follow-up or closure](close/step.md).
+[Discuss the review](discuss/step.md) when the user wants to report a blocker, you can share a finding or the user is ready to decide. On request, [manage a pending review](publish/pending.md).
+
+## Closure and Retrospective
+
+A pause keeps the review open. When the user ends it, [start closure](close/step.md).
+
+For a Retrospective, follow [shared closure](../../shared/closure.md) if closing, otherwise [Retrospective](../../shared/retrospective.md).

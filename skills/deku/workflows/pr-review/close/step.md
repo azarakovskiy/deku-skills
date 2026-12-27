@@ -1,7 +1,7 @@
 # Close or follow up
 
-After publication, report what posted with links and what remains unsent or unknown, including any review still pending on the host. Offer closure or follow-up. Recommend follow-up after **Request changes** and closure after **Approve** or **Comment** unless findings warrant follow-up. Offer closure if the user finishes without posting. The user decides; do not wait for a merge.
+After publication, link confirmed posts and report anything unsent, pending or unknown. Offer follow-up or closure. Recommend follow-up after **Request changes** and closure after **Approve** or **Comment** unless findings warrant follow-up. Offer closure if the user finishes without posting.
 
-If the pipeline stays open, record what the user wants to revisit. Wait for them to return; [reconcile](../recovery.md#reconcile-the-stack) and [continue on request](../recovery.md#continue-on-request). Do not monitor in the background.
+The user decides when to close. If they keep the review open, record what to revisit. On their request, [reconcile the stack](../recovery.md#reconcile-the-stack) and [continue](../recovery.md#continue-on-request).
 
-At closure, record the outcome, unresolved findings, submission attempts, host state and evidence limits. Preserve unresolved attempts in the private record. Leave PRs and pending reviews unchanged. Finish with [shared preservation and cleanup](../../../shared/preservation.md).
+At closure, privately record the outcome, unresolved findings, all submission attempts including unresolved ones, host state and evidence limits. Leave PRs and pending reviews unchanged. Finish with [shared closure](../../../shared/closure.md).

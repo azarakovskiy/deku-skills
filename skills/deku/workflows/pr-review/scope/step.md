@@ -1,9 +1,13 @@
-# Confirm the stack
+# Confirm each stack
 
-Use the user's grouping if given. Otherwise group PRs for the same feature, including across repositories; keep unrelated changes separate. A single PR is a stack of one. Start from links, issues, PR descriptions and branch dependencies. Before confirmation, inspect a diff or source only to resolve membership, read-only and without opening originals for unrelated changes.
+Use the user's groups. Otherwise group PRs by feature, even across repositories. One PR is a stack of one.
 
-Show each stack's PRs, why they belong together and the proposed scope. Explain related PRs that might belong and offer to add them; use them only as context until the user agrees. Confirm grouping and scope before review, even when clear. Confirm any later expansion too.
+Until confirmation, read only what establishes scope. Start with links, issues, PR descriptions and branch dependencies. Read relevant diffs or source only if membership remains unclear.
 
-Match each confirmed stack by task and PR links to its PR Review overview. Resolve competing matches for that stack only. Resume each unambiguous match. Create one private workspace per unmatched stack, not a batch workspace. Keep decisions and permissions separate.
+Show each stack's PRs, why they belong together and what to review. Explain possible additions and offer to include them. Treat them as context until the user agrees. Confirm grouping and scope before review, even when clear. Confirm later changes too.
 
-Record the in-scope PRs, dependencies and context-only PRs. [Link the confirming reply](../../../shared/workspace.md#what-reached-each-agent) or record why the link is missing. On return, [reconcile the stack](../recovery.md#reconcile-the-stack) and keep an unchanged scope decision.
+For stacks without a selected pipeline, match the task and PR links to PR Review overviews. Ask the user to choose only where matches compete for the same stack. Create one private workspace per unmatched stack.
+
+In each workspace, record the PRs in scope, dependencies and context-only PRs. Link the confirming reply or say why it's missing.
+
+For each newly matched pipeline, [reconcile the stack](../recovery.md#reconcile-the-stack) and [resume](../recovery.md#continue-on-request) with its own decisions and permissions.

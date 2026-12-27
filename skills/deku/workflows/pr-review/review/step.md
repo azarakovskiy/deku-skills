@@ -1,17 +1,19 @@
-# Review the confirmed stack
+# Manual review and disclosure
 
-## Manual review and disclosure
+After briefing, invite feedback here or on the PRs, even for smoke only. Respect an earlier answer. Separate private questions and observations from possible comments. Help the user raise, investigate, revise or withdraw findings. Check claims, challenge doubtful conclusions and respect the user's judgment in legitimate disagreements.
 
-After the briefing, invite feedback in the conversation or on the PRs at every depth. Respect an answer already given. Keep private questions and observations distinct from potential comments. Help the user investigate, revise or withdraw findings. Check factual claims, challenge questionable conclusions and respect the user's judgment in legitimate disagreements.
-
-If independent review was selected:
+For focused or full review:
 
 > Ask whether the user wants to review independently before seeing the automatic findings. Continue automatic work in parallel. Reveal findings when the user requests them, finishes their manual review or skips it. Until then, help them explore the change without disclosing the reviewers' conclusions.
 
-Silence is not a skip. An early request reveals only the findings it covers and need not end manual review. Show findings after completion or a skip without asking again.
+Silence leaves manual review open. For an early request, show only what the user asks for. They can keep reviewing. On completion or a skip, share findings without asking again.
 
 ## Handoff for discussion
 
-At every depth, keep a private handoff. Link the confirmed scope, pins and stack combination. Include the depth, selected axes, agreed exclusions, evidence, findings, per-axis coverage and consequences of gaps. For smoke only, include the blockers the user wants to report.
+At every depth, privately link the confirmed scope, exact revisions and stack combination. Include:
 
-Include manual input or its source and whether manual review is open, complete or skipped. If independent review was selected, record which findings may be shown; the handoff does not authorize disclosure. Discuss disclosable findings without waiting for missing results.
+- Depth, selected axes, agreed exclusions, evidence, coverage by axis and effects of gaps.
+- Findings and which you can share under the rule above. For smoke only, include the blockers the user wants to report.
+- Manual feedback or its source and whether manual review is open, complete or skipped.
+
+Discuss what you can share while other results are pending.

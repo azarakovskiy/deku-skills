@@ -1,5 +1,5 @@
 # Walk through a finding
 
-Use evidence the user can see. Point to the exact change and trace how it produces the consequence, including relevant cross-PR dependencies. Separate established facts from assumptions. Revise or withdraw an unsupported claim.
+Use evidence the user can see. Trace the effect of the exact change across any PR dependencies. Separate facts from assumptions. Revise or withdraw unsupported claims.
 
-Explain whether to post the finding, where the author can act and why. If the user wants more investigation, identify what would settle it within scope and follow the [execution gate](../workflow.md#execution-permission). Save any changed conclusion or decision and return to the [proposal](step.md).
+Show where the author can act and explain your recommendation. For further investigation, say what would settle the question within scope and follow [execution permission](../workflow.md#execution-permission). Save changed conclusions or decisions and [resume discussion](step.md).
