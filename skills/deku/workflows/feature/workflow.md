@@ -1,12 +1,14 @@
 # Feature workflow
 
-Read each step when you reach it. Use the original inputs and guidance it calls for. A PR includes a merge request on the user's Git host.
+Start at the applicable step without Build. Read each step when you reach it. Use the original inputs and guidance it calls for. A PR includes a merge request on the user's Git host.
 
 At any step, an explicit request to end the pipeline goes to [closure](#closure-and-retrospective). A pause or interruption leaves it open without cleanup.
 
+For a request to start or resume a Retrospective, go to [Closure and Retrospective](#closure-and-retrospective). For status or a return to active work, [reconcile the Feature plan](recovery.md#reconcile-the-plan) first. For status only, answer and stop. On request, [continue](recovery.md#continue-on-request) from the saved decisions and current permission.
+
 ## Design
 
-Start with [Design](design/step.md). Finish with one agreed Specification and a record of any separate execution permission.
+Start new work with [Design](design/step.md). If the user agrees no change is needed, [start early closure](close/step.md). Otherwise finish with one agreed Specification and a record of any separate execution permission.
 
 At agreement, follow [Session handoff](../../shared/handoff.md) to recommend a fresh session for planning. The agreed Specification replaces the exploratory discussion and leaves more room for orchestration. End design with nothing running. Do not start implementation.
 
@@ -41,12 +43,12 @@ Where behavior spans PRs or repositories, also check and review their interactio
 
 ## Human review
 
-Use the whole-plan reconciliation from Recovery. [Reconcile again](../../shared/recovery.md#reconcile-the-plan) only if it is missing or stale. On request, [address review changes](correct/step.md) within permission and renew affected verification. Never publish or merge on the user's behalf.
+Use the whole-plan reconciliation from Feature recovery. [Reconcile again](recovery.md#reconcile-the-plan) only if it is missing or stale. On request, [address review changes](correct/step.md) within permission and renew affected verification. Never publish or merge on the user's behalf.
 
 Pending and closed unmerged PRs keep the pipeline open. Proceed to normal closure only when the Git host confirms every planned merge.
 
 ## Closure and Retrospective
 
-[Close the pipeline](close/step.md) with one optional Retrospective, preservation and cleanup by agreement.
+[Close the pipeline](close/step.md) after confirmed merges or an explicit early end. Closure includes one optional Retrospective, preservation and cleanup by agreement.
 
-When the user chooses a [Retrospective](retrospective/step.md), recommend [a fresh session](../../shared/handoff.md) for an independent perspective unless already in one. If closing, return to [preservation](close/step.md#preserve-the-work) after the discussion. A Retrospective alone doesn't end or reopen a pipeline.
+To start or resume a chosen Retrospective, follow [Retrospective](../../shared/retrospective.md). It handles the fresh-session handoff and returns a closing pipeline to preservation. A Retrospective alone doesn't end or reopen a pipeline.
