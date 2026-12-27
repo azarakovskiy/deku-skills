@@ -2,7 +2,9 @@
 
 ## Reconcile the stack
 
-Compare current [host observations](../../methods/observe-pr.md) with the private record for the confirmed stack and combination reviewed. Check each PR's identity, head, target branch and target revision, review inputs, existing reviews and comments, affected inline locations and relevant pending state.
+[Start from the checkpoint](../../shared/recovery.md#start-from-the-checkpoint). Compare current [host observations](../../methods/observe-pr.md) and any local comparison revisions with the confirmed stack and the exact combination each result covered. Observing a new revision doesn’t extend review coverage.
+
+Check each PR's identity, head, target branch and target revision, review inputs, existing reviews and comments, affected inline locations and relevant pending state.
 
 [Reconcile each unresolved submission](publish/reconcile-submission.md), including interruptions, partial or uncertain outcomes and gaps that leave it unclear whether anyone attempted submission.
 

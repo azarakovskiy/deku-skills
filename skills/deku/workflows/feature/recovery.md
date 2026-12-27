@@ -2,7 +2,9 @@
 
 ## Reconcile the plan
 
-Start with the saved progress. Compare assignments and integration records with Git branches, revisions and working changes. Check the user's actual answers and conditions against the current Specification, PR plan and work.
+[Start from the checkpoint](../../shared/recovery.md#start-from-the-checkpoint). Compare the user's answers and conditions with the current scope and work. For reconciliation, read only the parts of the current Specification and PR plan you need.
+
+Compare assignments and integration records with Git branches, revisions and working changes.
 
 If work could have reached the Git host, [check host state](observe-pr/step.md) for every planned PR, including any missing from the records. Reuse current evidence and fill gaps with permitted reads.
 

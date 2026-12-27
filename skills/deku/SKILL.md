@@ -27,6 +27,8 @@ Ask for a clue if the task or workflow is unclear. Load only the matching workfl
 
 Once the workflow establishes each task's scope, match pipelines by task and workflow. If several fit one task, show their names and progress or outcomes and wait for the user's choice on that task. Open other records only for the selected pipeline.
 
+After compaction, use the selected workflow's return path for the active request. After a session handoff, use the new request. Neither extends permission.
+
 For status, use the workflow's read-only recovery. Delegate host reads only within permission. Save evidence privately, report gaps and stop before resuming work or running checks.
 
 ## Working together

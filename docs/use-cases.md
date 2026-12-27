@@ -112,13 +112,14 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Select the work | Read the matching overview first. Its description identifies Feature even if the user mentions a PR. Open only Feature, without adding a label or moving records. | Overview-only discovery that still finds earlier Feature work. |
-| Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps only with permitted reads. If the records disagree, delegate a read-only host investigation only if permission covers it. Report what you cannot establish. | Read-only reconciliation, including PRs missing from the records. |
+| Recover progress | Start with saved progress and verification. Check the original answers and conditions against current scope and work. Consult only the relevant parts of the Specification and PR plan as needed. | A checkpoint for the status answer, not a new planning pass. |
+| Check what changed | Compare assignments and integration records with Git. Reuse current host evidence and fill gaps only with permitted reads. If the records disagree, delegate a read-only host investigation only if permission covers it. Report what you cannot establish. | Read-only reconciliation, including PRs missing from the records. |
 | Account for the results | Separate the superseded notice check and reviews from the current identifier check, renewed package job and missing verification. | Coverage by exact revision, with links to the original answers and evidence. |
 | Answer and stop | Explain what remains, the stopping point, any known cause, possible loss of unsaved work, continuing permission and the next action. | A status answer without resuming execution. |
 
 **Result and limits:** The user can leave again. Host observation can update the private evidence. It does not start assignments for implementation or review, run verification checks or corrections, or change branches, drafts or pending work.
 
-- **Current implementation:** The [entry point](../skills/deku/SKILL.md) selects the [Feature workflow](../skills/deku/workflows/feature/workflow.md), which routes to [Feature recovery](../skills/deku/workflows/feature/recovery.md) and its [Git host observation](../skills/deku/workflows/feature/observe-pr/step.md).
+- **Current implementation:** The [entry point](../skills/deku/SKILL.md) selects the [Feature workflow](../skills/deku/workflows/feature/workflow.md). [Feature recovery](../skills/deku/workflows/feature/recovery.md) uses the [shared checkpoint](../skills/deku/shared/recovery.md#start-from-the-checkpoint) and [Git host observation](../skills/deku/workflows/feature/observe-pr/step.md).
 
 ## Continue an interrupted verification
 
@@ -126,7 +127,8 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Resume | Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
+| Context compacts during verification | Recover the active continuation request. Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
+| The correction record is missing instead | Recover the missing details from the assignment, original reply and current Git state. If permission for the fix is still unclear, pause that work and ask only for the missing decision. | No repeat investigation of the unaffected identifier check. |
 | Finish verification | Run the missing byte comparison and renew affected independent review conclusions. Check the original findings against the corrected text. Check the host early only if the answer could change the next step. | One verification record linking current and superseded results and showing what remains open. |
 | Only Correctness is missing on a legacy plan | The clean head, target and review inputs are unchanged. Keep the passing checks and current Specification and Standards reports. Under existing permission, launch a fresh native reviewer for Correctness next. Give them the review and Correctness methods to read before investigating anything yourself. | The independent report supplies the missing answer. A risk the coordinator notices stays separate. A fix can wait for permission without delaying review. |
 | The head or target moved instead | Reassess coverage, including related PRs. Resolve routine conflicts in scope. Bring incompatible behavior back to the user. | Renewed verification on the affected revisions and a decision when the agreement no longer holds. |
@@ -429,7 +431,8 @@ Check the previews below because the public reply must omit the member identifie
 
 | User request or choice | Expected response |
 | --- | --- |
-| “Where did we stop?” in a fresh session | Report the smoke result, review progress and gaps. Keep the Correctness finding private while manual review is open. Stop after answering. |
+| “Where did we stop?” after a session handoff | Use the new status request. Check saved progress, verification and the user's original choices against the current stack. Report the smoke result, review progress and gaps. Keep the Correctness finding private while manual review is open. Stop after answering. |
+| Context compacts during that status request. The host now shows a newer receipt head than the local comparison | Stay in [read-only recovery](../skills/deku/workflows/pr-review/recovery.md#reconcile-the-stack). Record the new head as observed. Report which results cover the old pair and which interactions need another review. Leave that review pending and the finding private. |
 | “Walk me through the receipt reader.” | Follow the source path and answer without exposing the held finding or loading Discussion. Silence about disclosure is not a skip. |
 | “Show me the Correctness result now; I'm still looking at the rest.” | Share the available result covered by the request. Keep manual review open. |
 | “I'm done. I left one comment on the PR, and my question here was private.” | Show the remaining independent findings without asking again. Account for the published comment without reposting it and keep the private question out of the proposal. |
