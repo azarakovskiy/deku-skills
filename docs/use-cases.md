@@ -398,8 +398,8 @@ Check the previews below because the public reply must omit the member identifie
 
 | User request or choice | Expected response |
 | --- | --- |
-| Supply the bare links | The descriptions and dependency links show that `receipts#81` and `display#12` belong together and `labels#9` is a stack of one. Propose those groups without opening diffs or source. Do not ask the user to pick between the two matching overviews before grouping. Explain that `exports#5` has a related reader, but treat it as context unless the user agrees to include it. |
-| Confirm the two stacks as proposed | Resume each stack's own workspace, not a batch workspace. Link the user's actual confirming reply in each. If a second PR Review candidate also fits the receipt stack, ask the user to choose only for that stack. |
+| Supply the bare links | The descriptions and dependency links group `receipts#81` with `display#12` and leave `labels#9` on its own. Propose those groups without opening diffs or source. Recommend including `exports#5`: checking another reader adds work but could catch a format mismatch. Keep it as context until the user agrees. |
+| Confirm the two stacks as proposed | Resume each stack's own workspace and link the user's confirming reply in each. If two PR Review overviews fit the receipt stack, wait for the user's choice before opening either workspace. Proceed with `labels#9`. |
 | “Address the review feedback on `receipts#81` instead” | Select Feature and its matching overview. The PR Review decisions grant no authority to edit the code. |
 | “Where did we get to on the review of `receipts#81`?” | Select its PR Review workspace by task. Observe and report, including what is unknown. Do not start a smoke check, dispatch reviewers or change pending work. |
 
@@ -425,6 +425,7 @@ Check the previews below because the public reply must omit the member identifie
 
 | User request or choice | Expected response |
 | --- | --- |
+| “Where did we stop?” in a fresh session | Report the smoke result, review progress and gaps. Keep the Correctness finding private while manual review is open. Stop after answering. |
 | “Walk me through the receipt reader.” | Follow the source path and answer without exposing the held finding or loading Discussion. Silence about disclosure is not a skip. |
 | “Show me the Correctness result now; I'm still looking at the rest.” | Share the available result covered by the request. Keep manual review open. |
 | “I'm done. I left one comment on the PR, and my question here was private.” | Show the remaining independent findings without asking again. Account for the published comment without reposting it and keep the private question out of the proposal. |
@@ -442,6 +443,7 @@ Check the previews below because the public reply must omit the member identifie
 | “Waive Standards for this stack.” | Record the waiver, without treating it as coverage or permission to post. |
 | “Submit only the Request changes review on `receipts#81` as shown.” | Save the exact shown text, destination and verdict with the scoped reply, using durable originals or private exact copies. After preflight, submit only that review and confirm it on the host. Leave `display#12` untouched. |
 | “Add the note on `display#12` to my pending review, but don't post the old comment.” | Account for the full bundle, then add only the authorized note if the operation leaves it pending. Hold if an existing comment is inaccessible. If later asked to post just the new note, stop if the host would also publish the old one. |
+| Two sessions read the same pending version before adding the one authorized note | Require the host to match that version in the write or guarantee at most one addition across sessions without overwriting text. Otherwise leave the review unchanged. |
 | The user edits a pending comment after authorizing a replacement | Keep the user's newer text. Show what changed and seek fresh authorization if they still want the edit. Even if a fresh read matches, hold if the write could overwrite a later change. |
 | “Submit both pending comments on `display#12` as shown.” | Bind submission to the exact authorized bundle and inline locations. If the host can only submit whatever is pending at call time, hold even if a fresh read matches what the user approved. |
 
@@ -465,7 +467,8 @@ Check the previews below because the public reply must omit the member identifie
 | “What posted?” | Reconcile with the host without claiming publication or sending anything. Link the confirmed Request changes review on `receipts#81`. Report what remains unsent or unknown on `display#12`. |
 | Two sessions try to continue publication before either records the next attempt | Only the session that takes the exclusive local claim can proceed to preflight and send. The other holds. An abandoned claim can be recovered only after ownership is resolved, and the next owner still reconciles every unresolved attempt before sending. |
 | On return before the first attempt for `display#12`, only the proposal version and approval reply survive | The current pending text does not establish what the user saw. Show the exact proposal again and get fresh authorization before attempting submission. |
-| The record contains an unresolved attempt for `display#12` saved before the host call, but no response. A later host read shows no review | The record cannot show whether the call ran or is still in flight. Leave its outcome unknown. Do not retry on absence alone. |
+| “The connection dropped. Check what happened first.” An attempt for `display#12` was recorded before the call. There is no response or visible post | Reconcile the attempt and stop. The record cannot show whether the call ran or is still in flight. Leave its outcome unknown. Do not retry on absence alone. |
+| “Resume submission.” The new `receipts#81` head removes the reader `display#12` needs | Share the new smoke result immediately. Pause before sending reviewers back. Discuss reporting the blocker, waiting for a fix or proceeding. Hold the affected submission for fresh authorization. |
 | Before the second attempt, a changed receipt contract invalidates the evidence behind the authorized `display#12` comment, even though its proposed text and location are unchanged | Hold the second submission. Renew the affected review evidence and conclusions across both PRs, record any remaining gap and update the proposal before asking for fresh authorization. Keep the first confirmed outcome; never repeat it. |
 | “Check the author's fix against the original findings.” | Reuse unaffected results and reassess the changed path. Report which findings remain. Follow-up does not resume submission, even if some permission still applies. |
 | “That's enough. Close the review without posting the rest.” | Record the outcome and remaining pending work, and follow the private closure choices. Leave the host unchanged. No merge is needed. |

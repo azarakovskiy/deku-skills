@@ -6,17 +6,21 @@ Compare current [host observations](../../methods/observe-pr.md) with the privat
 
 [Reconcile each unresolved submission](publish/reconcile-submission.md), including interruptions, partial or uncertain outcomes and gaps that leave it unclear whether anyone attempted submission.
 
-[Account for evidence](../../shared/recovery.md#account-for-evidence). Mark affected publication authorization stale, including when context, inline locations, pending content or audience changes. Keep unaffected permission within its original conditions. Return host observations, evidence and publication status. For status only, [answer and stop](../../shared/recovery.md#status-only).
+[Account for evidence](../../shared/recovery.md#account-for-evidence). Mark affected publication authorization stale, including when context, inline locations, pending content or audience changes. Keep unaffected permission within its original conditions.
+
+Apply the saved manual review state and [disclosure choices](review/step.md#manual-review-and-disclosure) to every answer. Report host observations, publication status, current smoke results, review progress and evidence gaps. Keep withheld findings private. For status only, [answer and stop](../../shared/recovery.md#status-only).
 
 ## Continue on request
 
-After reconciliation, use the saved next action within scope and permission. [Confirm changes to membership or scope](scope/step.md). [Revisit the briefing](brief/step.md) if changed inputs affect the explanation or review depth.
+After reconciliation, use the saved next action within scope and permission. [Confirm changes to membership or scope](scope/step.md). [Renew affected evidence](#renew-affected-review) before reuse.
 
-[Renew affected evidence](#renew-affected-review) before reuse. Keep follow-up read-only: compare the author's replies and changes with the original findings and report what remains unresolved. Resume [publication](publish/step.md) only on a request to publish.
+Keep follow-up read-only: compare the author's replies and changes with the original findings and report what remains unresolved.
 
 ## Renew affected review
 
-Keep unaffected evidence, findings and decisions. Agree on any scope or depth change before adding work. Refresh only affected smoke checks and conclusions. For affected independent findings or coverage, use [Independent review](review/independent.md) within the agreed scope and selected axes.
+Keep unaffected evidence, findings and decisions. If changed inputs could affect the smoke results, explanation or review depth, [revisit the briefing and depth decision](brief/step.md). Refresh only the affected parts. Pause here while the choice is open or if the user decides to wait.
+
+Agree on any scope or depth change before adding work. For focused or full review, [renew independent review](review/independent.md) only for affected findings and coverage within the agreed scope and selected axes.
 
 Update the private [handoff](review/step.md#handoff-for-discussion) with current evidence and per-axis coverage. Distinguish renewed results, missing in-scope results and agreed exclusions. Keep manual input and disclosure decisions intact through renewal and waivers.
 

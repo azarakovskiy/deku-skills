@@ -10,7 +10,7 @@ Link the approved version and selection to durable, readable originals of the ex
 
 ## Preflight each submission
 
-Only a request to publish starts or resumes submission. Before preflight, take an exclusive local claim for this pipeline. Use one atomic operation shared by all continuations, such as `mkdir publication.claim` in the workspace. Record the owner's continuation ID.
+Only a request to publish starts or resumes submission. Before preflight, take an exclusive local claim for this pipeline. Use one atomic operation shared by all sessions, such as `mkdir publication.claim` in the workspace. Generate and record a unique owner ID for the session taking the claim.
 
 Stop and explain if another owner is active, ownership is unclear or exclusivity is unavailable. Reclaim only when the prior owner can no longer send and recovery is exclusive. Only the owner releases the claim, once finished sending and after recording every outcome or unresolved attempt durably.
 
