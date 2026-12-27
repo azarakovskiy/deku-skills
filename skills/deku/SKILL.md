@@ -14,7 +14,7 @@ Distinguish active work from history. Count a closed workspace and its archive o
 
 For history, answer without resuming work. If the overviews suffice, stop there unless feedback or recordkeeping applies.
 
-For status, use the selected workflow's recovery for read-only observation, including a delegated host investigation if permission covers it. Record current evidence privately and report what is unknown. Do not resume execution, start work assignments or verification checks, make corrections, write to branches or the Git host, or alter pending work. Stop after the answer.
+For status, use the selected workflow’s recovery for read-only observation. Delegate host reads only within permission. Save evidence privately, report what is unknown, and stop without resuming work or running checks.
 
 ## Select the workflow
 

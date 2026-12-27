@@ -4,7 +4,7 @@ Start at the applicable step without Build. Read each step when you reach it. Us
 
 At any step, an explicit request to end the pipeline goes to [closure](#closure-and-retrospective). A pause or interruption leaves it open without cleanup.
 
-For a request to start or resume a Retrospective, go to [Closure and Retrospective](#closure-and-retrospective). For status or a return to active work, [reconcile the Feature plan](recovery.md#reconcile-the-plan) first. For status only, answer and stop. On request, [continue](recovery.md#continue-on-request) from the saved decisions and current permission.
+For a request to start or resume a Retrospective, go to [Closure and Retrospective](#closure-and-retrospective). For status or a return to active work, [reconcile the Feature plan](recovery.md#reconcile-the-plan) first. On request, [continue](recovery.md#continue-on-request) from the saved decisions and current permission.
 
 ## Design
 
@@ -51,4 +51,4 @@ Pending and closed unmerged PRs keep the pipeline open. Proceed to normal closur
 
 [Close the pipeline](close/step.md) after confirmed merges or an explicit early end. Closure includes one optional Retrospective, preservation and cleanup by agreement.
 
-To start or resume a chosen Retrospective, follow [Retrospective](../../shared/retrospective.md). It handles the fresh-session handoff and returns a closing pipeline to preservation. A Retrospective alone doesn't end or reopen a pipeline.
+To start or resume a chosen Retrospective, follow [Retrospective](../../shared/retrospective.md).

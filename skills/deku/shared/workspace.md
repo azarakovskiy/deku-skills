@@ -2,7 +2,7 @@
 
 ## Overview
 
-Keep `overview.md` short and searchable. Include a descriptive name, workflow, repositories, original request, useful search terms, current progress or final outcome, relevant PRs and last update. Use terms someone looking for this work later would recognize. Refresh it when the state meaningfully changes. These overviews are the index. A missing workflow label on a legacy overview does not by itself require a rewrite.
+Index each pipeline in a short `overview.md`: name, workflow, repositories, original request, recognizable search terms, current progress or outcome, relevant PRs, and last update. Refresh it when the state meaningfully changes. When recovering an unlabeled legacy overview, leave it unlabeled even if you update its progress.
 
 ## Private records
 

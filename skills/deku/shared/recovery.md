@@ -2,7 +2,7 @@
 
 ## Account for evidence
 
-Use the current state from the selected workflow's reconciliation to [assess evidence coverage](../methods/assess-evidence.md). Keep exact identifiers and evidence in the [workspace](workspace.md#verification), even when the answer is brief.
+Use the current state from the selected workflow's reconciliation to [assess evidence coverage](../methods/assess-evidence.md).
 
 ## Status only
 
