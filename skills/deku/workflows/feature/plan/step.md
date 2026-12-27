@@ -14,9 +14,9 @@ For each manual or irreversible operation, include instructions in the plan for 
 
 What could go wrong with each PR? How would you catch it? Include the checks and reviews you'll need in the plan, starting with what the project requires. Revisit them if you find new risks as you work.
 
-If you know the change is isolated, one independent reviewer can usually cover both the Specification and the project's standards. If the behavior changes, try it out. One focused check may be enough, and the reviewer can run it.
+Plan independent review of Correctness, Specification and Standards. For an isolated change, one reviewer can usually cover all three. If the behavior changes, try it out. One focused check may be enough, and the reviewer can run it.
 
-Look further when a change affects routing, permissions, a shared rule or how PRs work together. Do the same if you're unsure what else could break. Where you need separate reviewers, give each a different question.
+Look further when a change affects routing, permissions, a shared rule or how PRs work together. Do the same if you're unsure what else could break. Assign distinct questions to separate reviewers when risk or the need for independent attention warrants it.
 
 ## Map Internal tickets for execution
 

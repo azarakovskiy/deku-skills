@@ -1,3 +1,5 @@
-# Does the change deliver what the user agreed to?
+# Does the change deliver the intended behavior?
 
-Check the acceptance conditions, engineering decisions, constraints and delegated choices in the original Specification against the actual behavior. Look for missing requirements, unintended behavior and changes outside the agreed scope. Examine the verification evidence and identify what it fails to establish.
+Use the sources the workflow identifies as authoritative. Check their acceptance conditions, engineering decisions, constraints and delegated choices against the actual behavior. Look for missing requirements, unintended behavior and changes outside the stated scope.
+
+Identify gaps and uncertainties in the sources. Do not invent requirements. Examine the verification evidence and identify what it fails to establish.

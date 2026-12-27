@@ -8,7 +8,7 @@ Confirm all of the following before calling the draft verified:
 
 - The planned PR is open and still a draft. It can merge cleanly. Passing CI alone doesn't establish this.
 - Each observed head, target branch and current target revision matches the corresponding Candidate. The interaction checks and reviews cover that exact combination of revisions.
-- Required checks passed. Independent review covered both the Specification and the project's standards, with separate reviewers where needed. All findings are resolved. The evidence covers the agreed behavior.
+- Required checks passed. Independent review covered Correctness, Specification and Standards, with separate reviewers where needed. All findings are resolved. The evidence covers the agreed behavior.
 
 If any condition fails or is unknown, name the specific blocker and what would resolve it. If a revision, target branch or shared input changed, [reassess coverage](../correct/step.md#renew-affected-evidence). Keep the result unverified until current evidence establishes every condition.
 

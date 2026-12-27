@@ -1,8 +1,12 @@
 # Workspace
 
-Keep `overview.md` short and searchable. Include a descriptive name, repositories, original request, useful search terms, workflow, current progress or final outcome, relevant PRs and last update. Use terms someone looking for this work later would recognize. Refresh it when the state meaningfully changes. These overviews are the index.
+## Overview
 
-Create records as needed. Keep the design in `specification.md`, the PR plan in `plan.md`, decisions and permissions in `decisions.md`, and progress, outstanding work and the next action in `progress.md`. Use `feedback.md` and `retrospective.md` for feedback and conclusions. Give assignments their own records under `assignments/`. Keep supporting material under `evidence/`. Link rather than copy.
+Keep `overview.md` short and searchable. Include a descriptive name, workflow, repositories, original request, useful search terms, current progress or final outcome, relevant PRs and last update. Use terms someone looking for this work later would recognize. Refresh it when the state meaningfully changes. These overviews are the index. A missing workflow label on a legacy overview does not by itself require a rewrite.
+
+## Private records
+
+Create records as needed. When the workflow calls for a design or plan, use `specification.md` or `plan.md`, respectively. Keep decisions and permissions in `decisions.md`, and progress, outstanding work and the next action in `progress.md`. Use `feedback.md` and `retrospective.md` for feedback and conclusions. Give assignments their own records under `assignments/`. Keep supporting material under `evidence/`. Link rather than copy.
 
 Save the user's decisions, permissions and conditions so you can pick up the work without the conversation. Link to the original exchanges rather than copying transcripts.
 

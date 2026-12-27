@@ -10,7 +10,7 @@ If a correction would change the agreed design, [reopen the affected decisions](
 
 [Assign the in-scope batch](../implement/step.md) to a native implementer who does not independently review the change. This includes failed checks, routine conflicts and clearer wording with unchanged meaning. Give the implementer the original findings and evidence and have them fix the causes. Record and report what changed and why without waiting for approval.
 
-[Confirm integration](../implement/integration.md) on the intended local target before formal rechecks. Before you assign or run those checks, compare each prior check's inputs from its original evidence with the inputs on the integrated revision. In the [verification record](../../../shared/workspace.md#verification), link and explain each passing result you can reuse because its relevant inputs are unchanged and it still meets project requirements. Assign or run only the remaining checks.
+[Confirm integration](../implement/integration.md) on the intended local target before formal rechecks. [Renew affected evidence](#renew-affected-evidence) on the integrated revisions before resolving findings.
 
 Check each fix against the original finding. A reply claiming a fix is not a recheck.
 
@@ -20,6 +20,6 @@ If the same problem is still there or you're no longer making progress, pause th
 
 ## Renew affected evidence
 
-When the head, target branch, target revision or a shared input changes, trace the effects through related PRs and repositories. Identify which checks and review conclusions no longer apply. Keep superseded results and unresolved findings visible in the [verification record](../../../shared/workspace.md#verification).
+Before formal rechecks, or when a head, target branch, target revision or shared input changes, [assess evidence coverage](../../../methods/assess-evidence.md) across the related PRs. Reuse an assessment from recovery if it still matches the current inputs.
 
-Repeat only the affected [checks and reviews](../workflow.md#check-and-review) on the current revisions and inputs, including affected interactions.
+Repeat only affected [checks and reviews](../workflow.md#check-and-review) on the current revisions and inputs, including affected interactions. Run any required checks that are still missing.
