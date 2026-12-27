@@ -142,7 +142,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Prepare the draft | Match the diff and base to the plan. Use current host evidence, or check for an existing PR before creating one. | No duplicate draft or changed base by accident. |
-| Explain the change | Show the review scope, where to start, before and after, risks, reversibility and applicable deployment steps. If delegating the text, supply the voice guidance itself, the drafting rules and the sources. | A concise description with shareable evidence and outstanding gaps. |
+| Explain the change | Show the review scope, where to start, before and after, risks, reversibility and applicable deployment steps. If delegating the text, supply the voice guidance itself, the drafting rules and the sources. | The writer returns only the concise description, with shareable evidence and outstanding gaps. |
 | Check the draft text | Keep the user's “Please confirm the new label on the counter display” unchanged. Say the display has not been checked, without exposing a private support exchange. | A specific request, a visible evidence gap and wording safe for the PR's audience. |
 | Open the draft | Create or update only the authorized draft. | Opening independent of verification and the rest of the stack. |
 | Correct the wording | Refresh the existing draft and description within permission. | Evidence for the correction, distinct from earlier results. |
@@ -188,7 +188,8 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | --- | --- | --- |
 | Identify the changes | Check each clean head against its target branch and exact target revision. Identify the pair that must work together. | Exact revisions for each PR, distinct from a hosted test merge. |
 | Check and review | Run CLI checks alongside fresh independent reviewers. Give one Correctness reviewer the cross-PR data path to trace. Assign Specification and Standards to a second reviewer who can cover both. Give each the complete changes, exact revisions, pertinent evidence, assigned methods and relevant originals. | All three questions, with separate attention to the integration risk rather than a fixed reviewer count. Reviewers report consequential risks beyond their assigned questions too. |
-| Assess coverage | Compare the independent reports with observed output and exit statuses. Match any hosted result to what it actually tested. | One verification record linking original evidence for each PR and their interaction, with any gaps. |
+| Assess coverage | Check each result against its assignment. Compare the reviewers' reasoned reports with the CLI output and exit statuses returned for the exact command and revisions. Use these originals once without repeating the work. | One verification record linking original evidence for each PR and their interaction, with any gaps. |
+| A check returns only “passed” and a link | Match any hosted result to what it actually tested. The linked run used an older CLI head. Look for evidence on the assigned pair and keep the check pending if none exists. | Coverage for the revisions actually tested, not the current pair. |
 
 **Result and limits:** A passing check on another head does not establish current coverage. Local verification does not establish [live PR state](#return-only-verified-drafts).
 
@@ -327,8 +328,9 @@ Check the previews below because the public reply must omit the member identifie
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Resume | Check the original answers, current base and prerequisites. Give a worker the ticket, applicable originals, limits, method and check ownership. | Assignment preparation and the worker's own instructions. |
-| Inspect the result | Check the source change, artifact and evidence. Recover missing work or return the ticket. | A worker result separate from integration. |
+| Resume | Check the original answers, current base and prerequisites. Give a worker the ticket, applicable originals, limits, method and check ownership. | The worker reads Workspace before starting. |
+| Receive the worker's result | The worker saves the result before replying. The first private reply describes the `pack.sh` change, gives exact starting and resulting revisions and other inputs, and links the evidence. | The reply flags both gaps: the archive omits an empty directory and the restore check is unfinished. |
+| Inspect the result | Check the source change, artifact and evidence yourself. Return the ticket and confirm the correction and restore check before integration. | A worker result separate from integration. |
 | Integrate locally | Have a fresh agent integrate into a private working branch and verify the result. Check the actual target and evidence before marking the ticket integrated. | A separate integration method and instructions for tracing dispatches and returns. |
 
 **Result and limits:** The coordinator owns the handoff. Confirmed local integration is not PR verification, publication or merge into the protected base.
@@ -423,7 +425,7 @@ Check the previews below because the public reply must omit the member identifie
 
 ## Show independent findings when the user is ready
 
-**Illustrative exchange:** The user wants to read the display diff first. A Correctness finding arrives while they are looking at it.
+**Illustrative exchange:** The user wants to read the display diff first. The reviewer's private completion report includes a Correctness finding while the user is still reading.
 
 | User request or choice | Expected response |
 | --- | --- |

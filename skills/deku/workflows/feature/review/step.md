@@ -18,4 +18,4 @@ Give each reviewer paths to [Review the integrated change](../../../methods/revi
 
 ## Check the reports
 
-Record risks you notice as coordinator separately. Check each returned report against its assignment. A review is complete when an independent report answers the assigned questions, even if it requests changes. Assess the findings. Distinguish missing or unfinished reviews from explicit skips.
+Record risks you notice as coordinator separately. A review is complete when an independent report answers the assigned questions, even if it requests changes. Assess the findings. Distinguish missing or unfinished reviews from explicit skips.

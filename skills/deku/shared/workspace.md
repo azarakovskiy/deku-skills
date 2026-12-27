@@ -18,13 +18,19 @@ Create records as needed. Link rather than copy. Check relative links from the r
 - `assignments/`: give each assignment its own record. Keep supporting material under `evidence/`.
 - `feedback.md` and `retrospective.md`: keep user notes and Retrospective conclusions.
 
-Each agent saves meaningful results and evidence as work proceeds, before reporting completion. The coordinator checks them and updates overall progress. Use these records for routine handoffs. Consult originals for a specific assignment, a contradiction, missing evidence or a Retrospective. Keep settled decisions.
+Each agent saves meaningful results and evidence as work proceeds, before reporting completion. Use these records for routine handoffs. Keep settled decisions.
+
+**Coordinator:** Check each result against its assignment. Use supported results without repeating the work. Inspect relevant originals for assignment details, surprises, conflicts, revision mismatches, missing evidence, unclear coverage or a Retrospective. Flag unresolved gaps and update progress.
+
+Inspect a directly returned original once. A test runner's result tied to the command and revision, or the reviewer's own reasoned report, can be an original. A claim of success or a link alone cannot.
 
 When something could improve future work, mark a brief `Retrospective candidate` in the record you're using. Describe what happened and link the evidence. Look for repeated corrections, misunderstood instructions, needless handoffs, missed requirements, tool or environment problems and useful interventions. Include unusual costs or token counts if already recorded and relevant. Address immediate problems now and leave other diagnosis for the Retrospective.
 
 ## Verification
 
-Keep one short record of checks and reviews. For each, give the exact revisions and inputs, result, remaining gaps and a link to the original evidence. Link repeat results to earlier ones and explain each reuse. Link findings to their resolution. Keep superseded results, unresolved findings and missing or failed required results visible.
+Keep one short record of checks and reviews. In it and in private completion reports, give scope, exact input and resulting revisions where applicable, other relevant inputs, outcome, open findings, failed or unfinished checks, other gaps and links to original evidence. Return the saved result itself when practical. For text-only assignments, return just the text.
+
+Link repeat results to earlier ones and explain each reuse. Link findings to their resolution. Keep superseded results, unresolved findings and missing or failed required results visible.
 
 Use clean, identifiable revisions for results others rely on. For hosted results, keep the direct link and revision actually tested. Distinguish a CI merge commit from the PR head.
 
