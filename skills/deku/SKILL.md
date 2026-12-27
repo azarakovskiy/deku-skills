@@ -12,7 +12,7 @@ Use only overviews for discovery. Search `~/.deku/pipelines/*/overview.md` by re
 
 Distinguish active work from history. Count a closed workspace and its archive once. Match the task as well as the PR links. Open a pipeline's other records only after selecting it.
 
-For history or to study earlier work, answer without resuming work. If the overviews suffice, stop there unless feedback or recordkeeping applies.
+For history, answer without resuming work. If the overviews suffice, stop there unless feedback or recordkeeping applies.
 
 For status, use the selected workflow’s recovery for read-only observation. Delegate host reads only within permission. Save evidence privately, report what is unknown, and stop without resuming work or running checks.
 
@@ -27,9 +27,9 @@ Match the user's request. Treat supporting links as context.
 
 For existing work, use the workflow in the matching overview. Ask if the request is unclear or several pipelines match the same task.
 
-For requests to review PRs without confirmed grouping and scope, pass matching PR Review overviews to that workflow before choosing a pipeline. It groups the PRs and resolves competing matches per stack. Otherwise, when several pipelines fit the same task, show their names and progress or outcomes and wait for the user's choice. If you can't identify requested work, ask for a clue.
+For unconfirmed PR Review scope, pass matching overviews to PR Review before choosing a pipeline. When matches compete for one task, show names and progress or outcomes and wait for the user's choice. If you can't identify the work, ask for a clue.
 
-Use Feature for an unlabeled overview that clearly describes Feature work, without rewriting it. Load only the selected workflow. Keep decisions and permissions in their own pipeline.
+Use Feature for an unlabeled overview that clearly describes Feature work. Load only the selected workflow. Keep decisions and permissions in their own pipeline.
 
 ## Working together
 
