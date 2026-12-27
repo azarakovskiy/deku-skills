@@ -19,7 +19,8 @@ If the user hasn't agreed to an archive, leave closure open and wait. Otherwise,
 Use the archive already made as agreed, or archive a compact private record at `~/.deku/archived/YYYY/MM/<pipeline>/` by closure date. Use a distinct name if necessary to protect earlier work. Record the archive path in `progress.md`. Keep:
 
 - A searchable [overview](workspace.md#overview) with the actual outcome, relevant PRs, unfinished work and any known reason for an early end.
-- The records the workflow calls for, important decisions, relevant evidence and links to the results.
+- The pipeline's `specification.md` if it exists, even if it is still a draft.
+- Other records the workflow calls for, important decisions, relevant evidence and links to the results.
 - Retrospective conclusions where available, outstanding candidates and user notes with their supporting references.
 
 Save any additional selections. Confirm that the archive, links and selected material are accessible independently of the original workspace and anything else you plan to remove. Resolve preservation gaps before removal.

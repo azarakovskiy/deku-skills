@@ -1,6 +1,8 @@
 # Independent review
 
-Assign the outstanding review questions from the [verification plan](../plan/step.md#plan-verification). Give each assignment to a fresh native subagent independent of the authors and other reviewers.
+For unfinished verification, derive outstanding coverage from all three questions below, even if the saved plan lists fewer. Reuse valid reports only for the questions they actually cover. Keep explicit skips visible and honor them within their recorded scope.
+
+Within current permission, assign only missing or affected questions that have not been skipped. Use the [risk-based allocation](../plan/step.md#plan-verification) without reopening the plan just to add coverage. Give each assignment to a fresh native subagent independent of the authors and other reviewers.
 
 For every assignment, give the reviewer [Review the integrated change](../../../methods/review.md) and the methods and original sources for its assigned questions:
 

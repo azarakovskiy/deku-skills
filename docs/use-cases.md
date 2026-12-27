@@ -54,12 +54,13 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 ## Close an independent pipeline and protect work
 
-**Intent and start:** The user wants to close after merge, or stop early because another team will take over an open draft.
+**Intent and start:** The user wants to close after merge or stop early. An early stop can leave an open draft PR for another team or just a working Specification from Design.
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Establish the outcome | Confirm all planned merges for normal closure. For an explicit early end, report the outcome, unfinished work and consequences. Skip steps that no longer apply without marking them done. | An informed stop without requiring merge or Retrospective. |
 | Assignments are still active | Suspend dispatch, stop the work and reconcile late results. Report any unconfirmed stop and what may still change. | Archiving and cleanup wait until all assignments are accounted for. |
+| Return from a fresh-session Retrospective after an early stop in Design | Go straight to preservation after the discussion. Include the existing working `specification.md` in the agreed archive even though the design was not agreed. | The working Specification survives without reopening Design or repeating settled closure choices. |
 | Select material | Settle the Retrospective first. Highlight evidence useful for open PRs. Reuse archive agreement that still applies. Ask only for missing details about what to archive and where, then wait. | No archive without agreement. |
 | The user declines the archive | Respect the stop and leave the original workspace in place. | No archive or cleanup; closure stays open. |
 | Preserve the agreed material | Save what the user agreed to keep and where in the original workspace before creating the archive directory or copying into it. Use the archive already made as agreed, or make it if needed. Record its path in `progress.md`. | A compact private record by closure date, plus any selected material. |
@@ -80,7 +81,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | The user agrees to stop | Record the no-change outcome and reason. Skip inapplicable stages without marking them successful. Check the saved note, candidates and recorded problems. Recommend or advise against the one optional Retrospective and explain why. | A closure process, not a requirement to propose a fix or invent delivery. |
 | The Retrospective choice is open | Wait for the user's answer. If they choose it, finish the discussion before preservation. | An open pipeline with no archive. |
 | The user settles the Retrospective but leaves preservation unanswered | Ask only what to keep and where, then wait. | An open pipeline. The stop alone permits neither archiving nor removal. |
-| The user agrees what to keep and where | Save the answer in the original workspace before creating the archive directory or copying into it. Use an earlier explicit preservation answer if it still applies. | A private archive of the agreed material. |
+| The user agrees what to keep and where | Save the answer in the original workspace before creating the archive directory or copying into it. Use an earlier explicit preservation answer if it still applies. | A private archive of the agreed material without inventing a Specification. |
 | Preservation is complete but cleanup is unanswered | Ask on its own whether the user wants cleanup and, if so, what may be removed. Wait for the answer. | The pipeline stays open. Nothing is removed. |
 | The user returns to finish | Use saved choices and the archive recorded in `progress.md` if it was already made as agreed. Ask only for answers still needed, in the same order. | No duplicate archive or renewed request for a settled decision. |
 | The user declines cleanup | Save the answer, keep the originals and close when no work or choices remain. State the actual outcome and that Deku has nothing more to offer for this pipeline. | A closed pipeline without a Specification, implementation or PR. |
@@ -110,11 +111,11 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Select the work | Match the request and repository against overviews. Use Feature for the matching legacy overview without adding a label or moving records. | Overview-only discovery that still finds earlier Feature work. |
-| Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps for each planned PR only with permitted host reads. Report discrepancies you can't resolve without starting work. | Read-only reconciliation, including PRs missing from the records. |
+| Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps only with permitted reads. If the records disagree, delegate a read-only host investigation only if permission covers it. Report what you cannot establish. | Read-only reconciliation, including PRs missing from the records. |
 | Account for the results | Separate the superseded notice check and reviews from the current identifier check, renewed package job and missing verification. | Coverage by exact revision, with links to the original answers and evidence. |
 | Answer and stop | Explain what remains, the stopping point, any known cause, possible loss of unsaved work, continuing permission and the next action. | A status answer without resuming execution. |
 
-**Result and limits:** The user can leave again. A new read-only observation can update the private evidence without changing the branch, draft or outstanding work.
+**Result and limits:** The user can leave again. Host observation can update the private evidence. It does not start assignments for implementation or review, run verification checks or corrections, or change branches, drafts or pending work.
 
 - **Current implementation:** The [entry point](../skills/deku/SKILL.md) selects the [Feature workflow](../skills/deku/workflows/feature/workflow.md), which routes to [Feature recovery](../skills/deku/workflows/feature/recovery.md) and its [Git host observation](../skills/deku/workflows/feature/observe-pr/step.md).
 
@@ -126,6 +127,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | --- | --- | --- |
 | Resume | Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
 | Finish verification | Run the missing byte comparison and renew affected independent review conclusions. Check the original findings against the corrected text. Check the host early only if the answer could change the next step. | One verification record linking current and superseded results and showing what remains open. |
+| Only Correctness is missing on a legacy plan | The draft still awaits verification. The head, target and review inputs are unchanged, the checks passed, and the two-question plan has current Specification and Standards reports. Keep both reports and send only Correctness to a fresh independent reviewer under existing permission. | All current questions accounted for without reapproval, another check, or crediting either earlier report with coverage it did not provide. |
 | The head or target moved instead | Reassess coverage, including related PRs. Resolve routine conflicts in scope. Bring incompatible behavior back to the user. | Renewed verification on the affected revisions and a decision when the agreement no longer holds. |
 
 **Result and limits:** An explicit continuation can resume authorized work. It does not turn the earlier check or a closed bot comment into an independent review of the correction.
@@ -227,7 +229,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | --- | --- | --- |
 | Decide | Assess each finding against the change and evidence. Keep the response and rationale, including rejected advice. | The orchestrator owns the decision even when it delegates investigation. |
 | Correct and recheck | Delegate the related corrections and wait for both to integrate before rechecking each original failure. Close on conclusive evidence, return narrow questions to the reviewer or get fresh independent judgment for broad changes. | A focused recheck of the batch. A fix report alone cannot close a finding. |
-| A shared input changes | Trace effects on both PRs, even when only the Specification changed. Keep superseded results, renew only affected checks and review conclusions and explain each reuse in the verification record. | Coverage tied to what changed, not just which files moved. |
+| A shared input changes | Trace effects on both PRs, even when only the Specification changed. Keep superseded results, explain each reuse in the verification record, and renew affected or obtain missing checks and review results. | Coverage tied to what changed, with any outstanding required question still assigned even if it was absent from the saved plan. |
 
 **Result and limits:** Routine corrections need no new approval within scope. The user learns what changed and why.
 

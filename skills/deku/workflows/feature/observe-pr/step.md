@@ -4,7 +4,7 @@ What do you need to know before you act? If you already have a current answer, u
 
 Before you read the host or delegate a read, confirm that the user's permission covers it. A working connection is not permission.
 
-Handle routine checks yourself. Delegate investigations when a check fails, the records disagree or several PRs are hard to untangle. Keep the Git host unchanged.
+Handle routine observations yourself. Delegate read-only host investigations when a check fails, the records disagree or several PRs are hard to untangle. For status, limit the investigation to host evidence needed for the answer. Keep the Git host unchanged.
 
 Use the [observation method](../../../methods/observe-pr.md). For an investigation, give the subagent a specific question, the method, the limits on what it may read, [workspace rules](../../../shared/workspace.md), relevant PR plan, repositories, expected revisions, required checks, known PR links and the evidence you already have.
 

@@ -22,4 +22,4 @@ If the same problem is still there or you're no longer making progress, pause th
 
 Before formal rechecks, or when a head, target branch, target revision or shared input changes, [assess evidence coverage](../../../methods/assess-evidence.md) across the related PRs. Reuse an assessment from recovery if it still matches the current inputs.
 
-Repeat only affected [checks and reviews](../workflow.md#check-and-review) on the current revisions and inputs, including affected interactions. Run any required checks that are still missing.
+Return to [Check and review](../workflow.md#check-and-review) on the current revisions and inputs, including affected interactions. Reuse valid results. Repeat only affected checks and review questions, and pick up missing required checks and [review questions](../review/step.md).

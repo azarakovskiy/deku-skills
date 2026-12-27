@@ -12,7 +12,9 @@ Use only overviews for discovery. Search `~/.deku/pipelines/*/overview.md` by re
 
 Distinguish active work from history. Count a closed workspace and its archive once. If several pipelines fit the same task, show names and progress or outcomes and wait for the user's choice. If you can't identify requested work, ask for a clue. Open other records or linked guidance only after selection.
 
-For history, answer without resuming work. If the overviews suffice, stop there unless feedback or recordkeeping applies. For status, use the selected workflow's recovery for read-only observation. Record current evidence without resuming work, starting assignments or checks, or changing the work or the Git host. Stop after the answer.
+For history, answer without resuming work. If the overviews suffice, stop there unless feedback or recordkeeping applies.
+
+For status, use the selected workflow's recovery for read-only observation, including a delegated host investigation if permission covers it. Record current evidence privately and report what is unknown. Do not resume execution, start work assignments or verification checks, make corrections, write to branches or the Git host, or alter pending work. Stop after the answer.
 
 ## Select the workflow
 

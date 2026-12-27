@@ -30,7 +30,7 @@ Check [permission](plan/permission.md) for the work. Pin this PR's clean Candida
 
 Once the PR is complete, see which results still hold for the integrated change. Run the remaining checks and reviews in parallel where you can.
 
-Use the [verification plan](plan/step.md#plan-verification) to assign [checks](check/step.md) and [independent reviews](review/step.md). Keep the complete change and originals available. Give each agent its assigned scope, exact revisions, pertinent evidence and readable paths to its inputs, including the relevant original PR plan and [workspace guidance](../../shared/workspace.md).
+Assign [checks](check/step.md) from the [verification plan](plan/step.md#plan-verification) and reconcile the required coverage for [independent review](review/step.md). Keep the complete change and originals available. Give each agent its assigned scope, exact revisions, pertinent evidence and readable paths to its inputs, including the relevant original PR plan and [workspace guidance](../../shared/workspace.md).
 
 Where behavior spans PRs or repositories, also check and review their interactions on the exact combination of integrated revisions. Keep that coverage pending until the combination is available.
 
