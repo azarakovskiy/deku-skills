@@ -12,11 +12,11 @@ For each manual or irreversible operation, include instructions in the plan for 
 
 ## Plan verification
 
-What could go wrong with each PR? How would you catch it? Include the checks and reviews you'll need in the plan, starting with what the project requires. Revisit them if you find new risks as you work.
+What could go wrong with each PR? How would you catch it? Plan the checks and reviews each PR needs, starting with the project's requirements. Include independent review of [all three questions](../review/step.md#review-questions). Revisit the plan as you discover new risks.
 
-Plan independent review of Correctness, Specification and Standards. For an isolated change, one reviewer can usually cover all three. If the behavior changes, try it out. One focused check may be enough, and the reviewer can run it.
+When behavior changes, plan how to try it out. For an isolated change, one reviewer can usually cover all three questions and run a focused check.
 
-Look further when a change affects routing, permissions, a shared rule or how PRs work together. Do the same if you're unsure what else could break. Assign distinct questions to separate reviewers when risk or the need for independent attention warrants it.
+Look further when a change affects routing, permissions, a shared rule or how PRs work together, or when you're unsure what else could break. Use separate reviewers when risk or the need for independent judgment warrants it.
 
 ## Map Internal tickets for execution
 

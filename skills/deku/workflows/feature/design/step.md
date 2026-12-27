@@ -1,6 +1,6 @@
 # Design
 
-Start with whatever the user brings: a rough idea, an example session or a procedure they have in mind. When continuing a design, read the original request, the current Specification, saved decisions and open questions.
+A rough idea, an example session or a proposed procedure is enough to start. When continuing a design, read the original request, current Specification, saved decisions and open questions.
 
 Investigate the facts and assumptions most likely to influence the design. For an incident, identify its workflow and read the original exchange and delivered instructions where available. Note missing evidence. Compare with the current workflow, instructions and observations. If a practical follow-up could change your recommendation, do it. Otherwise decide from the evidence you have.
 
@@ -12,15 +12,11 @@ In your first response about a new change, restate the problem and begin discuss
 
 ## Interview the user
 
-Think of the design as a tree. Every decision opens or closes branches of subsequent decisions.
+Work through concrete cases together. Follow [Asking questions](../../../methods/ask-questions.md) in every round, including when showing examples or refining wording. Investigate what you can discover yourself. Group independent questions. When an answer could change another question or its options, wait for the answer first. Reconsider what to ask after each round.
 
-Follow [Asking questions](../../../methods/ask-questions.md) in every round, including when showing examples or refining wording. Investigate what you can discover yourself. Group independent questions the user can answer now. If a different answer would change another question or its options, wait for the answer first. Reconsider the remaining branches after each round.
+Before proposing a fix, explain what still differs and why it matters. If the evidence doesn't justify a change, explain any uncertainty and recommend stopping product work. Ask only whether to stop and wait for the user's decision.
 
-Work through concrete cases together.
-
-Before proposing a fix, explain what still differs and why it matters. If the evidence does not justify a change, explain any uncertainty and recommend stopping product work. Make whether to stop the user's next choice, not a fix, wording, a plan or permission to proceed.
-
-Continue design for a current gap or an unmet new requirement without an extra approval round. A new requirement needs no incident report.
+For a current gap or an unmet new requirement, continue design directly. A new requirement needs no incident report.
 
 Settle consequential engineering choices and responsibilities. When instructions are the product, agree on the behavior first, then refine the actual wording with the user.
 
@@ -30,7 +26,7 @@ Design verification alongside the solution. Agree on observable behavior, where 
 
 Use one Markdown Specification as the working record of the design. When meaningful decisions settle, edit the affected sections together. Keep exploratory discussion out of it.
 
-Let decision dependencies drive the interview. Use these sections to organize decisions and identify gaps. Adapt them to the change:
+Adapt these sections to the change and use them to spot gaps:
 
 - **Problem:** What the user needs and why.
 - **Solution:** How the change addresses the problem from the user's perspective.
@@ -49,4 +45,4 @@ Present the whole design in brief and link the Specification. Include scope, acc
 
 Only if one PR looks likely, explain why it should suffice and ask separately whether the user authorizes implementation of this design once the PR plan is approved or delegated. Otherwise leave execution permission until the user can see the proposed split. One reply can cover both decisions. Design agreement alone does not authorize implementation.
 
-Keep the exact version presented identifiable internally, even after later edits. Preserve the user's actual answer and conditions against that version. Record explicit execution permission separately, including the revision, scope, assumptions and limits it covers. Resolve changes with the user. Ask for agreement on a changed design, never for a version identifier or repeat approval of the same design.
+Keep the exact version you presented with the user's answer and conditions, even after later edits. Record explicit execution permission separately, including the revision, scope, assumptions and limits it covers. Track versions yourself. Ask for agreement again only when the design changes.

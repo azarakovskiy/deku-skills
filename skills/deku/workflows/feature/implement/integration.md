@@ -1,6 +1,6 @@
 # Confirm integration
 
-Inspect the actual source change, expected artifact and evidence from the assigned checks. Recover missing work or return the ticket to the implementer. A completion report is not evidence of integration.
+Inspect the actual source change, expected artifact and evidence from the assigned checks. Recover missing work or return the ticket to the implementer.
 
 ## Assign a fresh integrator
 

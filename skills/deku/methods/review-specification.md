@@ -1,5 +1,5 @@
 # Does the change deliver the intended behavior?
 
-Use the sources the workflow identifies as authoritative. Check their acceptance conditions, engineering decisions, constraints and delegated choices against the actual behavior. Look for missing requirements, unintended behavior and changes outside the stated scope.
+Trace each requirement to a source the workflow identifies as authoritative. Point out gaps and uncertainties in those sources.
 
-Identify gaps and uncertainties in the sources. Do not invent requirements. Examine the verification evidence and identify what it fails to establish.
+Compare the actual behavior with the acceptance conditions, engineering decisions, constraints and choices left to implementation. Flag unmet requirements, unintended behavior and changes outside scope. Explain what the verification evidence leaves unproven.
