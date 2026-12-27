@@ -1,7 +1,7 @@
 # Close the Feature pipeline
 
-For normal closure, require Git host confirmation that every planned PR merged. [Reconcile the plan](../recovery.md#reconcile-the-plan) if its reconciliation is missing or stale.
+For normal closure, [reconcile the plan](../recovery.md#reconcile-the-plan) if that record is missing or stale. Require Git host confirmation that every planned PR merged.
 
-For an explicit early end, including when the user agrees no change is needed, suspend dispatch. Clarify first if the request seems accidental or the user may have missed a serious risk. Respect an informed stop without requiring a merge or Retrospective. Say how the work ended, what remains and what that means, especially for surprising or irreversible effects. Skip inapplicable stages without marking them done.
+For an explicit early end, including agreement that no change is needed, pause dispatch. Clarify first if the request seems accidental or the user may have missed a serious risk. Honor an informed stop without requiring a merge or Retrospective. Explain what ended, what remains and the consequences, especially any surprising or irreversible effects. Mark inapplicable stages as skipped rather than complete.
 
-[Finish closure](../../../shared/preservation.md) after either outcome. Call out evidence, unresolved findings and work needed for any open PRs when discussing what else to preserve.
+[Finish closure](../../../shared/closure.md) in either case. For open PRs, record the evidence, unresolved findings and remaining work to raise when discussing what else to preserve.

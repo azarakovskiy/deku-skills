@@ -1,6 +1,6 @@
 # Integrate the change
 
-Read the assigned inputs and [workspace rules](../shared/workspace.md). Check the actual source and target against the assignment. Stop and report any mismatch.
+Read the assigned inputs. Check the actual source and target against the assignment. Stop and report any mismatch.
 
 Integrate the assigned changes into the specified target or construct the assigned PR branch from its intended base. Preserve the agreed behavior, previously integrated changes and unrelated work. Resolve routine conflicts. Bring conflicts that require a decision to the orchestrator.
 

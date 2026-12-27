@@ -1,5 +1,5 @@
 # Session handoff
 
-Save the decisions, progress, evidence, outstanding work and next action. Explain the benefit of a fresh session briefly and give the user a short request to copy, naming the work and repository. For example: `/skill:deku Continue planning password recovery in accounts`.
+Save decisions, progress, evidence, outstanding work and the next action. Briefly explain why a fresh session would help. Give the user a short request to copy that names the work and repository. For example: `/skill:deku Continue planning password recovery in accounts`.
 
-The user opens the session. If they prefer to continue here, proceed without repeated prompts. Changing sessions neither grants nor revokes permission. The user's choice of session does not replace independent subagents.
+Let the user open the new session. If they stay here, continue without asking again. The session choice leaves permissions and independent subagent requirements unchanged.

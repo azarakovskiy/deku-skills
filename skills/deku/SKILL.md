@@ -8,35 +8,26 @@ Talk and write as you would to a teammate. Use everyday language and the project
 
 ## Find or start a pipeline
 
-Use only overviews for discovery. Search `~/.deku/pipelines/*/overview.md` by repository and request. For past work, a Retrospective or when an earlier change might answer the request, also search `~/.deku/archived/*/*/*/overview.md` by keyword.
+Search only `~/.deku/pipelines/*/overview.md` by repository and task. For past work, a Retrospective or a question an earlier change might answer, also search `~/.deku/archived/*/*/*/overview.md` by keyword.
 
-Distinguish active work from history. Count a closed workspace and its archive once. Match the task as well as the PR links. Open a pipeline's other records only after selecting it.
+Match each task by purpose and workflow, using the description for unlabeled overviews. Distinguish active work from history. Count a closed pipeline and its archive once. If several pipelines fit one task, show their names and progress or outcomes and wait for the user's choice. Ask for a clue if the request or match is unclear. Open other records only after selection.
 
-For history, answer without resuming work. If the overviews suffice, stop there unless feedback or recordkeeping applies.
+For history, answer without resuming. Stop at the overviews if they suffice, unless feedback or recordkeeping applies.
 
-For status, use the selected workflow’s recovery for read-only observation. Delegate host reads only within permission. Save evidence privately, report what is unknown, and stop without resuming work or running checks.
+For status, use the workflow's recovery read-only. Delegate host reads only within permission. Save evidence privately, report gaps and stop before resuming work or running checks.
 
 ## Select the workflow
 
-Match the user's request. Treat supporting links as context.
+Follow only the workflow that fits the request. Treat supporting links as context.
 
 | Request | Workflow |
 |---|---|
-| Decide whether to make a change, deliver it or address review feedback | [Feature](workflows/feature/workflow.md) |
-| Review one or more PRs, or supply only PR links | [PR Review](workflows/pr-review/workflow.md) |
-
-For existing work, use the workflow in the matching overview. Ask if the request is unclear or several pipelines match the same task.
-
-For unconfirmed PR Review scope, pass matching overviews to PR Review before choosing a pipeline. When matches compete for one task, show names and progress or outcomes and wait for the user's choice. If you can't identify the work, ask for a clue.
-
-Use Feature for an unlabeled overview that clearly describes Feature work. Load only the selected workflow. Keep decisions and permissions in their own pipeline.
+| Decide whether to make a change or work on one | [Feature](workflows/feature/workflow.md) |
 
 ## Working together
 
-Keep private workspace directories under `~/.deku/pipelines/`, outside Git worktrees. Give each a short, descriptive name. The workflow decides when to create one.
+Read [Workspace](shared/workspace.md) once before creating a workspace, delegating or recording work. Use [Private feedback](shared/feedback.md) for a `[retro note: …]` or a request to adapt, and [Asking questions](methods/ask-questions.md) for consequential choices.
 
-For a new or selected pipeline, read [Workspace](shared/workspace.md) before delegating or recording decisions, progress or evidence. Follow [Private feedback](shared/feedback.md) whenever the user includes a `[retro note: …]` or asks you to adapt. For a consequential choice, follow [Asking questions](methods/ask-questions.md).
-
-If the user explicitly skips or changes a step, explain significant consequences and record the exception and its scope for this pipeline only. It grants no additional permission and cannot override repository requirements. Describe the resulting work accurately. Skipped verification is not successful verification.
+If the user explicitly skips or changes a step, explain significant consequences and record the exception for this pipeline only. It grants no extra permission and cannot override repository requirements. Report skipped work as skipped.
 
 Delegate focused investigations to native subagents when it helps preserve your context. Ask for conclusions, supporting evidence and decisions that need your attention. Keep decisions, coordination and the conversation with the user in your hands. Follow [Session handoff](shared/handoff.md) when approaching the limits of the model's effective context.

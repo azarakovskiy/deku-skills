@@ -26,14 +26,14 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Notice friction during work | Record the missing-locale errors and link the probe results. Address any immediate blocker. | A private Retrospective candidate, not a diagnosis. |
-| Consider closure | Check every note, including resolved ones, plus candidates and recorded problems. Keep the assessment brief. Recommend one Retrospective if useful, or say why you would skip it. | An assessment, not an investigation of whole sessions. |
+| Consider closure | Check every note, including resolved ones, plus candidates and recorded problems. If the retries stand out in recorded cost or token use, consider what a closer look might explain. Recommend one Retrospective or say why you'd skip it. | A quick assessment from saved evidence, even when usage figures are unavailable. |
 | Settle the choice | Use an earlier explicit answer that still applies. Otherwise ask and wait. | No preservation while the choice is open. |
 | The user chooses a Retrospective | Finish the discussion before preservation. | One Retrospective for the whole pipeline. |
 | The user declines | Continue to preservation. Keep the unresolved observation with its evidence in the agreed archive. | A refusal settles the choice. It does not show that the problem is fixed. |
 
 **Result and limits:** The repeated errors may warrant looking at the development environment. A later pass under another locale does not establish a cause.
 
-- **Current implementation:** [Workspace](../skills/deku/shared/workspace.md) covers candidates. [Shared closure](../skills/deku/shared/preservation.md#would-a-retrospective-help) puts the choice and any discussion before preservation.
+- **Current implementation:** [Workspace](../skills/deku/shared/workspace.md) covers candidates. [Shared closure](../skills/deku/shared/closure.md#would-a-retrospective-help) puts the choice and any discussion before preservation.
 
 ## Look back across independent sessions
 
@@ -50,7 +50,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 **Result and limits:** Keep local evidence private. The discussion can inform future changes. It does not authorize filing issues, changing the environment or method, or ending a paused pipeline.
 
-- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#closure-and-retrospective) reaches the shared [Retrospective](../skills/deku/shared/retrospective.md), which uses [session handoff](../skills/deku/shared/handoff.md).
+- **Current implementation:** The [workflow](../skills/deku/workflows/feature/workflow.md#closure-and-retrospective) starts a standalone [Retrospective](../skills/deku/shared/retrospective.md) directly. During closure, [shared closure](../skills/deku/shared/closure.md) resumes preservation after the discussion, even across a [session handoff](../skills/deku/shared/handoff.md).
 
 ## Close an independent pipeline and protect work
 
@@ -70,7 +70,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 **Result and limits:** Ending the pipeline does not publish, close or merge a PR. Closing a conversation alone does not end the pipeline.
 
-- **Current implementation:** The [Feature workflow](../skills/deku/workflows/feature/workflow.md#closure-and-retrospective) selects [Feature closure](../skills/deku/workflows/feature/close/step.md) for early stops and after confirmed merges. [Shared preservation and cleanup](../skills/deku/shared/preservation.md) control what happens to the work.
+- **Current implementation:** The [Feature workflow](../skills/deku/workflows/feature/workflow.md#closure-and-retrospective) selects [Feature closure](../skills/deku/workflows/feature/close/step.md) for early stops and after confirmed merges. [Shared closure](../skills/deku/shared/closure.md) covers preservation and cleanup.
 
 ## End product work when no change is needed
 
@@ -89,7 +89,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 **Result and limits:** A no-change outcome ends product work. The pipeline stays open until applicable closure work and choices are complete.
 
-- **Current implementation:** [Design](../skills/deku/workflows/feature/design/step.md#interview-the-user) makes the stop a user choice. The [workflow](../skills/deku/workflows/feature/workflow.md) distinguishes an explicit stop from a pause. [Feature closure](../skills/deku/workflows/feature/close/step.md) handles the no-change outcome, and [shared preservation](../skills/deku/shared/preservation.md) gates archiving and cleanup. [Workspace](../skills/deku/shared/workspace.md) and [Feature recovery](../skills/deku/workflows/feature/recovery.md) cover saved progress and choices on return.
+- **Current implementation:** [Design](../skills/deku/workflows/feature/design/step.md#interview-the-user) makes the stop a user choice. The [workflow](../skills/deku/workflows/feature/workflow.md) distinguishes an explicit stop from a pause. [Feature closure](../skills/deku/workflows/feature/close/step.md) handles the no-change outcome, and [shared closure](../skills/deku/shared/closure.md) gates archiving and cleanup. [Workspace](../skills/deku/shared/workspace.md) and [Feature recovery](../skills/deku/workflows/feature/recovery.md) cover saved progress and choices on return.
 
 ## Find earlier work by keyword
 
@@ -157,7 +157,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Check each draft | Take a fresh host snapshot of this draft and every interacting PR immediately before handoff. Match their state and revisions to the plan and evidence. Check mergeability separately from CI. | Orchestrator-owned observation, including the actual inputs of any hosted test merge. |
-| Account for gaps | Name each conflict, unknown result, missing or failed check, missing Correctness, Specification or Standards review, or unresolved finding. | A hold until the specific gap is resolved on the current Candidate. |
+| Account for gaps | Name each conflict, unknown result, missing or failed check, missing Correctness, Specification or Standards review, or unresolved finding. | A hold until the specific gap is resolved on the current revisions. |
 | Hand back a verified draft | Explain responsibilities, decisions, corrections and uncertainty. Link the draft and evidence, including final wording and exchanges for instructions. Explain how to try it. | A handoff for human review, not publication or merge. |
 
 **Result and limits:** One verified draft cannot establish readiness for the other release lines.
@@ -184,7 +184,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Identify the changes | Check each clean head against its target branch and exact target revision. Identify the pair that must work together. | A Candidate revision for each complete PR, distinct from a hosted test merge. |
+| Identify the changes | Check each clean head against its target branch and exact target revision. Identify the pair that must work together. | Exact revisions for each PR, distinct from a hosted test merge. |
 | Check and review | Run CLI checks alongside fresh independent reviewers. Give one Correctness reviewer the cross-PR data path to trace. Assign Specification and Standards to a second reviewer who can cover both. Give each the complete changes, exact revisions, pertinent evidence, assigned methods and relevant originals. | All three questions, with separate attention to the integration risk rather than a fixed reviewer count. Reviewers report consequential risks beyond their assigned questions too. |
 | Assess coverage | Compare the independent reports with observed output and exit statuses. Match any hosted result to what it actually tested. | One verification record linking original evidence for each PR and their interaction, with any gaps. |
 
@@ -250,7 +250,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 ## Start an independent design from an incident
 
-**Intent and start:** A user invokes the [independent skill](../skills/deku/SKILL.md) with a rough request and a support exchange. A receipt preview exposed a member identifier. Private reconciliation still needs that column. No Build server participates.
+**Intent and start:** A user invokes the [independent skill](../skills/deku/SKILL.md) with a rough request and a support exchange. A receipt preview exposed a member identifier. Private reconciliation still needs that column.
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |

@@ -1,40 +1,46 @@
 # Workspace
 
+When the workflow starts a new pipeline, create a private directory under `~/.deku/pipelines/`, outside Git worktrees. Give it a short, descriptive name. Keep each pipeline's decisions and permissions separate.
+
+When archiving, reuse the archive made as agreed or create a private `~/.deku/archived/YYYY/MM/<pipeline>/` by closure date. Choose a distinct name if needed to protect earlier work. Record the path in `progress.md`.
+
 ## Overview
 
-Index each pipeline in a short `overview.md`: name, workflow, repositories, original request, recognizable search terms, current progress or outcome, relevant PRs, and last update. Refresh it when the state meaningfully changes. When recovering an unlabeled legacy overview, leave it unlabeled even if you update its progress.
+Keep `overview.md` short and searchable. Include the name, workflow, repositories, original request, recognizable search terms, progress or outcome, relevant PRs and last update. Refresh it when the state meaningfully changes. If an older overview omits the workflow label, keep it that way.
 
 ## Private records
 
-Create records as needed. When the workflow calls for a design or plan, use `specification.md` or `plan.md`, respectively. Keep decisions and permissions in `decisions.md`, and progress, outstanding work and the next action in `progress.md`. Use `feedback.md` and `retrospective.md` for feedback and conclusions. Give assignments their own records under `assignments/`. Keep supporting material under `evidence/`. Link rather than copy.
+Create records as needed. Link rather than copy.
 
-Save the user's decisions, permissions and conditions so you can pick up the work without the conversation. Link to the original exchanges rather than copying transcripts.
+- `decisions.md`: save the user's decisions, permissions and conditions so work can resume without the conversation. Link the original exchanges.
+- `progress.md`: track progress, outstanding work, the next action and any manual handoffs and their outcomes.
+- `specification.md` and `plan.md`: keep the design and plan when the workflow calls for them.
+- `assignments/`: give each assignment its own record. Keep supporting material under `evidence/`.
+- `feedback.md` and `retrospective.md`: keep user notes and Retrospective conclusions.
 
-Each agent saves meaningful results and evidence as work proceeds, before reporting completion. The orchestrator checks them and maintains overall progress. Use the agreed records for ordinary handoffs. Consult originals for a specific assignment, a contradiction, missing evidence or a Retrospective. Leave settled decisions alone.
+Each agent saves meaningful results and evidence as work proceeds, before reporting completion. The orchestrator checks them and updates overall progress. Use these records for routine handoffs. Consult originals for a specific assignment, a contradiction, missing evidence or a Retrospective. Keep settled decisions.
 
-When something could improve future work, leave a brief **Retrospective candidate** in your private record. Describe what happened and link the evidence. Look for repeated corrections, misunderstood instructions, unnecessary handoffs, missed requirements, unreliable tools, environment problems and useful interventions. Address problems that need attention now. Leave other diagnosis for the Retrospective.
-
-Record any manual handoffs and what actually happened.
+When something could improve future work, mark a brief `Retrospective candidate` in the record you're using. Describe what happened and link the evidence. Look for repeated corrections, misunderstood instructions, needless handoffs, missed requirements, tool or environment problems and useful interventions. Include unusual costs or token counts if already recorded and relevant. Address immediate problems now and leave other diagnosis for the Retrospective.
 
 ## Verification
 
-Keep one short record of the checks and reviews. For each, say exactly which revisions and inputs it covered, what you found and what's still open. Link to the original evidence. When you repeat a check or review, link the new result to the old one. When you reuse a result, say why it still applies.
+Keep one short record of checks and reviews. For each, give the exact revisions and inputs, result, remaining gaps and a link to the original evidence. Link repeat results to earlier ones and explain each reuse. Link findings to their resolution. Keep superseded results, unresolved findings and missing or failed required results visible.
 
-Use clean, identifiable Candidate revisions for results others rely on. For hosted results, keep the direct link and revision actually tested. Distinguish a CI merge commit from the PR head. Link findings to their disposition and keep missing or failed required results visible.
+Use clean, identifiable revisions for results others rely on. For hosted results, keep the direct link and revision actually tested. Distinguish a CI merge commit from the PR head.
 
-Link agents' original results, including independent conclusions. If there is no durable original where one is needed, save it once under `evidence/` or, for a review, under `reviews/`.
+Link agents' original results, including independent conclusions. If you need a durable original and none exists, save it once under `evidence/` or, for a review, `reviews/`.
 
 ## What reached each agent
 
-Give every agent access to the full workspace and readable paths to its original inputs, applicable guidance and this file. Have each agent read what applies to its work. A parent's read does not supply a fresh agent. Recover missing inputs before relying on them.
+Give each fresh agent a readable path to this file and have it read Workspace once before starting. Give every agent full workspace access. Supply paths to its original inputs and guidance that work from its checkout. Have it read what applies. Recover missing inputs before relying on the result.
 
-If you need to recover work, resolve a finding or meet a project requirement, keep the details you need about what you asked each agent to do, what reached it and what it returned. If you can't recover something, say what's missing.
+For recovery, resolving a finding or meeting a project requirement, keep the details you need about each assignment, what reached the agent and what it returned. Identify any gaps.
 
-For these cases and [private feedback](feedback.md), keep the instruction evidence accessible without the conversation. Include the parent's dispatch, surrounding guidance and references actually read as needed. Distinguish availability from delivery. For each delivered source you need to preserve:
+For these cases and private feedback, keep instruction evidence accessible without the conversation. Include the parent's dispatch, surrounding guidance and references actually read as needed. Distinguish availability from delivery. For each source you need to preserve:
 
 - If you confirm a Git revision contains the delivered text, record that revision and source path.
-- Otherwise preserve the wording, including generated and uncommitted instructions. Link to a durable original or save it once under `evidence/`.
+- Otherwise keep the exact wording, including generated and uncommitted instructions. Link a durable original or save it once under `evidence/`.
 
-For the exchanges themselves, use reliable harness records rather than mirroring conversations. When saving a decision, include full session and entry or call IDs linking the question to the actual answer or the form to its submitted result. An interrupted form is not an answer.
+Use reliable harness records for exchanges. For each decision, save full session and entry or call IDs linking the question to the actual answer or the form to its submitted result. An interrupted form is not an answer.
 
-When you need to trace a delegated exchange in OMP, locate it in the session records, including `skill-prompt` entries. `PI_SESSION_ID` and `PI_SESSION_FILE` can point to an inherited session. Match the parent dispatch and return to the child's own record and save the full IDs linking all three. A name, turn number or launch receipt alone won't identify the result. Routine details may be unavailable to a later Retrospective if native records disappear.
+To trace a delegated exchange in OMP, check the session records, including `skill-prompt` entries. `PI_SESSION_ID` and `PI_SESSION_FILE` can point to an inherited session. Match the parent dispatch and return to the child's own record and save the full IDs linking all three. A name, turn number or launch receipt alone won't identify the result. If native records disappear, a later Retrospective may lack routine details.

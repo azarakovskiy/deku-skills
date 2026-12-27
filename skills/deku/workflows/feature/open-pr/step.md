@@ -2,13 +2,13 @@
 
 Check that permission covers the branch and draft operations. Match the repository, complete diff and intended base to the agreed review scope. Before creating a PR, [check for an existing one](../observe-pr/step.md) using current evidence or permitted reads. If its state or revisions differ unexpectedly, reconcile them before writing. Protect other people's changes.
 
-[Prepare the title and description](#describe-the-pr) before creating or updating the authorized draft for this Candidate. Save the link and revisions. Opening a draft does not verify it. If you can't open or update it, explain what prevents that operation and continue other authorized work.
+[Prepare the title and description](#describe-the-pr) before opening or updating the authorized draft for these revisions. Save the link and revisions. Verification is separate. If you can't open or update the draft, explain why and continue other authorized work.
 
 ## Describe the PR
 
 When drafting for the user, follow [Write on the user's behalf](../../../methods/write-on-behalf.md).
 
-Include only details and evidence safe to share with this PR's audience. Keep private records private. If you're unsure, ask the user privately before posting.
+Include only details and evidence safe to share with this PR's audience. Keep private records out of the PR. If you're unsure, ask the user privately before posting.
 
 Help the reviewer understand the change before reading the diff. Keep the description brief and use the repository's terms. Use these headings where they apply. Refresh the description as evidence arrives.
 

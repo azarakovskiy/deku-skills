@@ -20,4 +20,4 @@ If a discovery changes intended behavior, architecture, scope or a material assu
 
 Explain which assumption failed, what you found, what remains unknown and the consequences. Say what remains approved. For a failed check, show the concrete case and compare expected and actual behavior. Distinguish a synthetic test from the original problem.
 
-Ask the user for a decision, not to reconstruct the incident. Follow [Asking questions](../../../methods/ask-questions.md).
+Give the user enough context to [decide from this exchange](../../../methods/ask-questions.md).

@@ -4,4 +4,4 @@ Read the current Specification and inspect the repository as needed. Judge the w
 
 What would you have to guess? Look for ambiguities, contradictions, missing decisions, unverifiable requirements and unnecessary detail. Distinguish a gap from a choice explicitly left to implementation.
 
-Save your findings or conclusion in a separate review under the [workspace rules](../shared/workspace.md). Identify the passages and practical consequences. Report what still needs a decision.
+Save a separate review with your findings or conclusion. Cite the passages, explain the practical consequences and report what still needs a decision.
