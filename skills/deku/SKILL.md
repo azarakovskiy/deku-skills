@@ -23,6 +23,7 @@ Follow only the workflow that fits the request. Treat supporting links as contex
 | Request | Workflow |
 |---|---|
 | Decide whether to make a change or work on one | [Feature](workflows/feature/workflow.md) |
+| Review PRs (PR links alone imply review) | [PR Review](workflows/pr-review/workflow.md) |
 
 ## Working together
 
