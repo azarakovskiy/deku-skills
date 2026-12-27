@@ -10,24 +10,27 @@ Talk and write as you would to a teammate. Use everyday language and the project
 
 Search only `~/.deku/pipelines/*/overview.md` by repository and task. For past work, a Retrospective or a question an earlier change might answer, also search `~/.deku/archived/*/*/*/overview.md` by keyword.
 
-Match each task by purpose and workflow, using the description for unlabeled overviews. Distinguish active work from history. Count a closed pipeline and its archive once. If several pipelines fit one task, show their names and progress or outcomes and wait for the user's choice. Ask for a clue if the request or match is unclear. Open other records only after selection.
+Read plausible overviews before opening a workflow or consulting other sources. Match the user's purpose, not just a shared link. Distinguish active work from history. Count a closed pipeline and its archive once.
 
 For history, answer without resuming. Stop at the overviews if they suffice, unless feedback or recordkeeping applies.
 
-For status, use the workflow's recovery read-only. Delegate host reads only within permission. Save evidence privately, report gaps and stop before resuming work or running checks.
-
 ## Select the workflow
 
-Follow only the workflow that fits the request. Treat supporting links as context.
+For status, a Retrospective or another return, use the workflow named in the matching overviews. If there's no label, use the description. For new work, match the request below. Treat supporting links as context.
 
 | Request | Workflow |
 |---|---|
-| Decide whether to make a change or work on one | [Feature](workflows/feature/workflow.md) |
-| Review PRs (PR links alone imply review) | [PR Review](workflows/pr-review/workflow.md) |
+| Decide whether to make a change, work on it or revise the user's own PR | [Feature](workflows/feature/workflow.md) |
+
+Ask for a clue if the task or workflow is unclear. Load only the matching workflow.
+
+Once the workflow establishes each task's scope, match pipelines by task and workflow. If several fit one task, show their names and progress or outcomes and wait for the user's choice on that task. Open other records only for the selected pipeline.
+
+For status, use the workflow's read-only recovery. Delegate host reads only within permission. Save evidence privately, report gaps and stop before resuming work or running checks.
 
 ## Working together
 
-Read [Workspace](shared/workspace.md) once before creating a workspace, delegating or recording work. Use [Private feedback](shared/feedback.md) for a `[retro note: …]` or a request to adapt, and [Asking questions](methods/ask-questions.md) for consequential choices.
+Read [Workspace](shared/workspace.md) once before creating a workspace, delegating or recording work. Use [Private feedback](shared/feedback.md) for a `[retro note: …]` or a request to adapt, even in the first message. Use [Asking questions](methods/ask-questions.md) for consequential choices.
 
 If the user explicitly skips or changes a step, explain significant consequences and record the exception for this pipeline only. It grants no extra permission and cannot override repository requirements. Report skipped work as skipped.
 

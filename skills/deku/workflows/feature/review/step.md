@@ -1,10 +1,14 @@
 # Independent review
 
-When verification is unfinished, start with all three questions below, even if the saved plan lists fewer. Reuse reports only for questions they still answer. Set aside what the user explicitly skipped for this run and keep the scope of each skip visible.
+## Assign reviewers
 
-Once you know the exact revisions of the clean, integrated change and have permission to review, send the remaining questions to reviewers before investigating them yourself, even if a fix needs separate permission.
+For unfinished verification, check coverage of all three questions below, even if the saved plan lists fewer. Reuse reports only for questions they still answer. Set aside what the user explicitly skipped for this run and record each skip's scope.
 
-Use [the risks in the plan](../plan/step.md#plan-verification) to decide which questions one reviewer can cover. Choose fresh native subagents independent of the authors and one another. Give each reviewer [Review the integrated change](../../../methods/review.md) and the methods and original sources for their questions. For a repeat review, include the previous result, original findings and what changed.
+Group outstanding questions by [risk](../plan/step.md#plan-verification). Choose reviewers independent of the authors and one another.
+
+Once you know the exact revisions of the clean, integrated change and have permission to review, **launch fresh native subagents for the remaining questions next**, before investigating them yourself. A fix may need separate permission.
+
+Give each reviewer paths to [Review the integrated change](../../../methods/review.md), the methods for their questions and the original sources. Have them read these and return their own report. For a repeat review, include the previous result, original findings and what changed.
 
 ## Review questions
 
@@ -14,4 +18,4 @@ Use [the risks in the plan](../plan/step.md#plan-verification) to decide which q
 
 ## Check the reports
 
-Keep a separate record of risks you notice while coordinating. Check each report against the assignment. If it covers the questions and requests changes, count the review as complete and assess the findings. Distinguish missing or unfinished reviews from explicit skips. Neither counts as a completed review.
+Record risks you notice as coordinator separately. Check each returned report against its assignment. A review is complete when an independent report answers the assigned questions, even if it requests changes. Assess the findings. Distinguish missing or unfinished reviews from explicit skips.

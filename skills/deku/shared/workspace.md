@@ -10,7 +10,7 @@ Keep `overview.md` short and searchable. Include the name, workflow, repositorie
 
 ## Private records
 
-Create records as needed. Link rather than copy.
+Create records as needed. Link rather than copy. Check relative links from the record that contains them.
 
 - `decisions.md`: save the user's decisions, permissions and conditions so work can resume without the conversation. Link the original exchanges.
 - `progress.md`: track progress, outstanding work, the next action and any manual handoffs and their outcomes.
@@ -18,7 +18,7 @@ Create records as needed. Link rather than copy.
 - `assignments/`: give each assignment its own record. Keep supporting material under `evidence/`.
 - `feedback.md` and `retrospective.md`: keep user notes and Retrospective conclusions.
 
-Each agent saves meaningful results and evidence as work proceeds, before reporting completion. The orchestrator checks them and updates overall progress. Use these records for routine handoffs. Consult originals for a specific assignment, a contradiction, missing evidence or a Retrospective. Keep settled decisions.
+Each agent saves meaningful results and evidence as work proceeds, before reporting completion. The coordinator checks them and updates overall progress. Use these records for routine handoffs. Consult originals for a specific assignment, a contradiction, missing evidence or a Retrospective. Keep settled decisions.
 
 When something could improve future work, mark a brief `Retrospective candidate` in the record you're using. Describe what happened and link the evidence. Look for repeated corrections, misunderstood instructions, needless handoffs, missed requirements, tool or environment problems and useful interventions. Include unusual costs or token counts if already recorded and relevant. Address immediate problems now and leave other diagnosis for the Retrospective.
 
