@@ -8,7 +8,7 @@ For a request to start or resume a Retrospective, go to [Closure and Retrospecti
 
 ## Design
 
-Start new work with [Design](design/step.md). If the user agrees no change is needed, [start early closure](close/step.md). Otherwise finish with one agreed Specification and a record of any separate execution permission.
+For new work, create a [private workspace](../../SKILL.md#working-together) and start [Design](design/step.md). If the user agrees no change is needed, [start early closure](close/step.md). Otherwise finish with one agreed Specification and a record of any separate execution permission.
 
 At agreement, follow [Session handoff](../../shared/handoff.md) to recommend a fresh session for planning. The agreed Specification replaces the exploratory discussion and leaves more room for orchestration. End design with nothing running. Do not start implementation.
 
