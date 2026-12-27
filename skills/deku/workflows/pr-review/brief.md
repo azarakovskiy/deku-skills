@@ -6,13 +6,13 @@ Use the briefing evidence for a lightweight, read-only smoke check before starti
 
 Show the smoke conclusions as soon as you have them, before dispatch or manual review. Give the evidence and explain any fundamental blocker and its effect. Recommend a depth; the user can override it:
 
-- **Smoke check only.** If the change is fundamentally broken or substantially incomplete, pause deeper work. Discuss reporting blockers, waiting for fixes or proceeding anyway. If the user chooses to report only the blockers, take those to discussion without deeper review.
-- **Focused review.** Agree on the concerns or parts to review and what the review will leave out before narrowing it.
-- **Full review.** For a healthy stack without an agreed limitation, start all three axes without another approval step.
+- **Smoke check only.** If the change is fundamentally broken or substantially incomplete, pause deeper work. Discuss reporting blockers, waiting for fixes or proceeding anyway. If the user chooses smoke only, select no independent axes.
+- **Focused review.** Agree on the concerns or parts to review and what to leave out. Keep each applicable axis unless the user agrees to exclude it. Narrowing the behavior does not by itself exclude an axis.
+- **Full review.** For a healthy stack without an agreed limitation, select Correctness, Specification and Standards without another approval step.
 
 Give a briefing by default. Use relevant tickets, specifications, discussions and decisions to explain why the change is needed, how the affected functionality works now, what changes and how it works. Connect the PRs, dependencies, compatibility and deployment constraints. Suggest a reading order and where to focus. Separate observed facts from inferred intent and say what context is missing.
 
-Record the smoke evidence and conclusions, the selected depth and any agreed limits. If depth still needs a decision, leave deeper review paused.
+Record the smoke evidence and conclusions, selected depth and axes, and agreed exclusions of behavior or axes. Use these choices for assignments, coverage and the Discussion handoff. If depth still needs a decision, leave deeper review paused.
 
 ## Explore the change
 

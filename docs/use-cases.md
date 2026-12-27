@@ -394,12 +394,12 @@ Check the previews below because the public reply must omit the member identifie
 
 ## Route by task and group related PRs
 
-**Illustrative input:** `/skill:deku` followed only by links to `receipts#81`, `display#12` and `labels#9`. The first two depend on the same receipt format; the third changes an unrelated label. An active Feature overview also mentions `receipts#81`.
+**Illustrative input:** `/skill:deku` followed only by links to `receipts#81`, `display#12` and `labels#9`. The first two depend on the same receipt format; the third changes an unrelated label. One PR Review overview matches the receipt stack and another matches `labels#9`. An active Feature overview also mentions `receipts#81`.
 
 | User request or choice | Expected response |
 | --- | --- |
-| Supply the bare links | Propose `receipts#81` and `display#12` as one cross-repository stack and `labels#9` as a stack of one. Explain that `exports#5` has a related reader, but treat it as context unless the user agrees to include it. |
-| Confirm the two stacks as proposed | Open or resume one workspace for each confirmed stack, not one for the batch. If each stack has one matching review workspace, resume both without asking the user to pick between them. |
+| Supply the bare links | Propose `receipts#81` and `display#12` as one cross-repository stack and `labels#9` as a stack of one. Do not ask the user to pick between the two matching overviews before grouping. Explain that `exports#5` has a related reader, but treat it as context unless the user agrees to include it. |
+| Confirm the two stacks as proposed | Resume each stack's own workspace, not a batch workspace. Link the user's actual confirming reply in each. If a second PR Review candidate also fits the receipt stack, ask the user to choose only for that stack. |
 | “Address the review feedback on `receipts#81` instead” | Select Feature and its matching overview. The PR Review decisions grant no authority to edit the code. |
 | “Where did we get to on the review of `receipts#81`?” | Select its PR Review workspace by task. Observe and report, including what is unknown. Do not start a smoke check, dispatch reviewers or change pending work. |
 
@@ -411,8 +411,8 @@ Check the previews below because the public reply must omit the member identifie
 
 | Smoke evidence | Expected response |
 | --- | --- |
-| The display PR calls a reader that neither PR implements | Explain the blocker immediately. Hold deeper review while the user decides. If they choose smoke only, take the missing reader to the common discussion and publication path without dispatching reviewers. They can also wait for a fix or finish without posting. |
-| The reader exists, but the only concern is old receipts during rollout | Ask whether to focus on backward compatibility and leave other behavior out. Once agreed, investigate that concern and bring the result to discussion. The agreed exclusions need no waiver. |
+| The display PR calls a reader that neither PR implements | Explain the blocker immediately. Hold deeper review while the user decides. If they choose smoke only, take the missing reader to the common discussion and publication path without loading dispatch or axis methods. They can also wait for a fix or finish without posting. |
+| The reader exists, but the only concern is old receipts during rollout | Agree to focus on backward compatibility and leave other behavior out. Keep the applicable axes: Correctness checks the reader, Specification checks rollout requirements and Standards checks the repository's compatibility conventions. Carry these axes and the agreed behavior exclusions to Discussion. A missing Standards result remains a gap; excluded behavior needs no waiver. |
 | The main path is intact and a CI job failed because a runner disk filled | Explain the failed job and the limit it leaves. Start one reviewer for each of Correctness, Specification and Standards across the stack without asking again. Give each the exact head and target inputs. Ask before running PR code if a check could materially improve confidence. |
 
 [Briefing and depth](../skills/deku/workflows/pr-review/brief.md) select the investigation. [Discussion](../skills/deku/workflows/pr-review/discuss.md) is available at every depth.
@@ -423,7 +423,7 @@ Check the previews below because the public reply must omit the member identifie
 
 | User request or choice | Expected response |
 | --- | --- |
-| “Walk me through the receipt reader.” | Follow the source path and answer without exposing the held finding. Silence about disclosure is not a skip. |
+| “Walk me through the receipt reader.” | Follow the source path and answer without exposing the held finding or loading Discussion. Silence about disclosure is not a skip. |
 | “Show me the Correctness result now; I'm still looking at the rest.” | Share the available result covered by the request. Keep manual review open. |
 | “I'm done. I left one comment on the PR, and my question here was private.” | Show the remaining independent findings without asking again. Account for the published comment without reposting it and keep the private question out of the proposal. |
 | “I'll skip my own review.” | If the user skips instead, share the available independent findings without another confirmation. |
@@ -440,6 +440,7 @@ Check the previews below because the public reply must omit the member identifie
 | “Waive Standards for this stack.” | Record the waiver, without treating it as coverage or permission to post. |
 | “Submit only the Request changes review on `receipts#81` as shown.” | After preflight, submit only that exact review and confirm the wording and verdict on the host. Leave `display#12` untouched. |
 | “Add the note on `display#12` to my pending review, but don't post the old comment.” | After confirming the exact edit and that it leaves the review pending, add only the authorized note. If later asked to post just that note, stop if the host would also publish the old comment. |
+| “Submit both pending comments on `display#12` as shown.” | Bind submission to the exact authorized bundle and inline locations. If the host can only submit whatever is pending at call time, hold even if a fresh read matches what the user approved. |
 
 [Pending edits](../skills/deku/workflows/pr-review/pending.md) and [publication](../skills/deku/workflows/pr-review/publish.md) have separate permissions.
 
@@ -447,20 +448,21 @@ Check the previews below because the public reply must omit the member identifie
 
 **Illustrative case:** `receipts#81` is public and the related support PR is private. A private support note identifies a test store and supplies a recipe for reproducing a receipt failure. The public diff is enough to explain why old receipt files will no longer open. The user's pending public comment includes an internal link whose sharing status is unknown.
 
-- Draft the public finding from the public diff without naming the store or linking internal material. Check the private PR's audience separately.
+- Draft the public finding from the public diff without naming the store or linking internal material. Give any fresh writer the exact PR and comment location, the public audience, the shareability decision and the applicable guidance and sources. Check the private PR's audience separately.
 - Show the pending comment to the user privately without changing it. Hold the public submission until the audience issue is resolved and the exact text to post is authorized. An independent authorized submission on the private PR can proceed if it passes its own checks.
 
 [Drafting for each audience](../skills/deku/workflows/pr-review/discuss.md#draft-the-proposal) and [pending review](../skills/deku/workflows/pr-review/pending.md) apply even when both PRs share a finding.
 
 ## Recover a partial submission and follow up later
 
-**Illustrative case:** The user authorized separate reviews on both receipt PRs. The conversation stopped before the posting result was recorded.
+**Illustrative alternatives:** The user authorized separate reviews on both receipt PRs. `receipts#81` is confirmed posted. The evidence below describes different ways the second submission can be held, not a guarantee of host behavior.
 
 | User request or host evidence | Expected response |
 | --- | --- |
 | “What posted?” | Reconcile with the host without sending anything. Link the confirmed Request changes review on `receipts#81`. Report what remains unsent or unknown on `display#12`. |
-| `display#12` now targets a new revision and its pending text changed | Keep the confirmed first review and its evidence. Trace what the changed inputs affect, including any cross-PR conclusion. Refresh the second proposal and obtain fresh authorization before sending it. Never repeat the confirmed review. |
+| The record contains an unresolved attempt for `display#12` saved before the host call, but no response. A later host read shows no review | The record cannot show whether the call ran or is still in flight. Leave its outcome unknown. Do not retry on absence alone. |
+| Before the second attempt, a changed receipt contract invalidates the evidence behind the authorized `display#12` comment, even though its proposed text and location are unchanged | Hold the second submission. Renew the affected review evidence and conclusions across both PRs, record any remaining gap and update the proposal before asking for fresh authorization. Keep the first confirmed outcome; never repeat it. |
 | “Check the author's fix against the original findings.” | Reuse unaffected results and reassess the changed path. Report which findings remain. Follow-up does not resume submission, even if some permission still applies. |
 | “That's enough. Close the review without posting the rest.” | Record the outcome and remaining pending work, and follow the private closure choices. Leave the host unchanged. No merge is needed. |
 
-[Recovery](../skills/deku/workflows/pr-review/recovery.md) separates observation from [continuing publication](../skills/deku/workflows/pr-review/publish.md). [Closure](../skills/deku/workflows/pr-review/close.md) leaves the decision with the user.
+[Read-only reconciliation](../skills/deku/workflows/pr-review/recovery.md#reconcile-the-stack) separates observation from [continuing publication](../skills/deku/workflows/pr-review/publish.md). Use [attempt reconciliation](../skills/deku/workflows/pr-review/reconcile-submission.md) for an uncertain outcome and [affected review renewal](../skills/deku/workflows/pr-review/continue.md#renew-affected-review) for stale evidence. [Closure](../skills/deku/workflows/pr-review/close.md) leaves the decision with the user.
