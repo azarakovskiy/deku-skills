@@ -29,14 +29,15 @@ Once the workflow establishes each task's scope, match pipelines by task and wor
 
 On return, follow the selected workflow's return path. Use the active request after compaction and the new request after a session handoff. Neither extends permission.
 
-When that path calls for reconciliation:
+Whenever you reconcile a plan or stack, even in the same session:
 
-1. Read the [checkpoint instructions](shared/recovery.md#start-from-the-checkpoint) and saved progress and verification **before requesting** other records or checking local or host state.
-2. Next, retrieve just the user's original answers and conditions for this work. Establish what they cover and what's missing before selecting further inputs.
+1. For submission preflight only, hold [Publication's exclusive claim](workflows/pr-review/publish/step.md#preflight-each-submission) before reading even the private checkpoint.
+2. Read the [checkpoint instructions](shared/recovery.md#start-from-the-checkpoint) and saved progress and verification **before requesting** other records or checking local or host state.
+3. Next, retrieve just the user's original answers and conditions for this work. Establish what they cover and what's missing before selecting further inputs.
 
 For status, use the workflow's read-only recovery. Delegate host reads only within permission. Save evidence privately.
 
-**In the status reply**, state the user's standing limits, not just what you did. Name the permitted sources and actions, what the user forbids and each condition for resuming, including any request the user must make.
+**In the status reply**, state the user's standing limits, not just what you did. Preserve the exact scope of each restriction even if the workflow allows more. Name the permitted sources and actions, what the user forbids and each condition for resuming, including any request the user must make.
 
 ## Working together
 

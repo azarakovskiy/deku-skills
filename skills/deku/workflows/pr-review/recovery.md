@@ -2,7 +2,7 @@
 
 ## Reconcile the stack
 
-[Start from the checkpoint](../../shared/recovery.md#start-from-the-checkpoint). Compare current [host observations](../../methods/observe-pr.md) and any local comparison revisions with the confirmed stack and the exact combination each result covered. Observing a new revision doesn’t extend review coverage.
+[Start from the checkpoint](../../shared/recovery.md#start-from-the-checkpoint). Compare current [host observations](../../methods/observe-pr.md) and any local comparison revisions with the confirmed stack and the exact combination each result covered. Observing a new revision doesn’t extend review coverage. Distinguish risks visible in a snapshot from a fresh smoke result or a decision to block a rollout.
 
 Check each PR's identity, head, target branch and target revision, review inputs, existing reviews and comments, affected inline locations and relevant pending state.
 

@@ -20,7 +20,9 @@ Return the affected work and evidence gaps to the workflow. Identify the next pe
 
 ## Status only
 
-Tell the user what's complete, what remains and any evidence gaps. Say where work stopped, why if known and what to do next.
+Keep [progress and the overview](workspace.md#overview) consistent with verification when the state changes meaningfully.
+
+Tell the user what's complete, what remains and any evidence gaps, including what's missing for the next step. Say where work stopped, why if known and what to do next.
 
 After an interruption, warn the user that unsaved work may have been lost. Say if the cause is unknown.
 
