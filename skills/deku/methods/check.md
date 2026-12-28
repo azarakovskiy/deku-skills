@@ -1,4 +1,14 @@
-# Check the integrated change
+# Checks
+
+## Check safety
+
+If setup or a check could reach real data, installations or services instead of test resources, or you’re unsure, follow [Isolation](isolation.md#isolation) before the first risky action.
+
+Expected probe denials aren’t incidents. On unexpected access, even a blocked attempt, stop the check and immediately alert the coordinator, or the user if you’re coordinating. Follow [Incident handling](isolation.md#incident-handling).
+
+## Assigned verification
+
+Set up the checks and fixtures. Use logs to diagnose failures. Retry only when permitted. Run assigned rechecks.
 
 Run the assigned checks and demonstrate the agreed behavior through the chosen interfaces on the assigned revisions.
 
@@ -8,4 +18,6 @@ Prefer direct observations from verification itself. Keep actual exchanges for i
 
 Before spending substantial extra effort on an optional demonstration such as a video, have the coordinator explain its value and ask whether the user wants it. Continue required verification.
 
-Save the evidence. Report what it establishes and what remains unverified.
+Compare the steps and results with what was required. Report each mismatch as a failure, even if the output looks right or other checks pass. Show what you expected, what happened and a link to the evidence.
+
+From your first report, briefly show what you observed and what it means. Make the result clear without setup files or full logs.
