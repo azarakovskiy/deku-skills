@@ -4,6 +4,8 @@
 
 [Start from the checkpoint](../../shared/recovery.md#start-from-the-checkpoint). Compare the user's answers and conditions with the actual scope and work. Consult the current Specification and PR plan only as needed.
 
+If the request or overview matches suggest a new connection, [check it](../../shared/coordination.md#discover-connections) and [link confirmed work](../../shared/coordination.md#link-the-work) on continuation. For linked work, including direct handoffs after Epic closure, [check shared context](../../shared/coordination.md#check-shared-context) before relying on earlier decisions.
+
 Compare assignments and integration records with Git branches, revisions and working changes.
 
 If work could have reached the Git host, [check host state](observe-pr/step.md) for every planned PR, including any missing from the records. Reuse current evidence and fill gaps with permitted reads. A head or target that differs from the record requires delegated investigation within permission, even if local Git matches the host.

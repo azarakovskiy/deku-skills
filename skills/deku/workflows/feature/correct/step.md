@@ -6,7 +6,7 @@ Check each independent and automated finding against the evidence. Delegate inve
 
 If a fix would change the agreed design, [reopen the affected decisions](../implement/changes.md#the-design-changes) with the user.
 
-[Assign related fixes together](../implement/step.md) to a native implementer separate from the independent reviewers. Include in-scope fixes for failed checks, routine conflicts and unclear wording with unchanged meaning. Give the implementer the original findings and evidence and have them fix the causes. Record and report what changed and why. Work within scope and permission needs no further approval.
+[Dispatch related fixes together](../implement/step.md#dispatch-ready-work) to a native implementer separate from the independent reviewers. Include in-scope fixes for failed checks, routine conflicts and unclear wording with unchanged meaning. Give the implementer the original findings and evidence and have them fix the causes. Record and report what changed and why. Work within scope and permission needs no further approval.
 
 Wait for all related fixes before checking again unless you need an answer to proceed or the project requires an earlier check. [Confirm integration](../implement/integration.md) on the intended local target before formal rechecks.
 

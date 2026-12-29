@@ -2,7 +2,7 @@
 
 When the workflow starts a new pipeline, create a private directory under `~/.deku/pipelines/`, outside Git worktrees. Give it a short, descriptive name. Keep each pipeline's decisions and permissions separate.
 
-When archiving, reuse the archive made as agreed or create a private `~/.deku/archived/YYYY/MM/<pipeline>/` by closure date. Choose a distinct name if needed to protect earlier work. Record the path in `progress.md`.
+When archiving, reuse the archive made as agreed or create a private `~/.deku/archived/YYYY/MM/<pipeline>/` by closure date. Choose a distinct name if needed to protect earlier work. For an Epic, keep its stable name and resolve any collision before proceeding. Record the path in `progress.md`.
 
 ## Overview
 

@@ -1,6 +1,6 @@
 ---
 name: deku
-description: Design and deliver changes, review PR stacks, resume work, run a Retrospective or find earlier decisions.
+description: Make a plan, coordinate Features, design and deliver changes, review PR stacks, resume work, run a Retrospective or find earlier decisions.
 disable-model-invocation: true
 ---
 
@@ -20,12 +20,13 @@ For status, a Retrospective or another return, use the workflow named in the mat
 
 | Request | Workflow |
 |---|---|
-| Decide whether to make a change, work on it or revise the user's own PR | [Feature](workflows/feature/workflow.md) |
+| Make a new plan, even for one step, or coordinate an effort across Features | [Planning](workflows/planning/workflow.md) |
+| Decide whether to make a change, work on it, plan PRs for an agreed Specification or revise the user's own PR | [Feature](workflows/feature/workflow.md) |
 | Review PRs (PR links alone imply review) | [PR Review](workflows/pr-review/workflow.md) |
 
 Ask for a clue if the task or workflow is unclear. Load only the matching workflow.
 
-Once the workflow establishes each task's scope, match pipelines by task and workflow. If several fit one task, show their names and progress or outcomes and wait for the user's choice on that task. Open other records only for the selected pipeline.
+Once the workflow establishes each task's scope, match pipelines by task and workflow. If several fit one task, show their names and progress or outcomes and wait for the user's choice on that task. A related Epic is context for Feature work, not a competing pipeline. Open only the selected pipeline's records and the connections its workflow calls for.
 
 On return, follow the selected workflow's return path. Use the active request after compaction and the new request after a session handoff. Neither extends permission.
 
