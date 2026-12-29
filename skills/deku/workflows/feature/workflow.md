@@ -6,9 +6,7 @@ For status or a return to active work, [reconcile the plan](recovery.md#reconcil
 
 For an explicit stop or a Retrospective, see [Closure and Retrospective](#closure-and-retrospective). A pause or interruption leaves the pipeline open without cleanup.
 
-Before you set up or run a check, follow [Check safety](../../methods/check.md#check-safety). Give this instruction to every delegate who might run one.
-
-Tell the user promptly about access incidents, even blocked attempts. Explain what happened and what’s unknown without sharing sensitive details. Report reruns separately.
+Follow [Check safety](../../methods/check.md#check-safety) before setup, checks or any assignment that could involve them, and on any reported incident.
 
 At any stage, if a discovery could affect other Features or the wider plan, [assess it immediately](../../shared/coordination.md#act-on-discoveries), before investigating other branches.
 

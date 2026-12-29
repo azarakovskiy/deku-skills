@@ -2,9 +2,13 @@
 
 ## Check safety
 
+Pass these safety instructions to every delegate who might set up or run a check.
+
 If setup or a check could reach real data, installations or services instead of test resources, or you’re unsure, follow [Isolation](isolation.md#isolation) before the first risky action.
 
 Expected probe denials aren’t incidents. On unexpected access, even a blocked attempt, stop the check and immediately alert the coordinator, or the user if you’re coordinating. Follow [Incident handling](isolation.md#incident-handling).
+
+Coordinators: tell the user promptly about incidents, including those reported by delegates. Explain what happened and what’s unknown without sharing sensitive details. Report reruns separately.
 
 ## Assigned verification
 

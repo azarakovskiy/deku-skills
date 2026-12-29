@@ -2,7 +2,7 @@
 
 For a new request, [draft a plan](#draft-a-plan). For status or a return to active work, [reconcile the plan](#return) first. For closure or a Retrospective, see [Close](#close).
 
-Before setting up or running a check, follow [Check safety](../../methods/check.md#check-safety). Give this instruction to every delegate who might run one. Report access incidents promptly to the user, including blocked attempts. Explain what happened and what's unknown without sharing sensitive details. Report reruns separately.
+Follow [Check safety](../../methods/check.md#check-safety) before setup, checks or any assignment that could involve them, and on any reported incident.
 
 ## Switch from Feature
 
@@ -10,7 +10,7 @@ On acceptance, start or resume Planning. Keep any existing Feature and its decis
 
 ## Draft a plan
 
-Use a private [Planning workspace](../../shared/workspace.md). Share the plan through a repository document or issue tracker only at the user's request.
+Use a private [Planning workspace](../../shared/workspace.md). Publish a plan in a repository or issue tracker only on request. Share only material suitable for that audience. Omit private records, paths and links.
 
 Investigate the available context and establish the destination. Ask only what blocks a useful draft. Share it early and refine it together. Challenge assumptions and investigate questions when the answers would change the plan.
 
@@ -30,7 +30,9 @@ Choose a short `epic-` name unused among active and archived workspaces. Keep it
 
 Recommend the next useful step. Start only authorized work. The user can choose another step or pursue independent steps in parallel. A pause leaves the plan available without cleanup.
 
-Investigate questions, compare alternatives and resolve decisions with the user. For manual steps, incorporate the user's results. For implementation, start or resume [Feature](../feature/workflow.md) for the selected outcome. Supply the step and any Epic connection at entry. Feature owns its Specification, PR plan and execution permissions.
+Investigate questions, compare alternatives and resolve decisions with the user. For manual steps, incorporate the user's results.
+
+For implementation, use a fresh Feature context if yours includes unrelated branches. Supply the selected step, relevant references, any Epic connection and applicable permissions. If entry did not cover this outcome and its repositories, repeat the [overview search](../../SKILL.md#find-or-start-a-pipeline) first. Resume a matching [Feature](../feature/workflow.md) or start a new one. Feature owns its Specification, PR plan and execution permissions.
 
 After each result, revisit dependent steps and [act on discoveries](../../shared/coordination.md#act-on-discoveries), including changes to agreed work or its authorization.
 
