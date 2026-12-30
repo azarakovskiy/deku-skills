@@ -12,7 +12,7 @@ In your first response about a new change, restate the problem and begin discuss
 
 ## Interview the user
 
-As you learn more, [consider staged delivery](../workflow.md#consider-staged-delivery) if the scope warrants it. If a possible connection emerges, [repeat discovery](../../../shared/coordination.md#discover-connections), [link the work](../../../shared/coordination.md#link-the-work) as appropriate and [check any new shared context](../../../shared/coordination.md#check-shared-context). If a finding could change the wider plan, [assess it now](../../../shared/coordination.md#act-on-discoveries).
+[Reconsider the route](../../../SKILL.md#reconsider-a-feature) as scope changes. If an Epic or dependency emerges, [check connections](../../../shared/coordination.md#discover-connections).
 
 Work through concrete cases together. Follow [Asking questions](../../../methods/ask-questions.md) in every round, including when showing examples or refining wording. Investigate what you can discover yourself. Group independent questions. When an answer could change another question or its options, wait for the answer first. Reconsider what to ask after each round.
 

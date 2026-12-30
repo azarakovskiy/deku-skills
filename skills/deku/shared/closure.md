@@ -14,12 +14,14 @@ If the user chooses one, [start or resume the Retrospective](retrospective.md). 
 
 ## Preserve the work
 
+For an Epic or linked work, include the [coordination handoff](coordination.md#hand-off-before-archiving) in archive agreement and verification.
+
 Review what the pipeline created and what's still in use. Recommend what else to keep and why, especially evidence, unresolved findings and work still needed. Ask only for missing details about what to archive and where. Wait for agreement. If the user declines an archive, leave the workspace intact and closure open.
 
 Save the agreement in the original workspace before creating the archive directory or copying anything into it. Keep a compact private archive with:
 
 - A searchable `overview.md` with the actual outcome, relevant PRs, unfinished work and any known reason for an early end.
-- `specification.md` if present, even a draft.
+- `specification.md` if present, even a draft, and `plan.md` for Planning.
 - Other records the workflow requires, important decisions, relevant evidence and links to results.
 - Available Retrospective conclusions, outstanding candidates and user notes with their supporting references.
 - Anything else the user selected.

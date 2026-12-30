@@ -2,41 +2,39 @@
 
 ## Discover connections
 
-Use the overview matches at entry. Search again when Design reveals a possible connection. Compare the requested outcome with the Epic's planned work, including unstarted Features. Check the relevant decision if agreement is unclear. Asking to coordinate a draft does not accept its proposed Features.
+**Status only:** Check existing context and report matches, gaps and effects. Defer decisions and link or plan changes until continuation.
 
-- Link work the user assigns to an Epic or starts from it. Otherwise link automatically and mention it only for one clear match to an unstarted Feature whose inclusion and outcome the user accepted. Specification agreement comes later.
-- If membership is uncertain or several Epics fit, explain the connection and ask. A dependency alone does not imply membership. With no plausible match, continue normally.
-- Recover an existing Feature instead of creating another. A Feature can serve several Epics. Keep one independent top-level workspace with its own name, decisions, permissions and lifecycle. A link grants no authority.
+Follow established connections by workspace name and outcome, not step number. Resolve moved targets against active and archived overviews. Update active links. Flag missing or ambiguous targets and wait on that connection rather than duplicate work or assume completion.
 
-## Link the work
+For new connections, reuse entry matches. Repeat the [overview search](../SKILL.md#find-or-start-a-pipeline) for new Design findings or steps not covered. Compare outcomes, including unstarted work.
 
-For a dependency alone, record what depends on what in the affected plan or Feature progress. Link the source and note the dependent in the active source's progress. Leave membership and step ownership unchanged.
+- Membership is clear when the user assigns a Feature to an Epic or starts it there. Otherwise automatically link and mention only one unambiguous, unstarted match whose inclusion and outcome the user accepted. Coordinating a draft leaves proposals tentative.
+- For uncertain membership or competing Epics, explain and ask. With no plausible match, continue normally.
 
-For members, keep the hierarchy in the Epic's `plan.md`. Link the step to the Feature overview and link back from the Feature overview.
+If starting a Feature reveals an existing one, [resume it](../workflows/feature/recovery.md) instead. Keep one independent top-level Feature workspace across Epics. Exclude Epic names from its folder name. Links grant no authority.
 
-Identify both ends by workspace name and outcome, not step number. Update active links when work moves. Resolve stale paths by matching active and archived overviews. Surface missing or ambiguous targets and wait on that connection rather than guessing, duplicating work or assuming completion.
+On continuation, apply confirmed connections. For a new Feature, link after workspace creation and before Design.
 
-In the Epic's `shared.md`, group links by member Feature. Point to the source sections for its outcome, place in the plan, decisions, constraints and dependencies, including those outside the Epic. Link directly to that group from the Feature's progress.
+- **Member:** Link the Epic's `plan.md` step and Feature overview both ways. Link Feature progress to its group in the Epic's `shared.md`. Group source references by Feature for its outcome, place in the plan, decisions, constraints and dependencies, including external ones.
+- **Dependency alone:** Keep membership and step ownership unchanged. Link the source from the dependent plan or Feature progress, explaining the dependency. Name the dependent in the active source's progress.
 
-For either connection, record what decisions and assumptions the Feature relied on, with references to the source versions or the relevant facts when the source can change in place.
+In Feature, [check shared context](#check-shared-context) for both established and new connections before proceeding.
 
 ## Check shared context
 
-Follow only this Feature's groups and direct handoffs, including pending notices in its progress. Compare the current meaning with what the Feature relied on, even when the links haven't changed. Reuse valid decisions. On a read-only return, report implications without changing the plan or links. Otherwise [assess changes and gaps](#act-on-discoveries) before proceeding. Reopen only affected decisions.
+Follow only this Feature's groups, direct dependencies, handoffs and notices in its progress. Compare current decisions and assumptions with those relied on, even behind unchanged links. For status, report implications only. Otherwise [assess changes and gaps](#act-on-discoveries) before proceeding. Reopen only affected decisions. Cite versions relied on in Feature progress, or the relevant facts for mutable sources.
 
 ## Act on discoveries
 
-Assess discoveries that could change other work immediately, even during Design. If a Feature needs information beyond its shared context, **before opening other branches** delegate to a fresh investigator. Give it the discovery, evidence, these rules and access to the plan. Ask it to follow only affected dependencies through to indirect and unstarted work and return relevant implications, supporting references and proposed changes. If delegation is unavailable, flag the gap and wait on affected work.
+Beyond a Feature's shared context, **delegate before opening other branches**. Give a fresh agent the discovery, evidence, these rules and plan access. Ask it to trace affected dependencies through indirect and unstarted work and return only relevant implications, references and proposed changes. If delegation is unavailable, flag the gap and wait on affected work.
 
-Record results in each affected active plan. Update progress, dependencies and shared references, and refine tentative steps. Link the change in each affected active Feature's progress for its next check. Record the recipients beside the change so the source can redirect notices at closure.
+Record results in each affected active plan. Update progress, dependencies and shared references and refine tentative steps. Link the change in each affected active Feature's progress for its next check. List recipients beside the change for redirection at closure.
 
-Discuss changes to the destination or agreed scope and adding, removing or redefining agreed Features unless the user delegated that decision. If permission no longer applies, pause affected work and ask before resuming. Keep independent work moving.
+Unless explicitly delegated, discuss changes to the destination or agreed scope and adding, removing or redefining agreed Features with the user. If permission no longer applies, pause affected work and ask before resuming. Keep independent work moving.
 
 ## Hand off before archiving
 
-- **Feature:** Preserve its Epic links. Point active plans and dependent Features to its archived outcome.
-- **Epic:** Give each active Feature direct links in its progress to the decisions it still needs and the Features it depends on or that depend on it. Identify unresolved dependencies in both directions.
+- **Feature:** Preserve Epic links. Point active plans and dependent Features to its archived outcome.
+- **Epic:** In each active Feature's progress, link directly to needed decisions, prerequisites and dependent Features. Identify unresolved dependencies both ways. Send later discoveries directly to affected active Features.
 
-For either closure, include referenced records and evidence behind outstanding notices in the archive agreement. Redirect each active recipient's links to the archived sources. Verify links from both sides with the original workspace unavailable before cleanup.
-
-Closure ends the Epic's coordination role. Send later discoveries directly to affected active Features. Leave archives unchanged.
+Include referenced records and evidence behind outstanding notices in the archive agreement. Redirect each active recipient's links to archived sources. Verify both directions without the original workspace before cleanup. Leave archives unchanged.

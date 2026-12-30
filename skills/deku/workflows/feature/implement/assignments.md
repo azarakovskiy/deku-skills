@@ -1,5 +1,7 @@
 # Prepare an assignment
 
+For linked work, [check shared context](../../../shared/coordination.md#check-shared-context) before preparing each dispatch. Resolve any impact on scope or permission first.
+
 Give the agent its own assignment record with paths it can read from its checkout. Include:
 
 - Objective, acceptance conditions and constraints.

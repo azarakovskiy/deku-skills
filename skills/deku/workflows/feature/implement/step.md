@@ -8,11 +8,11 @@ If the next assignment would strain your context, include the current graph in t
 
 ## Dispatch ready work
 
-Before each dispatch, including corrections, [check shared context](../../../shared/coordination.md#check-shared-context) for linked work. Refine the ticket against the current integrated work. Split, combine or resize tickets within agreed PR boundaries. Leave the agent room to investigate, implement, check, review and correct the work.
+[Prepare each assignment](assignments.md) against the current integrated work. Split, combine or resize tickets within agreed PR boundaries. Leave the agent room to investigate, implement, check, review and correct the work.
 
 Check [plan agreement and execution permission](../plan/permission.md). Release dependent work only when all prerequisites are present and verified together on the actual integrated revisions. Give those revisions to the worker.
 
-Run independent assignments in parallel. Isolate their edits, builds and checks. [Prepare each assignment](assignments.md) and give it to a native subagent with [Implement the assignment](../../../methods/implement.md). Handle the handoff yourself.
+Run independent assignments in parallel. Isolate their edits, builds and checks. Give each native subagent its assignment and [Implement the assignment](../../../methods/implement.md). Handle the handoff yourself.
 
 ## Act on results
 

@@ -8,21 +8,13 @@ For an explicit stop or a Retrospective, see [Closure and Retrospective](#closur
 
 Follow [Check safety](../../methods/check.md#check-safety) before setup, checks or any assignment that could involve them, and on any reported incident.
 
-At any stage, if a discovery could affect other Features or the wider plan, [assess it immediately](../../shared/coordination.md#act-on-discoveries), before investigating other branches.
+If a finding could affect another Feature or an existing plan, [assess it immediately](../../shared/coordination.md#act-on-discoveries) before opening other branches.
 
 ## Design
 
-For a new change, [check for connections](../../shared/coordination.md#discover-connections) if the user or overview matches suggest an Epic or dependency. If the Feature exists, [recover it](recovery.md) instead.
-
-[Consider staged delivery](#consider-staged-delivery) before creating a private workspace. If continuing in Feature, create the workspace, [link any agreed connections](../../shared/coordination.md#link-the-work) and [check shared context](../../shared/coordination.md#check-shared-context) for linked work before starting [Design](design/step.md). If the user agrees no change is needed, [start early closure](close/step.md).
+For a new change, [check connections](../../shared/coordination.md#discover-connections) if the request or overviews suggest an Epic or dependency. [Reconsider the route](../../SKILL.md#reconsider-a-feature). If staying in Feature, create a private workspace and start [Design](design/step.md). If the user agrees no change is needed, [start early closure](close/step.md).
 
 Otherwise, agree on one Specification and record any separate execution permission. Recommend [a fresh session](../../shared/handoff.md) for planning so the Specification can replace the exploratory discussion. Stop here with nothing running.
-
-### Consider staged delivery
-
-Recommend Planning if independently useful outcomes would benefit from staged delivery or an early result could change later work. One coherent change can span many PRs, repositories or sessions.
-
-Explain why, sketch the first steps and wait. Only if the user accepts, [switch to Planning](../planning/workflow.md#switch-from-feature). Otherwise continue in Feature.
 
 ## Plan
 

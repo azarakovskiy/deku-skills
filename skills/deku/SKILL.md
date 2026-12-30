@@ -1,6 +1,6 @@
 ---
 name: deku
-description: Make a plan, coordinate Features, design and deliver changes, review PR stacks, resume work, run a Retrospective or find earlier decisions.
+description: Plan, deliver and review software changes.
 disable-model-invocation: true
 ---
 
@@ -20,13 +20,13 @@ For status, a Retrospective or another return, use the workflow named in the mat
 
 | Request | Workflow |
 |---|---|
-| Make a new plan, even for one step, or coordinate an effort across Features | [Planning](workflows/planning/workflow.md) |
-| Decide whether to make a change, work on it, plan PRs for an agreed Specification or revise the user's own PR | [Feature](workflows/feature/workflow.md) |
+| Make a new plan of any size or coordinate Features | [Planning](workflows/planning/workflow.md) |
+| Explore or deliver a change, plan its PRs after Design or revise the user's own PR | [Feature](workflows/feature/workflow.md) |
 | Review PRs (PR links alone imply review) | [PR Review](workflows/pr-review/workflow.md) |
 
 Ask for a clue if the task or workflow is unclear. Load only the matching workflow.
 
-Once the workflow establishes each task's scope, match pipelines by task and workflow. If several fit one task, show their names and progress or outcomes and wait for the user's choice on that task. A related Epic is context for Feature work, not a competing pipeline. Open only the selected pipeline's records and the connections its workflow calls for.
+Once the workflow establishes each task's scope, match by task and workflow. If several pipelines fit one task, show their names and progress or outcomes and wait for the user's choice on that task. Open only the selected pipeline and connections its workflow calls for.
 
 On return, follow the selected workflow's return path. Use the active request after compaction and the new request after a session handoff. Neither extends permission.
 
@@ -39,6 +39,12 @@ Whenever you reconcile a plan or stack, even in the same session:
 For status, use the workflow's read-only recovery. Delegate host reads only within permission. Save evidence privately.
 
 **In the status reply**, state the user's standing limits, not just what you did. Preserve the exact scope of each restriction even if the workflow allows more. Name the permitted sources and actions, what the user forbids and each condition for resuming, including any request the user must make.
+
+### Reconsider a Feature
+
+For a new change or emerging scope in Design, recommend Planning if independently useful outcomes suit staged delivery or early results could change later work. One coherent change can span repositories, PRs or sessions.
+
+Explain why, sketch the first steps and wait. [Switch](workflows/planning/workflow.md#switch-from-feature) only on acceptance. If declined, continue in Feature.
 
 ## Working together
 
