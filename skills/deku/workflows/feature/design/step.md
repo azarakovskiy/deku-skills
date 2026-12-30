@@ -41,7 +41,7 @@ A small change should have a small Specification.
 
 ## Agree on the design
 
-When every consequential decision is settled or explicitly delegated, have a fresh subagent [read the Specification as an implementer](../../../methods/read-specification.md). Give it the Specification and access to the repository without explaining what you intended. Wait for its findings. Resolve them against the agreed decisions and bring genuinely unresolved choices back to the user. Update the Specification before presenting it.
+When every consequential decision is settled or explicitly delegated, [arrange a fresh reader](../../../shared/workspace.md#who-can-take-an-assignment) to [read the Specification as an implementer](../../../methods/read-specification.md). Give them the Specification and access to the repository without explaining what you intended. Wait for their findings. Resolve them against the agreed decisions and bring genuinely unresolved choices back to the user. Update the Specification before presenting it.
 
 For linked work, [check shared context](../../../shared/coordination.md#check-shared-context) before seeking agreement. Resolve any impact on the Specification first.
 

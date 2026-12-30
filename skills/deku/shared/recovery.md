@@ -6,7 +6,9 @@ Follow references in the checkpoint and the user's answers. Request only the sec
 
 Keep earlier check and review reports out of reads and searches until you compare the recorded inputs with current evidence. Then reopen only the reports needed to resolve a specific gap or discrepancy.
 
-Rebuild only missing or stale state from originals and current evidence. If permission is unclear, stop before execution.
+Use [saved exchanges](workspace.md#record-exchanges) even when session history or IDs are unavailable. Report gaps and what they prevent you from confirming. Preserve known restrictions. If an answer is missing or ambiguous, hold the affected action and ask only for the missing decision on continuation. A summary or handoff alone cannot authorize it.
+
+Rebuild only missing or stale state from originals and current evidence.
 
 Link to originals in place. If you need a verbatim copy, record where its relative links resolve and link to their targets from the recovery record.
 

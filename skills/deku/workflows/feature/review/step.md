@@ -6,7 +6,7 @@ For unfinished verification, check coverage of all three questions below, even i
 
 Group outstanding questions by [risk](../plan/step.md#plan-verification). Choose reviewers independent of the authors and one another.
 
-Once you know the exact revisions of the clean, integrated change and have permission to review, **launch fresh native subagents for the remaining questions next**, before investigating them yourself. A fix may need separate permission.
+Once you know the exact revisions of the clean, integrated change and have permission to review, [arrange fresh reviewers](../../../shared/workspace.md#who-can-take-an-assignment) for the remaining questions before investigating them yourself. Your own assessment cannot fill a missing review. A fix may need separate permission.
 
 Give each reviewer paths to [Review the integrated change](../../../methods/review.md), the methods for their questions and the original sources. Have them read these and return their own report. For a repeat review, include the previous result, original findings and what changed.
 

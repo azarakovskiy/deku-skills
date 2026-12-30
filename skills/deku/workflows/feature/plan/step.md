@@ -22,7 +22,7 @@ Look further when a change affects routing, permissions, a shared rule or how PR
 
 While planning, start the Internal-ticket graph in `progress.md`. Map the major assignments and their dependencies across repositories. Link each ticket to one planned PR. Several tickets can contribute to one PR.
 
-Agents own the division of work. A fresh subagent can help assess assignment size while the user considers the PR plan.
+You own the division of work. Another agent can help assess assignment size while the user considers the PR plan.
 
 ## Before the user leaves
 

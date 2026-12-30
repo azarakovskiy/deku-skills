@@ -26,7 +26,7 @@ Follow only this Feature's groups, direct dependencies, handoffs and notices in 
 
 ## Act on discoveries
 
-Beyond a Feature's shared context, **delegate before opening other branches**. Give a fresh agent the discovery, evidence, these rules and plan access. Ask it to trace affected dependencies through indirect and unstarted work and return only relevant implications, references and proposed changes. If delegation is unavailable, flag the gap and wait on affected work.
+Beyond a Feature's shared context, [arrange a fresh agent](workspace.md#who-can-take-an-assignment) before opening other branches. Give them the discovery, evidence, these rules and plan access. Ask them to trace affected dependencies through indirect and unstarted work and return only relevant implications, references and proposed changes. Wait for the result on affected work.
 
 Record results in each affected active plan. Update progress, dependencies and shared references and refine tentative steps. Link the change in each affected active Feature's progress for its next check. List recipients beside the change for redirection at closure.
 

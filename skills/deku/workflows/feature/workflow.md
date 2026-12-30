@@ -32,7 +32,7 @@ Check [permission](plan/permission.md). From a clean checkout, record the exact 
 
 ### Check and review
 
-Identify which results still apply. Assign remaining [checks](check/step.md) from the [verification plan](plan/step.md#plan-verification) and outstanding [independent review](review/step.md) in parallel where possible. Give each agent its scope, exact revisions, relevant evidence and access to the complete change and original inputs, including the PR plan.
+Identify which results still apply. Arrange outstanding [independent review](review/step.md) and run or assign remaining [checks](check/step.md) from the [verification plan](plan/step.md#plan-verification) in parallel where possible. Give each agent its scope, exact revisions, relevant evidence and access to the complete change and original inputs, including the PR plan.
 
 For behavior spanning PRs or repositories, check and review their interactions on the exact combination of integrated revisions. Keep that work pending until all are available.
 

@@ -1,8 +1,10 @@
 # Workspace
 
-When the workflow starts a new pipeline, create a private directory under `~/.deku/pipelines/`, outside Git worktrees. Give it a short, descriptive name. Keep each pipeline's decisions and permissions separate.
+For [isolated PR Review](../workflows/pr-review/workflow.md#review-material), the coordinator owns the records. Keep review text, including reports and copies made for handoff, inside isolation. In overviews, checkpoints and other records that privileged agents read, store only trusted metadata and references. Inspect originals and reconcile older records inside isolation. Give readers only their assigned inputs and guidance through the isolated channel.
 
-When archiving, reuse the archive made as agreed or create a private `~/.deku/archived/YYYY/MM/<pipeline>/` by closure date. Choose a distinct name if needed to protect earlier work. For an Epic, keep its stable name and resolve any collision before proceeding. Record the path in `progress.md`.
+In the [private location](../SKILL.md#capabilities), create a directory under `pipelines/` when the workflow starts a new pipeline. Give it a short, descriptive name. Keep each pipeline's decisions and permissions separate.
+
+When archiving, reuse the archive made as agreed or create `archived/YYYY/MM/<pipeline>/` there by closure date. Choose a distinct name if needed to protect earlier work. For an Epic, keep its stable name and resolve any collision before proceeding. Record the path in `progress.md`.
 
 ## Overview
 
@@ -12,7 +14,7 @@ Keep `overview.md` short and searchable. Include the name, workflow, repositorie
 
 Create records as needed. Link rather than copy. Check that each relative link resolves to its target from the record that contains it. For files outside the workspace, use a known absolute path instead of guessing a relative one.
 
-- `decisions.md`: save the user's decisions, permissions and conditions so work can resume without the conversation. Link the original exchanges.
+- `decisions.md`: save the user's decisions, permissions and conditions with the [original exchanges](#record-exchanges).
 - `progress.md`: track progress, outstanding work, the next action and any manual handoffs and their outcomes.
 - `specification.md` and `plan.md`: keep the design and plan when the workflow calls for them.
 - `assignments/`: give each assignment its own record. Keep supporting material under `evidence/`.
@@ -43,9 +45,23 @@ Use clean, identifiable revisions for results others rely on. For hosted results
 
 Link agents' original results, including independent conclusions. If you need a durable original and none exists, save it once under `evidence/` or, for a review, `reviews/`.
 
+## Record exchanges
+
+Save the exact question or proposal and the user's actual reply together, including scope, version and conditions. Preserve direct instructions too. Use durable private links readable outside this session or save exact private copies while the exchange is available. An interrupted or unsubmitted choice supplies no answer.
+
+Connect each dispatch to the recipient's own report and evidence. For decisions and assignments, keep reliable session, message or call IDs when available. Without them, use named entries in the private records and link the originals there. Note missing history, identifiers and any attribution you can't establish. A launch receipt alone proves neither delivery nor completion.
+
+## Who can take an assignment
+
+Within permission, you can investigate, implement, correct and run ordinary checks yourself. In PR Review, follow [execution permission](../workflows/pr-review/workflow.md#execution-permission) even for a routine check. Follow the same methods, safety rules and evidence requirements. Work in sequence if parallel work is unavailable.
+
+When a step, project or user requires a separate participant or fresh context, preserve that requirement. Use an eligible agent or arrange a separate session with the user. Provide the same assignment, permitted inputs and private return path. For PR Review, use only [isolated readers](../workflows/pr-review/review/independent.md). Check independence and the returned evidence before counting the result. Changing sessions alone never makes an author an independent reviewer.
+
+If you can't obtain a required result, record what's missing, explain the impact and ask whether to arrange another participant or pause the affected work. Keep other authorized work moving. Respect explicit skips only where allowed. A skipped or missing result never counts as completed.
+
 ## What reached each agent
 
-Give each fresh agent a readable path to this file and have it read Workspace once before starting. Give every agent full workspace access. Supply paths to its original inputs and guidance that work from its checkout. Have it read what applies. Recover missing inputs before relying on the result.
+Outside isolated PR Review, give each fresh agent a readable path to this file and have it read Workspace once before starting. Confirm access to the private workspace within permission. Supply paths to its original inputs and guidance that work from its checkout. Have it read what applies. Recover missing inputs before relying on the result.
 
 For recovery, resolving a finding or meeting a project requirement, keep the details you need about each assignment, what reached the agent and what it returned. Identify any gaps.
 
@@ -53,7 +69,3 @@ For these cases and private feedback, keep instruction evidence accessible witho
 
 - If you confirm a Git revision contains the delivered text, record that revision and source path.
 - Otherwise keep the exact wording, including generated and uncommitted instructions. Link a durable original or save it once under `evidence/`.
-
-Use reliable harness records for exchanges. For each decision, save full session and entry or call IDs linking the question to the actual answer or the form to its submitted result. An interrupted form is not an answer.
-
-To trace a delegated exchange in OMP, check the session records, including `skill-prompt` entries. `PI_SESSION_ID` and `PI_SESSION_FILE` can point to an inherited session. Match the parent dispatch and return to the child's own record and save the full IDs linking all three. A name, turn number or launch receipt alone won't identify the result. If native records disappear, a later Retrospective may lack routine details.

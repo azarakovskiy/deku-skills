@@ -1,5 +1,7 @@
-# Assign checks
+# Run or assign checks
 
-Assign outstanding required checks to native subagents. Give each checker, including reviewers running focused checks, the original Specification, checks and permission limits. Have them read the [checking method](../../../methods/check.md) before setup. Leave setup and diagnosis to them.
+Run outstanding checks yourself or [assign them](../../../shared/workspace.md#who-can-take-an-assignment). If a check requires independence, use a separate checker.
+
+Every checker, including a reviewer running a focused check, needs the original Specification, checks and permission limits. Follow the [checking method](../../../methods/check.md) before setup. Leave setup and diagnosis to the checker.
 
 For hosted results, use [Git host observation](../observe-pr/step.md).

@@ -8,6 +8,8 @@ Reuse pending comments that cover a finding. Discuss duplicates and questionable
 
 ## Change the pending review
 
+Use the [separate sender](step.md#publish-the-review) for edits too. If unavailable, leave the pending review untouched.
+
 1. Inspect the bundle before proposing a change. Use the [drafting rules](../discuss/proposal.md#write-for-each-pr) for additions and edits. Show the original and get explicit permission for the exact change on this PR.
 2. Before writing, inspect the bundle again. If it differs from the approved original, stop and seek fresh permission based on the new state.
 3. Require one atomic host operation that checks the intended review is still pending, matches the approved original version and leaves the review pending. For additions that cannot overwrite text, the host may replace the version check with a guarantee that each approved addition applies at most once across sessions. If the host can't enforce these conditions, stop and explain why.
