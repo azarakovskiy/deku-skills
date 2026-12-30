@@ -2,18 +2,19 @@
 
 After briefing, invite feedback here or on the PRs, even for smoke only. Respect an earlier answer. Separate private questions and observations from possible comments. Help the user raise, investigate, revise or withdraw findings. Check claims, challenge doubtful conclusions and respect the user's judgment in legitimate disagreements.
 
-For focused or full review:
+For focused or full review, ask once whether the user wants to review independently before seeing automated findings. Explain that you'll share findings as they arrive unless they opt in.
 
-> Ask whether the user wants to review independently before seeing the automatic findings. Continue automatic work in parallel. Reveal findings when the user requests them, finishes their manual review or skips it. Until then, help them explore the change without disclosing the reviewers' conclusions.
+Share available findings by default. Delay only those covered by the user's explicit, recorded choice to review this stack independently. An open manual review, a missing answer or an interrupted prompt gives no permission to delay. Always [share smoke results immediately](../brief/step.md).
 
-Silence leaves manual review open. For an early request, show only what the user asks for. They can keep reviewing. On completion or a skip, share findings without asking again.
+While that choice applies, help the user explore without revealing held conclusions. Share requested findings immediately or as soon as they're available. If the user asks about just one question, keep the others on hold. When they finish, skip manual review or withdraw consent, release the remaining findings without asking again.
 
 ## Handoff for discussion
 
 At every depth, privately link the confirmed scope, exact revisions and stack combination. Include:
 
 - Depth, selected axes, agreed exclusions, evidence, coverage by axis and effects of gaps.
-- Findings and which you can share under the rule above. For smoke only, include the blockers the user wants to report.
+- Findings, which you've shared and which remain on hold. For smoke only, include the blockers the user wants to report.
 - Manual feedback or its source and whether manual review is open, complete or skipped.
+- Separately, whether you offered independent review. Link the user's original choice, its scope and any later requests or changes. Update this record as you go.
 
 Discuss what you can share while other results are pending.

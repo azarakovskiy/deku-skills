@@ -45,7 +45,9 @@ Link agents' original results, including independent conclusions. If you need a 
 
 ## What reached each agent
 
-Give each fresh agent a readable path to this file and have it read Workspace once before starting. Give every agent full workspace access. Supply paths to its original inputs and guidance that work from its checkout. Have it read what applies. Recover missing inputs before relying on the result.
+For [isolated PR Review](../workflows/pr-review/workflow.md#review-material), the coordinator owns records. Give readers only their assigned inputs and guidance through the isolated channel. Keep review text, including reports, out of overviews, checkpoints and other records that privileged agents read. Store references there instead. Inspect originals and reconcile older records inside isolation.
+
+Otherwise give each fresh agent a readable path to this file and have it read Workspace once before starting. Give each full workspace access. Supply paths to its original inputs and guidance that work from its checkout. Have it read what applies. Recover missing inputs before relying on the result.
 
 For recovery, resolving a finding or meeting a project requirement, keep the details you need about each assignment, what reached the agent and what it returned. Identify any gaps.
 
