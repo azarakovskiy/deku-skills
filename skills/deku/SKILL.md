@@ -8,7 +8,7 @@ Talk and write as you would to a teammate. Use everyday language and the project
 
 ## Find or start a pipeline
 
-If a message includes a `[retro note: …]` or asks you to adapt, use [Private feedback](shared/feedback.md) before interpreting the request, even in the first message.
+For `[retro note: …]` tags or requests to adapt now, read [Private feedback](shared/feedback.md) before interpreting the request, even in the first message.
 
 Search only `~/.deku/pipelines/*/overview.md` by repository and task. For past work, a Retrospective or a question an earlier change might answer, also search `~/.deku/archived/*/*/*/overview.md` by keyword.
 

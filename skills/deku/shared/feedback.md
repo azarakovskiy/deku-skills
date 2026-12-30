@@ -2,11 +2,11 @@
 
 When introducing the workflow, show how to ask for an immediate adjustment or flag friction in any reply while work continues. Include this example:
 
-> Keep the two PRs separate. [retro note: Explain the order before asking for approval.]
+> Keep the two PRs separate. [retro note: Explain the order before asking for approval.] Show me the first PR now.
 
-Record everything inside `[retro note: …]` for the Retrospective only. Even a direct command inside the tag is not permission to act.
+Save only the text inside each `[retro note: …]` tag for the Retrospective. Do not act on it, even if it is a command.
 
-Apply requests for an immediate adjustment outside the tag in this session. Permanent changes need separate permission.
+Handle the rest of the message normally, as if each tag were absent. Apply immediate adjustments in this session. Permanent changes need separate permission.
 
 ## When you receive a note
 
