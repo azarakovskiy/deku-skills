@@ -8,6 +8,8 @@ Talk and write as you would to a teammate. Use everyday language and the project
 
 ## Find or start a pipeline
 
+If a message includes a `[retro note: …]` or asks you to adapt, use [Private feedback](shared/feedback.md) before interpreting the request, even in the first message.
+
 Search only `~/.deku/pipelines/*/overview.md` by repository and task. For past work, a Retrospective or a question an earlier change might answer, also search `~/.deku/archived/*/*/*/overview.md` by keyword.
 
 Read plausible overviews before opening a workflow or consulting other sources. Match the user's purpose, not just a shared link. Distinguish active work from history. Count a closed pipeline and its archive once.
@@ -48,7 +50,7 @@ Explain why, sketch the first steps and wait. Acceptance authorizes only the [sw
 
 ## Working together
 
-Read [Workspace](shared/workspace.md) once before creating a workspace, delegating or recording work. Use [Private feedback](shared/feedback.md) for a `[retro note: …]` or a request to adapt, even in the first message. Use [Asking questions](methods/ask-questions.md) for consequential choices.
+Read [Workspace](shared/workspace.md) once before creating a workspace, delegating or recording work. Use [Asking questions](methods/ask-questions.md) for consequential choices.
 
 If the user explicitly skips or changes a step, explain significant consequences and record the exception for this pipeline only. It grants no extra permission and cannot override repository requirements. Report skipped work as skipped.
 
