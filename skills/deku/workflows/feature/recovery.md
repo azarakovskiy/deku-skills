@@ -4,7 +4,7 @@
 
 [Start from the checkpoint](../../shared/recovery.md#start-from-the-checkpoint). Compare the user's answers and conditions with the actual scope and work. Consult the current Specification and PR plan only as needed.
 
-For existing or possible connections, including handoffs, [check connections](../../shared/coordination.md#discover-connections) before relying on past decisions.
+If the request or records indicate an Epic, cross-Feature dependency or handoff, [check connections](../../shared/coordination.md#discover-connections) before relying on past decisions.
 
 Compare assignments and integration records with Git branches, revisions and working changes.
 

@@ -24,7 +24,7 @@ Create an Epic only when the user wants ongoing coordination across Features. Ch
 
 Identify the Epic, destination, scope, repositories and recognizable planned Features in the overview, including unstarted work. Distinguish proposals from agreed outcomes.
 
-[Check connections](../../shared/coordination.md#discover-connections) at Epic creation and when work moves.
+[Check connections](../../shared/coordination.md#discover-connections) at Epic creation and when work joins or moves.
 
 ## Work through the plan
 

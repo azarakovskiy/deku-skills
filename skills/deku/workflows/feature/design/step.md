@@ -12,7 +12,7 @@ In your first response about a new change, restate the problem and begin discuss
 
 ## Interview the user
 
-[Reconsider the route](../../../SKILL.md#reconsider-a-feature) as scope changes. If an Epic or dependency emerges, [check connections](../../../shared/coordination.md#discover-connections).
+[Reconsider the route](../../../SKILL.md#reconsider-a-feature) as scope changes. [Check connections](../../../shared/coordination.md#discover-connections) only for evidence of an existing Epic or a dependency on separate work.
 
 Work through concrete cases together. Follow [Asking questions](../../../methods/ask-questions.md) in every round, including when showing examples or refining wording. Investigate what you can discover yourself. Group independent questions. When an answer could change another question or its options, wait for the answer first. Reconsider what to ask after each round.
 
