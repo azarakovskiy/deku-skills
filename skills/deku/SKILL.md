@@ -44,7 +44,7 @@ For status, use the workflow's read-only recovery. Delegate host reads only with
 
 For a new change or emerging scope in Design, recommend Planning if independently useful outcomes suit staged delivery or early results could change later work. One coherent change can span repositories, PRs or sessions.
 
-Explain why, sketch the first steps and wait. [Switch](workflows/planning/workflow.md#switch-from-feature) only on acceptance. If declined, continue in Feature.
+Explain why, sketch the first steps and wait. Acceptance authorizes only the [switch to Planning](workflows/planning/workflow.md#switch-from-feature), not ongoing coordination or implementation. If declined, continue in Feature.
 
 ## Working together
 

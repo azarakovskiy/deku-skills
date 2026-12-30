@@ -6,7 +6,7 @@ Follow [Check safety](../../methods/check.md#check-safety) before setup, checks 
 
 ## Switch from Feature
 
-A switch authorizes planning only. Link any existing Feature from the plan and reuse applicable decisions and permissions. Before starting overlapping work, establish which step the Feature covers, if any.
+Link any existing Feature from the plan and reuse applicable decisions and permissions. Before starting overlapping work, establish which step the Feature covers, if any.
 
 ## Draft a plan
 
@@ -24,7 +24,7 @@ Create an Epic only when the user wants ongoing coordination across Features. Ch
 
 Identify the Epic, destination, scope, repositories and recognizable planned Features in the overview, including unstarted work. Distinguish proposals from agreed outcomes.
 
-[Check connections](../../shared/coordination.md#discover-connections) when creating or resuming an Epic and when work joins or moves.
+[Check connections](../../shared/coordination.md#discover-connections) at Epic creation and when work moves.
 
 ## Work through the plan
 
@@ -32,15 +32,15 @@ Recommend the next step. Start only what the user authorizes, including independ
 
 Investigate alternatives, resolve decisions with the user and incorporate manual results.
 
-For implementation, [search overviews](../../SKILL.md#find-or-start-a-pipeline) if entry missed this outcome or its repositories. Resume the matching [Feature](../feature/workflow.md) or start one. Use fresh context if yours includes unrelated branches. Supply the step, relevant references, Epic connections and applicable permissions.
+For implementation, [check connections](../../shared/coordination.md#discover-connections) for the selected step. Resume the matching [Feature](../feature/workflow.md) or start one. Use fresh context if yours includes unrelated branches. Supply the step, relevant references, Epic connections and applicable permissions.
 
-After each result, revisit dependent steps. [Act on discoveries](../../shared/coordination.md#act-on-discoveries) that affect other work or agreed scope.
+After each result, revisit dependent steps. [Act on changes](../../shared/coordination.md#act-on-discoveries) to scope, permission or other work.
 
 Keep the Epic unless the destination changes. Then recommend revising or replacing it based on how much work still applies. Preserve superseded decisions, record their replacements and explain effects on completed and active work. Redirection alone does not cancel Features.
 
 ## Return
 
-For a specific step, reconcile only what affects it. Compare the plan and decisions with progress and linked Feature outcomes. Identify discoveries, invalid assumptions and unresolved dependencies. [Account for evidence](../../shared/recovery.md#account-for-evidence) for checks and reviews. Explain changes and recommend the next step.
+For a specific step, reconcile only what affects it. Compare the plan and decisions with progress and [linked Feature outcomes](../../shared/coordination.md#discover-connections), including for status. Identify discoveries, invalid assumptions and unresolved dependencies. [Account for evidence](../../shared/recovery.md#account-for-evidence) for checks and reviews. Explain changes and recommend the next step.
 
 For status, leave the plan and connections unchanged. [Answer and stop](../../shared/recovery.md#status-only). Otherwise apply discoveries and continue only as requested and authorized.
 
